@@ -1,0 +1,15 @@
+$ lake --no-ansi --no-cache build +Challenge:irArts +Solution:irArts
+warning: Challenge.lean:8:8: declaration uses `sorry`
+warning: Challenge.lean:18:8: declaration uses `sorry`
+warning: Challenge.lean:30:8: declaration uses `sorry`
+warning: Challenge.lean:47:8: declaration uses `sorry`
+warning: Challenge.lean:57:8: declaration uses `sorry`
+warning: Challenge.lean:60:8: declaration uses `sorry`
+warning: Challenge.lean:66:8: declaration uses `sorry`
+warning: Challenge.lean:73:8: declaration uses `sorry`
+warning: Challenge.lean:81:8: declaration uses `sorry`
+Build completed successfully (8938 jobs).
+Exit status: 0
+$ lake --no-ansi --no-cache build
+Build completed successfully (8995 jobs).
+Exit status: 0

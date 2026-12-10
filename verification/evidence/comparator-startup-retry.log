@@ -1,0 +1,7 @@
+Linux x86_64
+Lean (version 4.36.0-rc1, x86_64-unknown-linux-gnu, commit c9afcddf514a6772bd4d649f7cfc04eff0b9f15e, Release)
+bubblewrap 0.9.0
+No pre-existing project or dependency oleans
+bwrap: Can't mkdir /run/user: Read-only file system
+error: Child exited with 1
+Resolving dependencies

@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PaperComparator.theorem1_7_integer",
+    "PaperComparator.theorem1_7_real",
+    "PaperComparator.theorem1_8",
+    "PaperComparator.theorem2_11",
+    "PaperComparator.phase_exists",
+    "PaperComparator.phase_count_law_unique",
+    "PaperComparator.zeta_exists",
+    "PaperComparator.corollary1_9",
+    "PaperComparator.corollary2_12"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

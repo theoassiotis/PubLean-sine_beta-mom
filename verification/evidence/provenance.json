@@ -1,0 +1,42 @@
+{
+  "historical_date": "2026-12-05",
+  "logs": [
+    {
+      "file": "comparator-default-from-export.log",
+      "original_sha256": "2531c68c7b348239e26c1151045b3c3cc427ff874e8de5aaf36ed6fd01e6225f",
+      "excerpt_sha256": "2531c68c7b348239e26c1151045b3c3cc427ff874e8de5aaf36ed6fd01e6225f",
+      "treatment": "Lines with machine paths or preparation descriptions omitted; retained lines unchanged."
+    },
+    {
+      "file": "comparator-startup-retry.log",
+      "original_sha256": "01acf622096013596c2a91610c57f9c8b502f3a50eab33738fefff3d53775349",
+      "excerpt_sha256": "91c85e4863a949c8e06ca9d173037cae927bc3ab7ea7633121d5d8321c2227dd",
+      "treatment": "Lines with machine paths or preparation descriptions omitted; retained lines unchanged."
+    },
+    {
+      "file": "comparator-summary.log",
+      "original_sha256": "a546886329e08b07934d1495cc8218eb10d875df49977619c1c724333ac45c2d",
+      "excerpt_sha256": "e532298c224dabff00d125031c42b982b5be1ef5e0296d28cfbc8c498895ad7c",
+      "treatment": "Lines with machine paths or preparation descriptions omitted; retained lines unchanged."
+    },
+    {
+      "file": "ordinary-build-summary.log",
+      "original_sha256": "3ee922979b0442759584341d6add53c43fce9fcdc68199e281faaff83eb15454",
+      "excerpt_sha256": "29f2d3fae204cbbbe6aefbe6af8732b9285e421f6185e4274edc6bde27844d2e",
+      "treatment": "Lines with machine paths or preparation descriptions omitted; retained lines unchanged."
+    },
+    {
+      "file": "solution-axioms.log",
+      "original_sha256": "b41dc633e8095b6003ea31a0647b4e487d34e3cfa3e50e2f69ce40a8fc520d74",
+      "excerpt_sha256": "b41dc633e8095b6003ea31a0647b4e487d34e3cfa3e50e2f69ce40a8fc520d74",
+      "treatment": "Lines with machine paths or preparation descriptions omitted; retained lines unchanged."
+    },
+    {
+      "file": "solution-kernel-replay.log",
+      "original_sha256": "46c3f9bd09303d06b900724eccca4c80936728af20eed04d14e3ad99f70a3362",
+      "excerpt_sha256": "46c3f9bd09303d06b900724eccca4c80936728af20eed04d14e3ad99f70a3362",
+      "treatment": "Lines with machine paths or preparation descriptions omitted; retained lines unchanged."
+    }
+  ],
+  "complete_original_comparator_log_gzip_sha256": "1b6b4c067b3ae66e9b725cdf4d5fb7c064b8bfd091b3ccc84895ee1b34a9ce90"
+}

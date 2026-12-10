@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "statements": [
+    {
+      "declaration": "PaperComparator.theorem1_7_integer",
+      "signature": "theorem theorem1_7_integer (β s : ℝ) (k : ℕ) (hβ : 0 < β) (hs : 0 < s)\n    (hcrit : β < 2 * (k : ℝ) * s ^ (2 : ℕ))\n    (P : PhaseModel) (ζ : P.Sample → ℂ → ℂ)\n    (hP : IsPhaseModel P β ((k : ℝ) * s)) (hζ : IsZeta P ζ) :\n  (∫⁻ ω, (∫⁻ x : ℝ, ENNReal.ofReal (‖ζ ω (x : ℂ)‖ ^ (2 * s))) ^ ((k : ℝ) - 1) ∂P.law) < ⊤ ∧\n  Tendsto (fun N : ℕ => moment β k s N /\n    (N : ℝ) ^ (2 * k ^ (2 : ℕ) * s ^ (2 : ℕ) / β - k + 1)) atTop\n    (𝓝 (momentCoefficient β k s *\n      (∫⁻ ω, (∫⁻ x : ℝ, ENNReal.ofReal (‖ζ ω (x : ℂ)‖ ^ (2 * s))) ^ ((k : ℝ) - 1) ∂P.law).toReal))",
+      "signature_token_sha256": "bb8691b40e61fc7401c62c5cc73cbc0f9265e9350180cd0c7e7a25f31c948fd3",
+      "proof_status": "historically checked; packaged entry point not rerun",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.theorem1_7_real",
+      "signature": "theorem theorem1_7_real (β s k : ℝ) (hβ : 0 < β) (hs : 0 < s) (hk : 1 ≤ k)\n    (hfirst : β < 2 * s ^ (2 : ℕ) * (2 * k - (⌈k⌉ : ℝ)))\n    (hsecond : 1 < k → β < 4 * (⌈k - 1⌉ : ℝ) *\n      (k - (⌈k - 1⌉ : ℝ)) * s ^ (2 : ℕ))\n    (P : PhaseModel) (ζ : P.Sample → ℂ → ℂ)\n    (hP : IsPhaseModel P β (k * s)) (hζ : IsZeta P ζ) :\n  (∫⁻ ω, (∫⁻ x : ℝ, ENNReal.ofReal (‖ζ ω (x : ℂ)‖ ^ (2 * s))) ^ (k - 1) ∂P.law) < ⊤ ∧\n  Tendsto (fun N : ℕ => moment β k s N /\n    (N : ℝ) ^ (2 * k ^ (2 : ℕ) * s ^ (2 : ℕ) / β - k + 1)) atTop\n    (𝓝 (momentCoefficient β k s *\n      (∫⁻ ω, (∫⁻ x : ℝ, ENNReal.ofReal (‖ζ ω (x : ℂ)‖ ^ (2 * s))) ^ (k - 1) ∂P.law).toReal))",
+      "signature_token_sha256": "37db59bd06d592b4de12ad30934fc43084ab14d49de247d4393d8fdb53c0b8ad",
+      "proof_status": "historically checked; packaged entry point not rerun",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.theorem1_8",
+      "signature": "theorem theorem1_8 (β : ℝ) (m : ℕ) (hm : 0 < m) (hβ : 0 < β)\n    (S P : PhaseModel) (ζ : P.Sample → ℂ → ℂ)\n    (hS : IsPhaseModel S β 0) (hP : IsPhaseModel P β ((m : ℝ) * β / 2))\n    (hζ : IsZeta P ζ) :\n  (Measurable (density hm P ζ β) ∧\n    (∀ x, 0 ≤ density hm P ζ β x) ∧\n    (∀ (σ : Equiv.Perm (Fin m)) (x : Fin m → ℝ),\n      density hm P ζ β (x ∘ σ) = density hm P ζ β x) ∧\n    ∀ A : Fin m → Set ℝ, (∀ j, MeasurableSet (A j)) →\n      Pairwise (fun i j => Disjoint (A i) (A j)) →\n      (∫⁻ ω, (∏ j, (phasePoints S ω ∩ A j).encard.toENNReal) ∂S.law) =\n        ∫⁻ x in Set.pi Set.univ A, ENNReal.ofReal (density hm P ζ β x)) ∧\n  (∃ C : ℝ, 0 < C ∧ ∀ x, density hm P ζ β x ≤ C) ∧\n  (∀ x, Integrable (zetaWeight hm P ζ β x) P.law) ∧\n  Continuous (fun x => ∫ ω, zetaWeight hm P ζ β x ω ∂P.law) ∧\n  ∀ x, 0 < ∫ ω, zetaWeight hm P ζ β x ω ∂P.law",
+      "signature_token_sha256": "e90d38f0a37f398056bc09ac83fd565b3578863ce4952aff6a6ab04bdeeb5bdf",
+      "proof_status": "historically checked; packaged entry point not rerun",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.theorem2_11",
+      "signature": "theorem theorem2_11\n    (β δ : ℝ) (hβ : 0 < β) (hδ : 0 < δ) (ℓ : ℕ) (r : Fin ℓ → ℝ)\n    (hr : ∀ j, 0 ≤ r j) (hs : (∑ j, r j) ≤ 2 * δ) :\n    ∃ C : ℝ, 0 < C ∧ ∀ (N : ℕ), 0 < N → ∀ x : Fin ℓ → ℝ,\n      (∫⁻ θ, ENNReal.ofReal (∏ j, ‖scaledQ θ (x j : ℂ)‖ ^ (r j)) ∂jacobiLaw β δ N) ≤\n        ENNReal.ofReal (C * (\n          (∏ j, (1 + (scaledChord N (x j) 0) ^ ((2 * δ - ∑ i, r i) * r j / β))⁻¹) *\n          (∏ i, ∏ j, if i < j then (1 + (scaledChord N (x i) (x j)) ^ (r i * r j / β))⁻¹\n            else 1)))",
+      "signature_token_sha256": "13ab1b785635f44ba58e0beb5e9d7afa1aec640aea95ca222d4be5b886f9ee98",
+      "proof_status": "historically checked; packaged entry point not rerun",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.phase_exists",
+      "signature": "theorem phase_exists (β δ : ℝ) (hβ : 0 < β) (hδ : 0 ≤ δ) :\n    ∃ P : PhaseModel, IsPhaseModel P β δ",
+      "signature_token_sha256": "d0f383776d503e5b9c0bc1cbaa3609a3cf6c494726255cfb388113c09f6cd01f",
+      "proof_status": "historically checked; packaged entry point not rerun",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.phase_count_law_unique",
+      "signature": "theorem phase_count_law_unique (β δ : ℝ) (hβ : 0 < β) (hδ : 0 ≤ δ)\n    (P Q : PhaseModel) (hP : IsPhaseModel P β δ) (hQ : IsPhaseModel Q β δ)\n    (m : ℕ) (A : Fin m → Set ℝ) (hA : ∀ j, MeasurableSet (A j)) :\n    Measure.map (fun ω j => pointCount P (A j) ω) P.law =\n      Measure.map (fun ω j => pointCount Q (A j) ω) Q.law",
+      "signature_token_sha256": "91c648133061e24f0c3d211d8ba33f367f7e92fd5cb209e9b631cb20a77d17f3",
+      "proof_status": "historically checked; packaged entry point not rerun",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.zeta_exists",
+      "signature": "theorem zeta_exists (β δ : ℝ) (hβ : 0 < β) (hδ : 0 < δ) :\n    ∃ (P : PhaseModel) (ζ : P.Sample → ℂ → ℂ), IsPhaseModel P β δ ∧\n      Measurable (Function.uncurry ζ) ∧\n      ∀ᵐ ω ∂P.law, (0 : ℝ) ∉ phasePoints P ω ∧ Differentiable ℂ (ζ ω) ∧\n        TendstoLocallyUniformly (fun R : ℝ => truncatedZeta P ω R) (ζ ω) atTop ∧\n        ζ ω 0 = 1 ∧ ζ ω ⁻¹' {0} = Complex.ofReal '' phasePoints P ω",
+      "signature_token_sha256": "699f15cbe8b97b2919fe69c64d1c76639b4229205fe67ab5d273057eacbdc12d",
+      "proof_status": "historically checked; packaged entry point not rerun",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.corollary1_9",
+      "signature": "theorem corollary1_9 {β : ℝ} (hβ : 0 < β) {m : ℕ} (hm : 0 < m)\n    {P : PhaseModel} {ζ : P.Sample → ℂ → ℂ}\n    (hP : IsPhaseModel P β ((m : ℝ) * β / 2)) (hζ : IsZeta P ζ) (a : ℝ) :\n    Tendsto (fun x : Fin m → ℝ =>\n      density hm P ζ β x / (∏ i, ∏ j, if i < j then |x i - x j| ^ β else 1))\n      (𝓝[{x : Fin m → ℝ | Function.Injective x}] (fun _ => a))\n      (𝓝 (correlationCoefficient β m))",
+      "signature_token_sha256": "de5a503df407907b46a553744bb46bdffae97e7dc908b9b0fcabfc5c73bffc10",
+      "proof_status": "historically checked; packaged entry point not rerun",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "declaration": "PaperComparator.corollary2_12",
+      "signature": "theorem corollary2_12 (β δ : ℝ) (hβ : 0 < β) (hδ : 0 < δ) :\n    ∃ (P : PhaseModel) (ξ : P.Sample → ℂ → ℂ)\n      (angles : (N : ℕ) → P.Sample → Angles N),\n      IsPhaseModel P β δ ∧\n      (∀ N, 0 < N → MeasurePreserving (angles N) P.law (jacobiLaw β δ N)) ∧\n      Measurable (Function.uncurry ξ) ∧\n      (∀ᵐ ω ∂P.law, Differentiable ℂ (ξ ω)) ∧\n      (∀ᵐ ω ∂P.law, TendstoLocallyUniformly\n        (fun N : ℕ => centredQ (angles N ω)) (ξ ω) atTop) ∧\n      (∀ᵐ ω ∂P.law, ξ ω ⁻¹' {0} = Complex.ofReal '' phasePoints P ω) ∧\n      ∀ (ℓ : ℕ) (r : Fin ℓ → ℝ), (∀ j, 0 ≤ r j) → (∑ j, r j) ≤ 2 * δ →\n        ∃ C : ℝ, 0 < C ∧ ∀ x : Fin ℓ → ℝ,\n          (∫⁻ ω, ENNReal.ofReal (∏ j, ‖ξ ω (x j : ℂ)‖ ^ r j) ∂P.law) ≤\n            ENNReal.ofReal (C *\n              ((∏ j, (1 + |x j| ^ ((2 * δ - ∑ i, r i) * r j / β))⁻¹) *\n              (∏ i, ∏ j, if i < j then (1 + |x i - x j| ^ (r i * r j / β))⁻¹ else 1)))",
+      "signature_token_sha256": "2e48af7ee09d4afe5feac3a97c45e2bc01ea6a28e1c7453213f4582da1510246",
+      "proof_status": "historically checked; packaged entry point not rerun",
+      "external_mathematical_hypotheses": []
+    }
+  ],
+  "defining_sources": [
+    "SineBetaMom/Constants.lean",
+    "SineBetaMom/Processes.lean",
+    "SineBetaMom/Ensembles.lean",
+    "comparators/ComparatorDefinitions.lean"
+  ]
+}

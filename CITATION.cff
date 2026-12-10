@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Cite the paper and this source snapshot when using the formalisation."
+title: "Moments of CβE field partition function, Sine beta correlations and stochastic zeta — Lean formalisation"
+type: software
+license: Apache-2.0
+authors:
+  - family-names: Assiotis
+    given-names: Theodoros
+  - family-names: Najnudel
+    given-names: Joseph
+references:
+  - type: article
+    title: "Moments of CβE field partition function, Sine beta correlations and stochastic zeta"
+    authors:
+      - family-names: Assiotis
+        given-names: Theodoros
+      - family-names: Najnudel
+        given-names: Joseph
+    identifiers:
+      - type: other
+        value: arXiv:2602.08739v1
+    url: "https://arxiv.org/abs/2602.08739v1"

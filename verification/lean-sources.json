@@ -1,0 +1,3128 @@
+{
+  "SineBetaMom/BKTPhaseCountExport.lean": {
+    "executable_token_sha256": "eed592112d61ca9d4bc347b0458ee63c53b6101130e06da1a0481360207bab1a"
+  },
+  "SineBetaMom/BKTTerminalAngleNormalization.lean": {
+    "executable_token_sha256": "29754f963d32a66544f667ada1bb77bd8cb66cd583c9344d5180f6345dac681b"
+  },
+  "SineBetaMom/BrownianAdaptedIntegral.lean": {
+    "executable_token_sha256": "06391da0c1ea3e223c557f6be7ebb173ef903654477b5ddaba766389a087fbb2"
+  },
+  "SineBetaMom/BrownianAdaptedIntegralAdditivity.lean": {
+    "executable_token_sha256": "db1086afdb03e604b90142e682b7bcd0ba9ade86df81c42eaf219c8f0ad525ab"
+  },
+  "SineBetaMom/BrownianAdaptedIntegralBoundedMul.lean": {
+    "executable_token_sha256": "3c2842482de0126c8c3c25c85f58a04e1282730e1107c2fb72fbf2061753b131"
+  },
+  "SineBetaMom/BrownianAdaptedIntegralCommonRefinement.lean": {
+    "executable_token_sha256": "c3284506aefba2716b313fc34a073416cedd16c48cc01717c005fccf9a53386a"
+  },
+  "SineBetaMom/BrownianAdaptedIntegralComparison.lean": {
+    "executable_token_sha256": "93980c117e68c284b0eb89da3fbafe95f5add3d127bce0b5dfc98f409d27d40b"
+  },
+  "SineBetaMom/BrownianAdaptedIntegralExistence.lean": {
+    "executable_token_sha256": "b0f0b173698a17c891872448c894fb64287a42a84a08b5d41d9b5a5cd7d2823d"
+  },
+  "SineBetaMom/BrownianAdaptedIntegralMesh.lean": {
+    "executable_token_sha256": "ee0c90955041f02a4258d2e52e7eaaaf207784f95ef5af7b32dc3693f60b330c"
+  },
+  "SineBetaMom/BrownianAdaptedIntegralPartition.lean": {
+    "executable_token_sha256": "c3815eacb104a934cf0ce1e7cf18de68ee0f258bede05d24e602dba31707fd90"
+  },
+  "SineBetaMom/BrownianAdaptedIntegralPrefix.lean": {
+    "executable_token_sha256": "9e2a2e78e2572f9fd293aed00b92be590976062f856ea2f517e43139045cac77"
+  },
+  "SineBetaMom/BrownianAdaptedIntegralPrefixLimit.lean": {
+    "executable_token_sha256": "5e8eec0303eee89dfe7e8a3cc17fd2ce26bc08b32b67a9afe458b21a5c5c2a0b"
+  },
+  "SineBetaMom/BrownianAdaptedIntegralRefinement.lean": {
+    "executable_token_sha256": "6042490af9783bfcc0cbad6b310dc17c6f8dd6dec73b600933a101376f3bac9f"
+  },
+  "SineBetaMom/BrownianAdaptedIntegralSubdivision.lean": {
+    "executable_token_sha256": "a66996887a93de44122b5b159c27419933fc74849489ccab939cb33161fd34d3"
+  },
+  "SineBetaMom/BrownianAdaptedIntegralSubstitution.lean": {
+    "executable_token_sha256": "e85d94d28381ef6f7b58f2656f374429f258f000ca0753aea38bf7bb9423f247"
+  },
+  "SineBetaMom/BrownianAdaptedIntegralValue.lean": {
+    "executable_token_sha256": "8593677e1ac04ffd5317b461406bdcbb52ecdafc6ba05bb106f3cb378d61aece"
+  },
+  "SineBetaMom/BrownianAdaptedIntegralWeightedError.lean": {
+    "executable_token_sha256": "12c88acfd57b8c5b44ae0e3c3544f7cbbf5d5fc4c1462e61b25baaa21673bb0b"
+  },
+  "SineBetaMom/BrownianAdaptedIntegralWeightedRow.lean": {
+    "executable_token_sha256": "d353753ec7ecbda41ccbeb25034ba11bcfa4389be6d55858603bca548d02c1b7"
+  },
+  "SineBetaMom/BrownianAdaptedIntegralWeightedRowError.lean": {
+    "executable_token_sha256": "854a2280473a54ac69d96a64fec470e6542caa772c9fdae758ffb9987aca221a"
+  },
+  "SineBetaMom/BrownianCubicMesh.lean": {
+    "executable_token_sha256": "c0441cf5b8eb8b9a409b255dd557b0491a1c811b56973e506e52485a0ac8409b"
+  },
+  "SineBetaMom/BrownianCylinderLaw.lean": {
+    "executable_token_sha256": "cec00e2051f6ce552d5a840679f63ec0539393c4ba3cee27c881d032ef6c8abd"
+  },
+  "SineBetaMom/BrownianDiracMainResults.lean": {
+    "executable_token_sha256": "6fa295d1f38a806a90afcf4682bcd944305b4332bfa67503634933651606afa4"
+  },
+  "SineBetaMom/BrownianGrowth.lean": {
+    "executable_token_sha256": "d3d96d6d97790ace4f5154dd6104deb7979ce8d5ff2bbb0df1c2cbd9707316c9"
+  },
+  "SineBetaMom/BrownianGrowthGrid.lean": {
+    "executable_token_sha256": "198421d6eaba6d388a725e5ceef6ee6c1f3d353ee432c06961058b890b13509a"
+  },
+  "SineBetaMom/BrownianGrowthHolder.lean": {
+    "executable_token_sha256": "85cd6dac2e96721bea1e671857ed1ec2863313150a9ffb5ef54b348b6b9dda32"
+  },
+  "SineBetaMom/BrownianGrowthMoment.lean": {
+    "executable_token_sha256": "76c560f227cb994be800d65fbb25bb7da25c836d3eb8fd225fda25d55e683d0d"
+  },
+  "SineBetaMom/BrownianIncrementCoupling.lean": {
+    "executable_token_sha256": "c0a02f6cef89fc9ef3fb72402d56ca31849039a5efd07938a89c6cee5352ac84"
+  },
+  "SineBetaMom/BrownianLeftSumDrift.lean": {
+    "executable_token_sha256": "420b3841bc311d93e17b90c342daa242eee535e5c5a1b4b29b3485fe2b132be3"
+  },
+  "SineBetaMom/BrownianLeftSumLocalization.lean": {
+    "executable_token_sha256": "889b15331f6440c5a174e29d7222ead15d7f9167bf29dc9b6f279df95d93cc66"
+  },
+  "SineBetaMom/BrownianNoiseExistence.lean": {
+    "executable_token_sha256": "61f1e61d31e18e000f7555e60a46b774874ead9bd07b31d25d5b4cc6811a4fb2"
+  },
+  "SineBetaMom/BrownianNoiseExistenceContinuous.lean": {
+    "executable_token_sha256": "a5fe32c40e07cdc819de492b0a56f698dca0303335a641fba2498e0cf639b8d2"
+  },
+  "SineBetaMom/BrownianNoiseExistenceGrid.lean": {
+    "executable_token_sha256": "b5105be6b84e140b1de10a6518e4bbb4effb146401a1b9ee517f34b416d32690"
+  },
+  "SineBetaMom/BrownianNoiseExistenceProduct.lean": {
+    "executable_token_sha256": "549dfa2037e914bdc2eb3d5f47420711619eec08a2ffeb76faf89444fd124a5e"
+  },
+  "SineBetaMom/BrownianNoiseExistenceProjective.lean": {
+    "executable_token_sha256": "f9a3d8a3a2d7de078d6d35887e967a7255711e0e72235ff325b4546abea22d38"
+  },
+  "SineBetaMom/BrownianNoiseExistenceScalar.lean": {
+    "executable_token_sha256": "aacefd27ec7795363efb51b890fe2c8e9eef42ae33f722621ee6dbd4c53e3bac"
+  },
+  "SineBetaMom/BrownianPredictableRotation.lean": {
+    "executable_token_sha256": "5d0fa43b0433aa4db5abf3ddb97f957e70c6f6229f6beb4f578bf515c6d74c06"
+  },
+  "SineBetaMom/BrownianPredictableRotationLimit.lean": {
+    "executable_token_sha256": "9296cb60188c634e47ca3eaafd5ca7999f4820fda0502a0071ef92b025efb1e1"
+  },
+  "SineBetaMom/BrownianPredictableRotationMesh.lean": {
+    "executable_token_sha256": "685be9f83574d0db784587f27cf93122197718aea5d6a707bc9a9865aa041073"
+  },
+  "SineBetaMom/BrownianPredictableTilt.lean": {
+    "executable_token_sha256": "7775160c33a2996f3d3170aa67aa419db48061e27c2161dc6eab595aa5c6621c"
+  },
+  "SineBetaMom/BrownianPredictableTiltBound.lean": {
+    "executable_token_sha256": "eeaf00f0f59d4ebc18bbb34c2a730077940e8d0961d04874b24e166e0abeb5c7"
+  },
+  "SineBetaMom/BrownianPredictableTiltLimit.lean": {
+    "executable_token_sha256": "6c2d941c6737b7044f223024ec3c03f5bb6066dd7c313affe6eb0d556d85e808"
+  },
+  "SineBetaMom/BrownianPredictableTiltLimitL2.lean": {
+    "executable_token_sha256": "5c4b16be80b2ff5070932c5958f0d7fa85e534f63196e0fff0b9a02f73050ce0"
+  },
+  "SineBetaMom/BrownianPredictableTiltMesh.lean": {
+    "executable_token_sha256": "714b6e03bd68fc36d984820f2c758c8bec6c5cea3efe5ca79ad53a519bd9ffc9"
+  },
+  "SineBetaMom/BrownianPredictableTiltStep.lean": {
+    "executable_token_sha256": "5a58904945af8d2d2c2ea89cac3f2d623c8f309c335e229a8cfb5607fbf6430e"
+  },
+  "SineBetaMom/BrownianQuadraticMesh.lean": {
+    "executable_token_sha256": "5d10fc676da19ef9d3f4dcbc363f1f8f41b8fd1de4d407a1c31bd51a046e7230"
+  },
+  "SineBetaMom/BrownianQuadraticMeshMoments.lean": {
+    "executable_token_sha256": "e477f83b7aa852ffb15aec256629db93306cbabc16f5d83a20736f13f8f546d7"
+  },
+  "SineBetaMom/BrownianQuadraticMeshProbability.lean": {
+    "executable_token_sha256": "13bdac8430ddd84e6e812ecc9e6288640c4cc4e3725e4173805439a794949d1f"
+  },
+  "SineBetaMom/BrownianTiltPath.lean": {
+    "executable_token_sha256": "00fa6d11e149fa15e47908bf34874c7ec9d099b063afa768a966397337bb0d66"
+  },
+  "SineBetaMom/BrownianTiltPathGrid.lean": {
+    "executable_token_sha256": "68f33e2b081bc754fa91ef995faadb49bb9e4584c465bf6bb1b990f47a56b9b7"
+  },
+  "SineBetaMom/BrownianTiltPathLaw.lean": {
+    "executable_token_sha256": "2408d20c6d6cef12583cce86b4d4962717002b45e62f6089dab7eeba755bffd0"
+  },
+  "SineBetaMom/BrownianTiltPathLimit.lean": {
+    "executable_token_sha256": "822a98c20289130d9b8b1592b4c916e22ae11da93cd556efa650f2df6cce9478"
+  },
+  "SineBetaMom/BrownianTiltPathRotation.lean": {
+    "executable_token_sha256": "4e2b04b8d6c8c23f4454ff73a6169beb379fef7815046fcbf51f09fca8948bb1"
+  },
+  "SineBetaMom/BrownianTiltPathRotationMesh.lean": {
+    "executable_token_sha256": "e70dbe4907f262cd318a2721e91db25070a0078694a62954417640e2a09e7871"
+  },
+  "SineBetaMom/BrownianUniformMeshConvergence.lean": {
+    "executable_token_sha256": "e8fda46f49c96391718d78dd0dfb53f7777309cf89e3a90397fc644e1fd1484e"
+  },
+  "SineBetaMom/BrownianUniformMeshPerturbation.lean": {
+    "executable_token_sha256": "fe7bbb8a7c55c81222524b28044e9b2be8bc04d6c94387b78f316cc2732ff9ad"
+  },
+  "SineBetaMom/BrownianWeightedIntegralBlockLimit.lean": {
+    "executable_token_sha256": "3866828734e4238b4049d455125a571ca207d2050bc1f52629048af5c1d74194"
+  },
+  "SineBetaMom/BrownianWeightedIntegralBlocks.lean": {
+    "executable_token_sha256": "8d3f6b618dfdbb3f87fbf25eaecc4341ba16cee761c6ea4be2be9d1d00eb905b"
+  },
+  "SineBetaMom/BrownianWeightedIntegralClock.lean": {
+    "executable_token_sha256": "36fc7bc042e8616aa93568a52dbe6ca937f80403bc1cdea340e113841ec69ac9"
+  },
+  "SineBetaMom/BrownianWeightedIntegralClockBlocks.lean": {
+    "executable_token_sha256": "1641239e33721e56c2b1009a56e0d9206582c62119317c401bd78e573c8c71eb"
+  },
+  "SineBetaMom/BrownianWeightedIntegralConditional.lean": {
+    "executable_token_sha256": "511e0bae134364f189c5a480ca5acf8a3c4c4c310790dfcd818e100411a32b45"
+  },
+  "SineBetaMom/BrownianWeightedIntegralContinuousExistence.lean": {
+    "executable_token_sha256": "b4e60a5744bc4caa0cc7dceb1191e495a0acf4251a97e818591e3db752cc436c"
+  },
+  "SineBetaMom/BrownianWeightedIntegralDisjoint.lean": {
+    "executable_token_sha256": "b92302ede849ef95f6d97542370ba8b88922d4d33c232e83275a2ba7285372dd"
+  },
+  "SineBetaMom/BrownianWeightedIntegralEvaluations.lean": {
+    "executable_token_sha256": "3067029b2fc02da78cac00b3ed5668f5600dccc879eb027ae8780c2819d68e38"
+  },
+  "SineBetaMom/BrownianWeightedIntegralFinite.lean": {
+    "executable_token_sha256": "fb79a61109ecf1e792d895d72041877b54d3385d149528576f6ec44fc64b716b"
+  },
+  "SineBetaMom/BrownianWeightedIntegralL2.lean": {
+    "executable_token_sha256": "6481239d625a64fbce21f1641123827ddcfb3aee1140369fa156a1aee73c622c"
+  },
+  "SineBetaMom/BrownianWeightedIntegralLimit.lean": {
+    "executable_token_sha256": "3ad8774c05068807feb1a2d69a2b89d9de53729179df30a3b5b9c5ab1803307e"
+  },
+  "SineBetaMom/BrownianWeightedIntegralMeshConvergence.lean": {
+    "executable_token_sha256": "2dc959009286929ab7f0f406a53b9753d3aa30e085d92aed8d23e37f044938a1"
+  },
+  "SineBetaMom/BrownianWeightedIntegralMeshHyperbolic.lean": {
+    "executable_token_sha256": "f510cd1bc74fb110f8b0bb24dceaefd64dc837a3a8d7bb6ed463e400afc750a4"
+  },
+  "SineBetaMom/BrownianWeightedIntegralMeshLaw.lean": {
+    "executable_token_sha256": "cf224e5513461c446555f38a50cb3ffab0ebe3cc16c9d48b532ae76ed574c313"
+  },
+  "SineBetaMom/BrownianWeightedIntegralMeshMaximal.lean": {
+    "executable_token_sha256": "02fac058358a064f9999d3977a11a6452e9c1ce20b30298464e5f05a8bad6afd"
+  },
+  "SineBetaMom/BrownianWeightedIntegralPathLaw.lean": {
+    "executable_token_sha256": "904a0c869592b5da15df78a6e453e122caae6270c7566a567233da50da18e8a3"
+  },
+  "SineBetaMom/BrownianWeightedIntegralUniform.lean": {
+    "executable_token_sha256": "3a42f3c02f7edbdf6c871f8787551c1e8ffcd0e4965394d88e532c3d324cd706"
+  },
+  "SineBetaMom/BrownianWeightedIntegralUniformBlocks.lean": {
+    "executable_token_sha256": "975358163b9ff0a1999797e2aa0dd2d37ef30bde2602596be0e65cba179cebcd"
+  },
+  "SineBetaMom/BrownianWeightedIntegralVersion.lean": {
+    "executable_token_sha256": "e47708c53933e15ea37628e41e24b2fd444c19fbaeeeaec551cec33edf8ba7c8"
+  },
+  "SineBetaMom/CJDiffusionStepAsymptotics.lean": {
+    "executable_token_sha256": "6b8086f32a8ababede352deb58dce769a63088146fa656c7bed4e70ca675d6d3"
+  },
+  "SineBetaMom/CJDiffusionStepIntegrability.lean": {
+    "executable_token_sha256": "ea5c5413f517d16954f1b34dacda3e13da1506b78004812d9d50bfbc02ade5d8"
+  },
+  "SineBetaMom/CJDiffusionStepLaw.lean": {
+    "executable_token_sha256": "28b41ffaed2b3ea1234c7fcb9c4e2055c78ebee199cc03c296a9d6b8bd9626f0"
+  },
+  "SineBetaMom/CJDiffusionStepMoments.lean": {
+    "executable_token_sha256": "28b2da70ef26bf7364b9a9cc18b96fa66d126e822257fde481ecb849e44a4a76"
+  },
+  "SineBetaMom/CJDiffusionStepScaling.lean": {
+    "executable_token_sha256": "08348f28a2e4f06c1a4f51d0ac34035c3ea808b19e7f3c4096454457762728b7"
+  },
+  "SineBetaMom/CJDiffusionStepUniform.lean": {
+    "executable_token_sha256": "ae3bec2bff1a0f3e8bebdab44788de8bb6379000a5b693595f2b51d37ba80893"
+  },
+  "SineBetaMom/CJGaussianArrayLaw.lean": {
+    "executable_token_sha256": "8f7e4ae9fbb8adab9c0a294adcd7acb4c4d795a6a5a3e64dd08f5960159091fc"
+  },
+  "SineBetaMom/CJGaussianBetaPrime.lean": {
+    "executable_token_sha256": "3f9d568b5257745b8d7b8dc754eeea26d0cd94916e1e030c60eec73676373316"
+  },
+  "SineBetaMom/CJGaussianBetaPrimeDensity.lean": {
+    "executable_token_sha256": "cca0e94a3ce6ad7671f5855a31ae56e5e2b63feef4f894cb47a3c24f2e5dbe81"
+  },
+  "SineBetaMom/CJGaussianBetaPrimeMoments.lean": {
+    "executable_token_sha256": "b98b1f13d36bdd6584e72ad5fc7b3daa8f52c2b125ba84f024043400563e9c26"
+  },
+  "SineBetaMom/CJGaussianBetaPrimeNormalizer.lean": {
+    "executable_token_sha256": "8c96b4df724ea71f4a876b65badaf7db3517931928ab4f290bf5eaabd2f1d201"
+  },
+  "SineBetaMom/CJGaussianClock.lean": {
+    "executable_token_sha256": "aef159f261cf596f1af807bb842274de7742c784d18ccbbe5eccecb2d2b1f54d"
+  },
+  "SineBetaMom/CJGaussianCompactControl.lean": {
+    "executable_token_sha256": "16ba31847ffaf678ab6b35350698b20132d735bc0b031a5157a46739aae5fbf8"
+  },
+  "SineBetaMom/CJGaussianCoupling.lean": {
+    "executable_token_sha256": "d92958976453c16066255480d45ef4386ea824f5d97f2e3da68563363072fae5"
+  },
+  "SineBetaMom/CJGaussianDiracCoupling.lean": {
+    "executable_token_sha256": "a9db061be1dfdffb20dcd58ff217eabea803329162a9cee294a0a91513c03209"
+  },
+  "SineBetaMom/CJGaussianHorizontal.lean": {
+    "executable_token_sha256": "069ab7f337bf13ca1b7756202a649e07aed5c2ab108e346bb23d28ecb0c3df64"
+  },
+  "SineBetaMom/CJGaussianHorizontalConditional.lean": {
+    "executable_token_sha256": "f64daeb426345283c432ba1d235b41647b38d683a42018c7046f9498bd46a182"
+  },
+  "SineBetaMom/CJGaussianHorizontalConvergenceAux.lean": {
+    "executable_token_sha256": "99a9554730a752833013e36b0128a7d329e717358099f721ede3082f2ef33f64"
+  },
+  "SineBetaMom/CJGaussianHorizontalConvergencePaths.lean": {
+    "executable_token_sha256": "802782aa42fd40d11fc9ef0b48e8387e74d9e39ed2744e372b43627978e67900"
+  },
+  "SineBetaMom/CJGaussianHorizontalConvergenceRows.lean": {
+    "executable_token_sha256": "d8187a2ee2f18f926684c7a6b800d340325a5941f22173f9f0ce210ff21e8817"
+  },
+  "SineBetaMom/CJGaussianHorizontalConvergenceSqueeze.lean": {
+    "executable_token_sha256": "092245943a5d52aa35a53de2036a5f90f9c2c8f3ca732c32fce954170b233c30"
+  },
+  "SineBetaMom/CJGaussianHorizontalCoupling.lean": {
+    "executable_token_sha256": "09f38f6fb030da5dec514af6c8f66b775f1e62e4e4f4004ef16e063761a97360"
+  },
+  "SineBetaMom/CJGaussianHorizontalLocal.lean": {
+    "executable_token_sha256": "2e2f3a2b06aad4a0910bdffc4cbae83bc9894d20becdaa9db5b8b2e5047aa97b"
+  },
+  "SineBetaMom/CJGaussianHorizontalProbability.lean": {
+    "executable_token_sha256": "d42108de4284255f9df3dec338ecb8d5d61fc486676982136075ec34a9c27f7d"
+  },
+  "SineBetaMom/CJGaussianHorizontalTrim.lean": {
+    "executable_token_sha256": "a595d1565c1d70f4b6d3fb8029a4187027b0eb3e67b4976d7241df6512a06aa4"
+  },
+  "SineBetaMom/CJGaussianHorizontalUniform.lean": {
+    "executable_token_sha256": "eae7ac69dbfe09e8276a5561f6ff69155f1cd15b62cb432c37d8c9866699c1e2"
+  },
+  "SineBetaMom/CJGaussianHorizontalVariance.lean": {
+    "executable_token_sha256": "c49ca3f0a7530eec3c3a0eb45421fb2c4c1cb9b3608a5207cfa82402dee4bf07"
+  },
+  "SineBetaMom/CJGaussianHorizontalWeights.lean": {
+    "executable_token_sha256": "9e5331b6eefd5c60c4972004d8c8869fd7193dcb41d53fa1ce4d012a2db6fe49"
+  },
+  "SineBetaMom/CJGaussianJumpBound.lean": {
+    "executable_token_sha256": "515d1fcec641ec0530190137f7189af04b020bded20618b3180bb0bfbdbf7b1c"
+  },
+  "SineBetaMom/CJGaussianPathIdentities.lean": {
+    "executable_token_sha256": "4ac18425aba66b3c7cd2bed15f3fd81c0a87dbc28d8ffaf74c012c4f879f2c76"
+  },
+  "SineBetaMom/CJGaussianPathMesh.lean": {
+    "executable_token_sha256": "1963ae5fa44bbb7b622a957661c0a6b0fbc5af134c48b982d13b70fd413717bf"
+  },
+  "SineBetaMom/CJGaussianPearson.lean": {
+    "executable_token_sha256": "7239965c3f46426c3fb0122179398140bffd7a6f265ca28371c238f10e7ff37f"
+  },
+  "SineBetaMom/CJGaussianPearsonLimit.lean": {
+    "executable_token_sha256": "4dd0245cdf2dd332dfdb21962613d913a1976d8c471ed9154d824761a1944867"
+  },
+  "SineBetaMom/CJGaussianPearsonMoments.lean": {
+    "executable_token_sha256": "d42c4fe03341426bf434f30aa9dd38e48f76d9294d2243e80e6fe0aa935767db"
+  },
+  "SineBetaMom/CJGaussianPhysicalMesh.lean": {
+    "executable_token_sha256": "05b1113f00cba7940bc9923377f2de2d0997562dc62271b49504e07219940dce"
+  },
+  "SineBetaMom/CJGaussianPhysicalMeshIntegral.lean": {
+    "executable_token_sha256": "a841c45601e7fbab9a9fc68ec5671cc80e97e84f3c5eb07dc42ba20693de0b75"
+  },
+  "SineBetaMom/CJGaussianPhysicalMeshObservation.lean": {
+    "executable_token_sha256": "be64bf17c9f255f0ab3b3e522481f1987ce7a472117d173ebf7ab333b491559e"
+  },
+  "SineBetaMom/CJGaussianPhysicalMeshPrefix.lean": {
+    "executable_token_sha256": "0c14a804910b00e04eff298a8bf01c079c2b8e5d56158ce164863d34ce74b89c"
+  },
+  "SineBetaMom/CJGaussianPrefixControls.lean": {
+    "executable_token_sha256": "8869e24ee93519399577b42faa8306eb2bc433787df85a7179c4b6908b4c20fc"
+  },
+  "SineBetaMom/CJGaussianPrefixProbability.lean": {
+    "executable_token_sha256": "64612a3c45fe3aea69b32aea95645f051f67dbadc6025aad86f3114fac2dacc9"
+  },
+  "SineBetaMom/CJGaussianProductArray.lean": {
+    "executable_token_sha256": "4b9a6546ecc0fd59828e3b45ecd20430ba3e889c5eb1b7eb7285b948781d9871"
+  },
+  "SineBetaMom/CJGaussianProductCompactPrefix.lean": {
+    "executable_token_sha256": "2177cacc1a66b91dba4923a10108c85c234ba0b446c680d5bdcbe088ef158410"
+  },
+  "SineBetaMom/CJGaussianProductConvergence.lean": {
+    "executable_token_sha256": "a468fb2d08b1b57959a00a5f7806c4596c1999853e79c183c00a74f1f8aad9fc"
+  },
+  "SineBetaMom/CJGaussianProductFactorError.lean": {
+    "executable_token_sha256": "bb813c869cd3443a605a2909e4f62e25f4b68051b676eb66969cc8cd692b2776"
+  },
+  "SineBetaMom/CJGaussianProductFactors.lean": {
+    "executable_token_sha256": "c38129c159abfd1cf6d2c491ac0ae6ac6f26875c9fdf8b029b2ceab316ec37a7"
+  },
+  "SineBetaMom/CJGaussianProductLogNormal.lean": {
+    "executable_token_sha256": "20331cb8e0fdfd4844d801326d502f52237232b6c53e7515a13d962e425457cd"
+  },
+  "SineBetaMom/CJGaussianProductMartingale.lean": {
+    "executable_token_sha256": "a370bbbdc233fd4665c51a73c7de70633e971004010e92fb932d7e88c1a07a86"
+  },
+  "SineBetaMom/CJGaussianProductMaximal.lean": {
+    "executable_token_sha256": "2a38b216a7a126e026233214d8ea25a8c86cb2cce3dcbcf4de940ea42bab92b2"
+  },
+  "SineBetaMom/CJGaussianProductNormalization.lean": {
+    "executable_token_sha256": "bdc28cae078bf97c3d3e6e216797c9d592c9d8cd2c08672a3f450c5a2f0b8817"
+  },
+  "SineBetaMom/CJGaussianProductSecondMoment.lean": {
+    "executable_token_sha256": "6bf59c8a4acc059b3b1f38124a0ddcdd8aa7c9ee770f4208cec6d09749b14bb2"
+  },
+  "SineBetaMom/CJGaussianProductTightness.lean": {
+    "executable_token_sha256": "7ba1a187a460caf73a55cecab292cfc6ff8aa6a886fc26696bd9dd3514adedfc"
+  },
+  "SineBetaMom/CJGaussianProductVerticalLimit.lean": {
+    "executable_token_sha256": "4650730ae5e777bc6afeb16a6803aa3f8ee4da12767ded7ea5ce5548dfb75f46"
+  },
+  "SineBetaMom/CJGaussianRawRow.lean": {
+    "executable_token_sha256": "646652a1356abc830b8a9008b35c7682c1e6b8935cb63d44a9f6d099792a1def"
+  },
+  "SineBetaMom/CJGaussianReferenceDriver.lean": {
+    "executable_token_sha256": "637e047eb99814c4cd0aa3380eeaa2c364d41a578a5911c275f6d96e074429d6"
+  },
+  "SineBetaMom/CJGaussianRow.lean": {
+    "executable_token_sha256": "a63e8ce1f7e750fad3d7b38a38185ef77062578718dd2f9ad0057349510e712c"
+  },
+  "SineBetaMom/CJHorizontalPathAbel.lean": {
+    "executable_token_sha256": "c3691b6b72debe13a613155a472debac28fd6b185e4df2a4416036b779f05271"
+  },
+  "SineBetaMom/CJHorizontalPathBlocks.lean": {
+    "executable_token_sha256": "80b45ada0095da00ebb9141c14ada26489659f820cb36f61b99774f18aba64d0"
+  },
+  "SineBetaMom/CJHorizontalPathClippingError.lean": {
+    "executable_token_sha256": "bdccbfe7258ec25d060a3fa713bc43900a32e9b5e3aca53fec96d3a52f33c60e"
+  },
+  "SineBetaMom/CJHorizontalPathConditional.lean": {
+    "executable_token_sha256": "aeab7e1b4007fca4e5f47af35942e1924b0587b99a5891acc8ab6bdfdbf995f9"
+  },
+  "SineBetaMom/CJHorizontalPathCoupling.lean": {
+    "executable_token_sha256": "a2729369eebd1faafffef075419a2aa00cf310d1e32e765a6e65cfff81b5ea61"
+  },
+  "SineBetaMom/CJHorizontalPathEndpoint.lean": {
+    "executable_token_sha256": "14348b4d6240ab835c79bf16b187515770e7d145759e1b42a33fbf7acaf205fe"
+  },
+  "SineBetaMom/CJHorizontalPathFinite.lean": {
+    "executable_token_sha256": "6fff94150563101b37993a543ba7bf350af33f4423c55ee9302b1f53ed0638bc"
+  },
+  "SineBetaMom/CJHorizontalPathHybrid.lean": {
+    "executable_token_sha256": "1fa61e1f952108e103c0d94f3886ec2117408fd3c6fd771ba9d1fbf01e6f6a8f"
+  },
+  "SineBetaMom/CJHorizontalPathLaw.lean": {
+    "executable_token_sha256": "eacab0f8c4501d2d1082316098482248b22516a8908684a4a148a61f9af99a99"
+  },
+  "SineBetaMom/CJHorizontalPathMartingale.lean": {
+    "executable_token_sha256": "9a284b72c659e5b11dcefa1e97a5b9f0a0440be84024fe8e73d17f2a4b5b4412"
+  },
+  "SineBetaMom/CJHorizontalPathMaximal.lean": {
+    "executable_token_sha256": "2bba42ef3687c78a4ec8805f7c2850ac338034ad2f6d5911fd6d3c84042aa817"
+  },
+  "SineBetaMom/CJHorizontalPathPowerSum.lean": {
+    "executable_token_sha256": "9bd9c90614a9b1ec3147222b40c4855d1a08657fd817710c00951aed97ff522d"
+  },
+  "SineBetaMom/CJHorizontalPathProposition35.lean": {
+    "executable_token_sha256": "125546987c59ce65fa532193b96f819961659dacde30a9386488ce7524865bfe"
+  },
+  "SineBetaMom/CJHorizontalPathSourceBound.lean": {
+    "executable_token_sha256": "7535d1fef566f6c837bc40c4e06b6dcef249304f5c2f9e259191d971a26900c3"
+  },
+  "SineBetaMom/CJHorizontalPathTail.lean": {
+    "executable_token_sha256": "5672ca74730a105a5935c10f7d8cca8bfe2ed71c78a7b90e9e51a2cb8306bac4"
+  },
+  "SineBetaMom/CJHorizontalPathTightness.lean": {
+    "executable_token_sha256": "f1f9ba435ffce78e9feb9b322227a33afade599ed89486a67da38df4f30abd71"
+  },
+  "SineBetaMom/CJHorizontalPathTruncation.lean": {
+    "executable_token_sha256": "057ea7762500770ba3221e04e0242c68380925428f35f9c32bac50639c843c32"
+  },
+  "SineBetaMom/CJHorizontalPathVariance.lean": {
+    "executable_token_sha256": "68d59201cf28866d4265f68363f99e68b682a64356367a10be43172592c13472"
+  },
+  "SineBetaMom/CJHorizontalPathVertical.lean": {
+    "executable_token_sha256": "ec405e9f8fb1ba8dd118aa850716e52d7ae98a58872e13d5015e1b9abc2a222a"
+  },
+  "SineBetaMom/CJHorizontalPathWeightedConditional.lean": {
+    "executable_token_sha256": "0690dcec90e943dce0cd0523e9eac9a0634c305af556d109e469c4d7655edbac"
+  },
+  "SineBetaMom/CJHyperbolicCoefficient.lean": {
+    "executable_token_sha256": "95ddc73a47ad576d2e0ca54f00e50506abb66d89f1d445cd73f79ce8ee910d6c"
+  },
+  "SineBetaMom/CJHyperbolicCoefficientBridge.lean": {
+    "executable_token_sha256": "8aa391680d45c7c4da92c6b329c17a23d828dd106ebde8767ad094d038ee1346"
+  },
+  "SineBetaMom/CJHyperbolicCoefficientFact30.lean": {
+    "executable_token_sha256": "b361284c17774b945619228dc10be7a4cf448d8b25dca377f30d0c74d8f7cf40"
+  },
+  "SineBetaMom/CJHyperbolicCoefficientFinite.lean": {
+    "executable_token_sha256": "3b49db3344e3321401510b803d8468c014bb18cb8d092962d65312bb7accad63"
+  },
+  "SineBetaMom/CJHyperbolicCoefficientJacobian.lean": {
+    "executable_token_sha256": "bd5266ea0e2e61216d8400a0210096c9fdb77517483437bfc326df24e5e55826"
+  },
+  "SineBetaMom/CJHyperbolicCoefficientLaw.lean": {
+    "executable_token_sha256": "601801bd49645b4daedd16d9079559ee4ed0d2d14ec4766a9d0c6778acfb2599"
+  },
+  "SineBetaMom/CJHyperbolicCoefficientTerminal.lean": {
+    "executable_token_sha256": "2c83521f4de715f9212be921ae9c60b22682f333251f8be6c01a72472661218d"
+  },
+  "SineBetaMom/CJHyperbolicMomentsBetaPrime.lean": {
+    "executable_token_sha256": "48e1f03aa82e1111166f62dcbbee41f38b451b0071c06975ad7579c0575b0b66"
+  },
+  "SineBetaMom/CJHyperbolicMomentsPearson.lean": {
+    "executable_token_sha256": "c0970ae3454a6a24129ec026f00dd9399aafcd809045b4067da1afb396333c8b"
+  },
+  "SineBetaMom/CJTerminalPhase.lean": {
+    "executable_token_sha256": "fa16eda59f029f8b7bb79f8b385dffce67bde119c5df85938035a50957674ffa"
+  },
+  "SineBetaMom/CJVerticalDiffusionMoments.lean": {
+    "executable_token_sha256": "072a033c63e6e2239a3e182f391447eb35d1cd299ef92e1a6734867951c58d41"
+  },
+  "SineBetaMom/CJVerticalDiffusionMomentsGaussian.lean": {
+    "executable_token_sha256": "729b5b4fe9b22ebdfec22d1f9f1299ccf2a6eb802d53fdb95c6dae132f9ec700"
+  },
+  "SineBetaMom/CJVerticalDiffusionMomentsLaw.lean": {
+    "executable_token_sha256": "9c8564518f82c1bda3845faaeb15e4c620bfc839ea56feb0ab2a567ef551feb9"
+  },
+  "SineBetaMom/CJVerticalDiffusionMomentsMesh.lean": {
+    "executable_token_sha256": "d447491891f286c0f0a81cb91e307569444bb9b11eff317eb0f24182a319eeef"
+  },
+  "SineBetaMom/CJVerticalGamma.lean": {
+    "executable_token_sha256": "3cf3a0d7cd1a82586f8845fbdaae60131aee6b3648ba43edf2cdb8b82a185e48"
+  },
+  "SineBetaMom/CJVerticalGammaUniform.lean": {
+    "executable_token_sha256": "f6969ec2de1689613b3d1525de4c0b437bb8a1e8e383db4997fd2060ced8a3c9"
+  },
+  "SineBetaMom/CJVerticalPathBetaPrime.lean": {
+    "executable_token_sha256": "4737154ac9d6956572e3b0c3f21f79a5eb646eee194fde680a65771dc256b794"
+  },
+  "SineBetaMom/CJVerticalPathBound.lean": {
+    "executable_token_sha256": "fcd46a15c90323f60e405268fb165ce9741ae111ddae5e65333e0ab17144fd79"
+  },
+  "SineBetaMom/CJVerticalPathEnvelope.lean": {
+    "executable_token_sha256": "de8c26ed894fdf67d791b8ad0fb9c97c4ffcb26370037b598023274c94b5af72"
+  },
+  "SineBetaMom/CJVerticalPathKappa.lean": {
+    "executable_token_sha256": "bcbd178a5062e704bb00a633dcb3307025a7a728dfce79e235bf2044ae20bdea"
+  },
+  "SineBetaMom/CJVerticalPathMaximal.lean": {
+    "executable_token_sha256": "8c2bf1bb0fa5b9b3e71a16677c25e730337494cdcbb06214d9f563b25043c9fb"
+  },
+  "SineBetaMom/CJVerticalPathProduct.lean": {
+    "executable_token_sha256": "792dd7546ff445b04e3186eca1f63a17f8cc16cfbedbd51d8fc24568abd91a1f"
+  },
+  "SineBetaMom/CJVerticalPathProposition34.lean": {
+    "executable_token_sha256": "8c984cbab072cdcc152faa41f54d6984d74ae7027a3d1d5c8f0d0fb6a1ba0139"
+  },
+  "SineBetaMom/CJVerticalPathSource.lean": {
+    "executable_token_sha256": "648a8cef4fe1a4f0efabce1982633e07fa3fec57a88650296243bd4ba8d97a55"
+  },
+  "SineBetaMom/CJVerticalPathTightness.lean": {
+    "executable_token_sha256": "ea842d10b5e0a406a484a837338aac1bcc9ab6c70b39372559506463ade15c67"
+  },
+  "SineBetaMom/CanonicalLinearUniqueness.lean": {
+    "executable_token_sha256": "c69f49880bb85bfe55d84709e896632bdbd135245d8bfd07220ba12b62b58502"
+  },
+  "SineBetaMom/CanonicalPhaseAngle.lean": {
+    "executable_token_sha256": "81863de88c0c36b0d2f773789d44b4762cc7278c2ae86dbe27666c744f1beb35"
+  },
+  "SineBetaMom/CanonicalPhaseAngleCharts.lean": {
+    "executable_token_sha256": "0f453facd9b670bd039f4135888904e23d2606926374af5f094671dfaf923d22"
+  },
+  "SineBetaMom/CanonicalPhaseAngleCoefficients.lean": {
+    "executable_token_sha256": "b03ede87f754f3021aa8052da011e8125d1c24ed45e904f901384b34cb47650a"
+  },
+  "SineBetaMom/CanonicalPhaseAngleDifferential.lean": {
+    "executable_token_sha256": "15d5ab39c87ed6272801c7f42f24e04907bfb1cae71757892887e8c72746ce3f"
+  },
+  "SineBetaMom/CanonicalPhaseAngleGenerator.lean": {
+    "executable_token_sha256": "7c3ef4f7ec425c01045ce3298d290d65c9caa5d0dfc2ce8058942f421d7b8704"
+  },
+  "SineBetaMom/CanonicalPhaseAngleLocal.lean": {
+    "executable_token_sha256": "fc25d4dbc86c4851099e5ff7dd589b35f8f46a02faa26ad86169db285d7ea9bc"
+  },
+  "SineBetaMom/CanonicalPhaseAngleTime.lean": {
+    "executable_token_sha256": "89038ef22be47ddce24240c2ded665f8f6709a9dc300b81b3deadc82aa8097cd"
+  },
+  "SineBetaMom/CanonicalPhaseLift.lean": {
+    "executable_token_sha256": "3692e17f64695b3ac99d0cd01b770667434a363b2c1c74c7fd936cd1207bf208"
+  },
+  "SineBetaMom/CanonicalPhaseLiftCanonical.lean": {
+    "executable_token_sha256": "ec4273cd0d82195e39f327e71e5d26b6e369f63b5bff0a6724af32a265fe4d78"
+  },
+  "SineBetaMom/CanonicalPhaseLiftLocal.lean": {
+    "executable_token_sha256": "4c8baec4d2eb9b159239f5d4cd4f7c0cc13302624c5e1aca369e78caf6cfc2d6"
+  },
+  "SineBetaMom/CanonicalPhaseLiftUnique.lean": {
+    "executable_token_sha256": "301c45bee70bf126f98b4c7929e10adda8d56f858a5539fb3d48ac7f035af208"
+  },
+  "SineBetaMom/CanonicalPhaseTerminal.lean": {
+    "executable_token_sha256": "4543ba76dab84f35942007ab3fc87a2ac487d2f577f5e68e754f087630de50e7"
+  },
+  "SineBetaMom/CartwrightAsymptotics.lean": {
+    "executable_token_sha256": "7bd2a88bade586fcb90e5b1572292a9ce5e381f310e50c4e4f009eb85df4e213"
+  },
+  "SineBetaMom/CartwrightCanonicalApproximation.lean": {
+    "executable_token_sha256": "7b45b12b86421e6b1e16b380245076341e512c3a268a9a10f87d309106d70d70"
+  },
+  "SineBetaMom/CartwrightCheckedResults.lean": {
+    "executable_token_sha256": "910815f0bbc802906f2c21c943ccf2b3e7822eb2046b86c7d6dcd10ec565444d"
+  },
+  "SineBetaMom/CartwrightCircleConvergence.lean": {
+    "executable_token_sha256": "b8f75579ec218259ad8e607f3d868326d520dda38d40b8089cea2a8374165116"
+  },
+  "SineBetaMom/CartwrightDisk.lean": {
+    "executable_token_sha256": "6224f5c6ae344100c4dbf1e8e9f15a4aee8c122e757df8be218f6ab2d0dc3f9b"
+  },
+  "SineBetaMom/CartwrightExceptionalRadii.lean": {
+    "executable_token_sha256": "c51d03ebbb60d05b001b058d0ab8b78230cd2718653e474a233ae0b0784ccf33"
+  },
+  "SineBetaMom/CartwrightFactorization.lean": {
+    "executable_token_sha256": "70c4d05b354340e0043ac86326909717b2ae13a5aaf5a0925b10059f2062586d"
+  },
+  "SineBetaMom/CartwrightGoodRadii.lean": {
+    "executable_token_sha256": "ef55684a560c466d147da366b917e9395fd9006f9c1be43989097016a5f20280"
+  },
+  "SineBetaMom/CartwrightGoodSelection.lean": {
+    "executable_token_sha256": "dd01593b25817e075d23b86cfe7ea0b5cf1ebd794ee5462810582cb8126e9db6"
+  },
+  "SineBetaMom/CartwrightHadamard.lean": {
+    "executable_token_sha256": "4e0685ee18753edbad0cc97cc39385ecd9f3ac7260d4beaef776da09b57cb223"
+  },
+  "SineBetaMom/CartwrightHalfPlane.lean": {
+    "executable_token_sha256": "6a1c2f6ed68d9e83c2febab8af7c5788e46deff6b01777228938681982434dee"
+  },
+  "SineBetaMom/CartwrightHarmonicMeasure.lean": {
+    "executable_token_sha256": "9bb33285d432e2f791e05ce70ce55562fc18526d43f79c83d0edb4b0afa50342"
+  },
+  "SineBetaMom/CartwrightIndicator.lean": {
+    "executable_token_sha256": "5b2db08ad38a93fde6c4c6342a880dcfa58b723838dcea176ac382c6d6ecc1d8"
+  },
+  "SineBetaMom/CartwrightJensenCount.lean": {
+    "executable_token_sha256": "83917e5c04be80915ad948b6cd8d3fd941b9d938ee8ad550fccf9cf48655faf9"
+  },
+  "SineBetaMom/CartwrightKrein.lean": {
+    "executable_token_sha256": "0a59d184e2a6a99eefc89bdd99c0150daa0d66eb07906df52ec0970e1d2cfcb1"
+  },
+  "SineBetaMom/CartwrightPoissonArea.lean": {
+    "executable_token_sha256": "8f2020576a15c5a0b03cbf9994e84a25cea2ff2766d6f511bd6876ade9b18c53"
+  },
+  "SineBetaMom/CartwrightProduct.lean": {
+    "executable_token_sha256": "5bb7b6fbf0e2c703a79feaca03e424d822d1294da6497c42054442feef4eae84"
+  },
+  "SineBetaMom/CartwrightQuadrant.lean": {
+    "executable_token_sha256": "44025fc3cd6de50b28f1c267cfa6c8bf3068fd5351a6af71b7c826474719f9bd"
+  },
+  "SineBetaMom/CartwrightReferenceResults.lean": {
+    "executable_token_sha256": "21e978e68dc40e6cdbef43bad9ad3907643eecc8c371acc56913da426631dcec"
+  },
+  "SineBetaMom/CartwrightTauberian.lean": {
+    "executable_token_sha256": "fa0a4438e29fe21993d6dabc10f9fc31322fc43172f716d57495cfa062185f01"
+  },
+  "SineBetaMom/CartwrightUpperPoisson.lean": {
+    "executable_token_sha256": "b5e89847f511c691f333afcd3798a06bccebe157360da94ea99df07f5de25b0b"
+  },
+  "SineBetaMom/CayleyConvergence.lean": {
+    "executable_token_sha256": "bf637c3979f0f4de000edeca615b8c022ac8770e3df05ea0b3ee553b77cfa40b"
+  },
+  "SineBetaMom/CayleyCoordinates.lean": {
+    "executable_token_sha256": "54ebc09b66ccb840dfc95bc93cfca86700ba7555f330f94e8fa371db154f5903"
+  },
+  "SineBetaMom/CayleyJacobiLaw.lean": {
+    "executable_token_sha256": "575cf6b4176a0271693687c5c71123fd31391a69a218ddf6ce97cc6c271878b0"
+  },
+  "SineBetaMom/CayleyOrderedConvergence.lean": {
+    "executable_token_sha256": "b16ded2582e1121931ae7ff1d6344de388ae410b31eb7a761379379fbdfd1b42"
+  },
+  "SineBetaMom/CayleyOrderedLaw.lean": {
+    "executable_token_sha256": "56747807f7035e3d236c678402abc6c4c2459199ee16a184e92987cc8431e2d6"
+  },
+  "SineBetaMom/CayleyPolynomial.lean": {
+    "executable_token_sha256": "065fdc586c16f9bd8507fd2198385af1ebe4a18e56116e51b27e1613de30eb18"
+  },
+  "SineBetaMom/CayleyWeight.lean": {
+    "executable_token_sha256": "fcb083473441381134acc964b0511816494e4b22f8fcaaaf285799ac60799b25"
+  },
+  "SineBetaMom/ChartDensityChange.lean": {
+    "executable_token_sha256": "01483b5b05b1a488f1e3517f104e1e657855bcbdc282531927ef17c517885283"
+  },
+  "SineBetaMom/ChordGeometry.lean": {
+    "executable_token_sha256": "55fbf89f1645e60061402ab774f5978c7160b6da20193e1f149bff1ef913d3f9"
+  },
+  "SineBetaMom/CircleRotation.lean": {
+    "executable_token_sha256": "0f9ae55c15e9f9e05662e2ac5e68644e7ba0d88d22d6af7070da82ac4071613c"
+  },
+  "SineBetaMom/CircleTaylor.lean": {
+    "executable_token_sha256": "953934ff349e3720b040a59465930e57affee3381cf0d667d22c4f7ad964c08b"
+  },
+  "SineBetaMom/ClosestPair.lean": {
+    "executable_token_sha256": "9f2d4ad2526b8217d9ea8080a04ce36bb9140f5e69ad87b604af0ed33b7da2e3"
+  },
+  "SineBetaMom/CoefficientMomentDerivative.lean": {
+    "executable_token_sha256": "839da981e47f6cc81c3b94f9e4174e9bfa6890d3f0c3cda1fdd668c579f1c389"
+  },
+  "SineBetaMom/CompactSpectrumStability.lean": {
+    "executable_token_sha256": "bca7da37b956d627afcf7572081fbb7c032f17a6309554a98b37c23a467ef00f"
+  },
+  "SineBetaMom/CompactSpectrumStabilityBasis.lean": {
+    "executable_token_sha256": "8a06530a0a67ba8639373725c2543a3e0d9b9f5892be8ea6f8170f4dd907d508"
+  },
+  "SineBetaMom/CompactSpectrumStabilityDirac.lean": {
+    "executable_token_sha256": "da796a32caf4bf3e88432cb35034d03a96130d185a79ac673cc12b6fbaf45388"
+  },
+  "SineBetaMom/CompactSpectrumStabilityMultiplicities.lean": {
+    "executable_token_sha256": "446ac49711b2be8a9584054b131ef77d84ca0bc371824e9ae8d252439148c80e"
+  },
+  "SineBetaMom/CompactSpectrumStabilityOrder.lean": {
+    "executable_token_sha256": "e3ee56261b94aeae2629e43c5ef52a33aec6c53e14dfa09b8e4c78ab031f09a9"
+  },
+  "SineBetaMom/CompactSpectrumStabilitySquares.lean": {
+    "executable_token_sha256": "572d6206150e20a00ea992b4f295e08a6e1a997d2eeb16c7468173db4e69991f"
+  },
+  "SineBetaMom/CompactSpectrumStabilityWeyl.lean": {
+    "executable_token_sha256": "16aa1879bfb7ec08e6c1fc9a71f9f69b55665d752d20f1f170f350d9064d8bc0"
+  },
+  "SineBetaMom/CompactSpectrumStabilityZeros.lean": {
+    "executable_token_sha256": "ec8e2d3e612f73ee645e19d661c29c464164fe5cced355871d232c7638f40f55"
+  },
+  "SineBetaMom/ConditionalCauchySchwarz.lean": {
+    "executable_token_sha256": "0e40232cb23b08203bc7203b45f42931b37b846100d2a8e51d02895f5c5180fe"
+  },
+  "SineBetaMom/ConditionalEndpointTransformation.lean": {
+    "executable_token_sha256": "d7f1d570ed486549c4b5b98a053a71bdb8949f91a0ffb0bfd16071c45a4212e1"
+  },
+  "SineBetaMom/ConditionalGrowth.lean": {
+    "executable_token_sha256": "9f8677a138da79be0c7e87afc90f00d6ceb2f53bbad5c87a6a1a06ef345b4380"
+  },
+  "SineBetaMom/ConfluentVandermonde.lean": {
+    "executable_token_sha256": "d0f7d24a2b3a97a8e5562f3d8e0edab1a8fa071f7e1ac9c6a55a212b69ee7f19"
+  },
+  "SineBetaMom/Constants.lean": {
+    "executable_token_sha256": "8521d6b86dd69b4d7a735bc78b17ed3698ee22bf9462572e1072bb65b3a835b7"
+  },
+  "SineBetaMom/CorrelationDensityLimit.lean": {
+    "executable_token_sha256": "6154c3613e6f229e26e472ebe830949f6feda8e5577057a17aba16102de44b0b"
+  },
+  "SineBetaMom/CorrelationLimit.lean": {
+    "executable_token_sha256": "f728468150bf27a656449f93d1e0f116a2951e98c1d1374180cb026ef0584705"
+  },
+  "SineBetaMom/CorrelationPrefactor.lean": {
+    "executable_token_sha256": "f723069e34cc7c3754725eb129a266075d764847adb4b33d2512e9e2f2470767"
+  },
+  "SineBetaMom/CosineLaplace.lean": {
+    "executable_token_sha256": "4f87c45a68de77f32a43bea3014df0fde3c43f0721924c3a21f73f1ac7051af3"
+  },
+  "SineBetaMom/CountableObservationCoupling.lean": {
+    "executable_token_sha256": "202014c52ed7b4fd927bcbaedbf0ac3507f84d429ccb3658409530b4d473d167"
+  },
+  "SineBetaMom/CountableObservationCouplingKernel.lean": {
+    "executable_token_sha256": "efff552d6e51873f76edf2c2d179b9434257c09034b0435d28390d021c126c87"
+  },
+  "SineBetaMom/CouplingTransfer.lean": {
+    "executable_token_sha256": "544b7280bf30813de54d1487ab9002180b9497f9c1b77726ae3494d6882c630f"
+  },
+  "SineBetaMom/DensityCoupling.lean": {
+    "executable_token_sha256": "ffb24d0d7943e186e66ac8b1135132818b278c92ee30874f6212b85ce202ad6c"
+  },
+  "SineBetaMom/DiracCanonicalAffine.lean": {
+    "executable_token_sha256": "63c83a740918d3a8228e8130da5db92abcbf40ee98fdbddde87617fdbdda344e"
+  },
+  "SineBetaMom/DiracGreenAction.lean": {
+    "executable_token_sha256": "67bbdd7737db19edd38f2b7ff4e259112cb32410263fe7ebcbfd8052627b3083"
+  },
+  "SineBetaMom/DiracGreenContinuous.lean": {
+    "executable_token_sha256": "69c1a90b3850a3c2fe15d4163de573cea67639974c074fa88495b1df018b28b7"
+  },
+  "SineBetaMom/DiracGreenDifferential.lean": {
+    "executable_token_sha256": "261dc397fb49c4eb0d376aec67d06128f9a19827f6235851357a38e014845712"
+  },
+  "SineBetaMom/DiracGreenEigenfunction.lean": {
+    "executable_token_sha256": "a62ed5821043928ff9c44cd30ca0781ccdf23c76f156064fd2661d81842fd764"
+  },
+  "SineBetaMom/DiracGreenEigenvalue.lean": {
+    "executable_token_sha256": "6a8d5295d1dbaf619ccf0992318bf0909ec36d022035df3e3ef94f38a5fa6f74"
+  },
+  "SineBetaMom/DiracGreenIntegrable.lean": {
+    "executable_token_sha256": "3d769fc10a7aceed81500ccb6f10b655bad6147049f337d4f8e960ffdd3780f6"
+  },
+  "SineBetaMom/DiracGreenKernel.lean": {
+    "executable_token_sha256": "6aea9978d31ed1e23dcbbb85904fd9cfba59528b989bb6582c58445e25498aba"
+  },
+  "SineBetaMom/DiracGreenLeftBoundaryReverse.lean": {
+    "executable_token_sha256": "eb250d64d31bf8b217ff1529a78653c025e318009939e99e644dfa2d951538f0"
+  },
+  "SineBetaMom/DiracGreenLeftKernel.lean": {
+    "executable_token_sha256": "53557d85cf1e47d755b5749331655949556acce245e99f2a23d520144cbb96f1"
+  },
+  "SineBetaMom/DiracGreenLeftPower.lean": {
+    "executable_token_sha256": "7139c4d101810de67a1058f624686f831d14448dd532c53ce45986099079d334"
+  },
+  "SineBetaMom/DiracGreenLeftPowerPrimitive.lean": {
+    "executable_token_sha256": "99f1dc95ddce735c128580eb0cb26681e228bff29b7f9932452732338eba753c"
+  },
+  "SineBetaMom/DiracGreenLeftSingular.lean": {
+    "executable_token_sha256": "c69c694f8899f8702e6b16efcf16c93b174605954ca6b171a8902a0b8ef0ec65"
+  },
+  "SineBetaMom/DiracGreenMultiplicity.lean": {
+    "executable_token_sha256": "ba4a1755b4d545ca100a533281ef6a027694eff46f046d0ac6f01139a5862465"
+  },
+  "SineBetaMom/DiracGreenSingular.lean": {
+    "executable_token_sha256": "5f6d0aaff0a532d8f7c96fb72ec2cd3ea44a17fa5f827288137b3af6ed40dc20"
+  },
+  "SineBetaMom/DiracKernelL2.lean": {
+    "executable_token_sha256": "3365805528db0981311d9aabafac44267bbbe8605aa0dff96e816eafcdfc0c9f"
+  },
+  "SineBetaMom/DiracPowerEnvelope.lean": {
+    "executable_token_sha256": "02880a576532c3b1c0b8e15b796edd1841e126022642507869fdd4712cdd2fb3"
+  },
+  "SineBetaMom/DiracReflectRotate.lean": {
+    "executable_token_sha256": "342d1d2b1261a2acb1d466a077398249160801bac71b5efe4781ca00be66691e"
+  },
+  "SineBetaMom/DiracReflectRotateL2.lean": {
+    "executable_token_sha256": "a2237a7f47ec80f7f3f30193770699430b4a445b05a506dcd6618f084eb40540"
+  },
+  "SineBetaMom/DiracReflectRotateMeasure.lean": {
+    "executable_token_sha256": "6a6607ca94807616621c8693a2ba7a60e4bdb3f892f8603f022afe4d338127f5"
+  },
+  "SineBetaMom/DiracReflectRotateMobius.lean": {
+    "executable_token_sha256": "45c78abc00e213bd49ea94313fd80fabebd365a55a4f2446ba44ec596be358ed"
+  },
+  "SineBetaMom/DiracReflectRotateOperator.lean": {
+    "executable_token_sha256": "2404f5903c6fe2d0b7dfdfb85693bd38fcf4a8377909d2f62cb7fc310ff7aa3a"
+  },
+  "SineBetaMom/DiracReflectRotateSpectrum.lean": {
+    "executable_token_sha256": "881d5a8e80ff0e5b62d8ece14ad7f950efac452221d4c3e55d13fdf302dc2490"
+  },
+  "SineBetaMom/DiracResolventBounds.lean": {
+    "executable_token_sha256": "d1f40421fb15e6cecb520544d39e72ba1f33f62b2832f3b52bda7b9b0305880a"
+  },
+  "SineBetaMom/DiracResolventConvergence.lean": {
+    "executable_token_sha256": "9eaade9470272e5fbc65ac0dbe7f867eca4cd46d2074cebff3da13547cacdc81"
+  },
+  "SineBetaMom/DiracResolventKernel.lean": {
+    "executable_token_sha256": "5f779be3b14eff72f01d9da330e945b338968572a5fe0690ee34f151d5d73085"
+  },
+  "SineBetaMom/DiracResolventOperator.lean": {
+    "executable_token_sha256": "7e3982e96920959f49e46118f109accfc708314d9d87804c9ec71add28c4e117"
+  },
+  "SineBetaMom/DiracResolventProbability.lean": {
+    "executable_token_sha256": "2f040790247042da10a3d2fbe6f593242555463ca055f415ce038b4b4c68a5aa"
+  },
+  "SineBetaMom/DiracResolventProbabilityDeterministic.lean": {
+    "executable_token_sha256": "5b0f567aabd5f50cfb727c949043b343646614c1da495caada143276373244d6"
+  },
+  "SineBetaMom/DiracResolventProbabilityFiniteMark.lean": {
+    "executable_token_sha256": "e9c5ddbe59e872fc0b3196ca001a145a2f12d298ea1f384b5b02d3a777151e2b"
+  },
+  "SineBetaMom/DiracResolventProbabilityJacobi.lean": {
+    "executable_token_sha256": "b445a6bb7d4589b494673d0886fae8a870f815a5c099095770c9c68bd17e5334"
+  },
+  "SineBetaMom/DiracResolventProbabilityMark.lean": {
+    "executable_token_sha256": "8a03d1398cf4ce98c381dd183aa0c75dfbaf727b134ab3e8ba68abc6c8f803eb"
+  },
+  "SineBetaMom/DiracResolventProbabilityRawMark.lean": {
+    "executable_token_sha256": "26393aad7a97e1c5096c73a02080fbad7767b6e6cfdabcf9be29a1e178497d33"
+  },
+  "SineBetaMom/DiracResolventProbabilitySubsequence.lean": {
+    "executable_token_sha256": "828e05a47a0e98bed4ba85042e7ea17e93bf462f067b9ff324693165a24287d6"
+  },
+  "SineBetaMom/DiracResolventProbabilityTight.lean": {
+    "executable_token_sha256": "a595d10bc8718bc12498cdf6bd9a0d49544a732ad0addd208b199e6259d5b8d6"
+  },
+  "SineBetaMom/DiracResolventRecoupling.lean": {
+    "executable_token_sha256": "3a739e94d787bf2134f512acaf6f4a5e69b4eabae4b57c228679b6e97930a4a3"
+  },
+  "SineBetaMom/DiracResolventRecouplingFinite.lean": {
+    "executable_token_sha256": "73ad840150add5a48ef684e108ef41bdfe51ce43d5705cfffe0e36fbeba89fc6"
+  },
+  "SineBetaMom/DiracResolventRecouplingObservable.lean": {
+    "executable_token_sha256": "83ef2126a08546093fe01985ed161528b749064a1a80daebca54a6bd07816fdf"
+  },
+  "SineBetaMom/DiracSecularConvergence.lean": {
+    "executable_token_sha256": "115796997f137366dbf472cf324166c535c2407da23b6c5ffffed684864300e9"
+  },
+  "SineBetaMom/DiracSpectralMeasurable.lean": {
+    "executable_token_sha256": "8044edbf997f1b0d5e32f586d0e68cc76b2d11bfc335be417dc1dfe4d9a1d77e"
+  },
+  "SineBetaMom/DiracSpectralMeasurableCounts.lean": {
+    "executable_token_sha256": "351f2abd6d30247f0423187cfa160ae3d97ea5016ddf9f5f0ec724a57b3b5e4f"
+  },
+  "SineBetaMom/DiracSpectralMeasurableKernel.lean": {
+    "executable_token_sha256": "419935100d920d2b3f987e9694d29e39ec60cc6406f98379c783871b71886f35"
+  },
+  "SineBetaMom/DiracSpectralMeasurableValues.lean": {
+    "executable_token_sha256": "22be18b834bb4b316baf6798938ef0ccb63deea868def5d73f3566de75814a8e"
+  },
+  "SineBetaMom/DiracStepBounds.lean": {
+    "executable_token_sha256": "382c3185bfe25f24ca0cad25970bee4c9e3026676f5b646ce98076bf84ab2313"
+  },
+  "SineBetaMom/DysonBridge.lean": {
+    "executable_token_sha256": "fa63a86155a80a70d6395f10afbe5aafc14a45036806eb771eaa8f191466a0e5"
+  },
+  "SineBetaMom/Ensembles.lean": {
+    "executable_token_sha256": "3e6565cfbf5ce80176b246380f27372aa465f75544f79fe6f54609cb2b0db3b9"
+  },
+  "SineBetaMom/FiniteAngleObservation.lean": {
+    "executable_token_sha256": "8c79302fd248bbfbd46da16e0e457a101ca3bfe1ef5acc39ff77c7ae5625167b"
+  },
+  "SineBetaMom/FiniteCorrelation.lean": {
+    "executable_token_sha256": "0c78a8e1eaf583716b3bf1c4d600b1e5ff7b6c7b97dcb0fe70a0a41914e2473f"
+  },
+  "SineBetaMom/FiniteCorrelationBound.lean": {
+    "executable_token_sha256": "9381f35edb7b5af54f206c99043380796e710bcce13f0e016bfc00c6fd42e8dd"
+  },
+  "SineBetaMom/FiniteCountMoments.lean": {
+    "executable_token_sha256": "fd8ffcd0770b746a4e199555ec44e3773462773d1c9cb0e69053333b13ee5c32"
+  },
+  "SineBetaMom/FiniteFactorial.lean": {
+    "executable_token_sha256": "b77d866feec7398bf0df92ed8e28ab11b5fdfd4b9fdba04f7c473ffa1dff771a"
+  },
+  "SineBetaMom/FiniteJacobiCanonicalReal.lean": {
+    "executable_token_sha256": "eb19d5953ea1709389c305f320594c04b46246e6d1facc8ec983c0772d3dde09"
+  },
+  "SineBetaMom/FiniteJacobiCanonicalRealBoundary.lean": {
+    "executable_token_sha256": "8e6ae73cb8cc84340649034b7f16e21c52065c98be244b1882aabf113de8c8d4"
+  },
+  "SineBetaMom/FiniteJacobiCanonicalRealL2.lean": {
+    "executable_token_sha256": "ad3715a8921922a2ef2e1afc1edbb04d0277782f2612e022c25ecb2cbacdc5c3"
+  },
+  "SineBetaMom/FiniteJacobiCanonicalRealODE.lean": {
+    "executable_token_sha256": "2f07cc489bd8f2b3fd630bb24ffb7647f312c5a54d1ab0eb9be9cf0fda7b53cc"
+  },
+  "SineBetaMom/FiniteJacobiDirac.lean": {
+    "executable_token_sha256": "15c230bf8e1df95329896fdafc159014de90a294e355622cc48b892d80705be2"
+  },
+  "SineBetaMom/FiniteJacobiDiracCell.lean": {
+    "executable_token_sha256": "f4f663ae79a3634e1634da8d5ea1c5e7898101992f88079c3263404ab45490cb"
+  },
+  "SineBetaMom/FiniteJacobiDiracLaw.lean": {
+    "executable_token_sha256": "1bcb06aa6d3288cf153023aefedef1762a345bb0a7719e1ad5f755afbaec3cb4"
+  },
+  "SineBetaMom/FiniteJacobiDiracMatrices.lean": {
+    "executable_token_sha256": "a8da346f93e9aa725e98e2a218903ee8d5dc948b2a784efed883a194c521dd21"
+  },
+  "SineBetaMom/FiniteJacobiDiracODE.lean": {
+    "executable_token_sha256": "a0aae7e93ff481f2c9cf5a53dfd98a3919fbdf23f1aeb903be55a458c05e9335"
+  },
+  "SineBetaMom/FiniteJacobiDiracPath.lean": {
+    "executable_token_sha256": "2b419cbbc23bf5d7bc811f177b8e85035aa3e599d3c57cdd3b950f061986318e"
+  },
+  "SineBetaMom/FiniteJacobiDiracTrace.lean": {
+    "executable_token_sha256": "77540fe4d26331323c068f5d6b1ac8ebbb3626abf3b41621d93e426411be129c"
+  },
+  "SineBetaMom/FiniteJacobiDiracTracePath.lean": {
+    "executable_token_sha256": "e9cddf593946df9332e55b01c4eb3db1fe7b69ddb4d62c22b63cb1ff0c3c52ed"
+  },
+  "SineBetaMom/FiniteJacobiDiracTransfer.lean": {
+    "executable_token_sha256": "c3da9000e40eba0b085d834f942281ebbb19857d1f6b9d6556fdbc6435550cf8"
+  },
+  "SineBetaMom/FiniteJacobiDiracZeros.lean": {
+    "executable_token_sha256": "0948c8880bf0867f0d0f7a376252d0ecce171ad3018002f9b64921f20c833117"
+  },
+  "SineBetaMom/FiniteJacobiDirichletLaw.lean": {
+    "executable_token_sha256": "f1b6871be218fd5b51204e6ae2b4e6b00c82742a2ecbf658f9a237ec984ce608"
+  },
+  "SineBetaMom/FiniteJacobiGreenBounds.lean": {
+    "executable_token_sha256": "745b626a7ff0b0f85bf9ca67d0fb6d19799c841bc6371cb27b6a3e6ae2ded7f9"
+  },
+  "SineBetaMom/FiniteJacobiGreenSpectrum.lean": {
+    "executable_token_sha256": "227eb609e35f298d5779f679f7922e3ffb59e30e39564e2bc730db120fcc4b32"
+  },
+  "SineBetaMom/FiniteJacobiModifiedLaw.lean": {
+    "executable_token_sha256": "c3806f7fcf5e1c9a46d8036c7a8095c29f20bac62d942ae6db987453db2c7372"
+  },
+  "SineBetaMom/FiniteJacobiSecularProduct.lean": {
+    "executable_token_sha256": "13b5dc347eb3d2f61f0da4c99f2aa1245b7c0170e50824f590d6e811dc36bde4"
+  },
+  "SineBetaMom/FiniteJacobiSecularProductAnalytic.lean": {
+    "executable_token_sha256": "a36aa64a49b369b8ee7371de61264259062d16696af9e70c2fee4bfef33bb98a"
+  },
+  "SineBetaMom/FiniteJacobiSecularProductDerivative.lean": {
+    "executable_token_sha256": "2eaf9d8ddf9da020fbeba4dcad5185dbc9bc2c373d3fba604cb5677c948e0dc4"
+  },
+  "SineBetaMom/FiniteLabelRestoration.lean": {
+    "executable_token_sha256": "281cf6f5e6140d665fdf028b741f621414bee4b50900f13b332860860a750504"
+  },
+  "SineBetaMom/FiniteLaws.lean": {
+    "executable_token_sha256": "c27eca1a5a936f895c4fe97199977d20a37f5b53758ded054621268ccbe72b6d"
+  },
+  "SineBetaMom/FiniteOPUC.lean": {
+    "executable_token_sha256": "4e9dc357027b77755a6fbcc74d43f5c03f6ba0a7902fefb0e8924068ecab182e"
+  },
+  "SineBetaMom/FiniteOPUCChart.lean": {
+    "executable_token_sha256": "90058d1b05073ba09c60db7598984ade18beb315f5fd5213cbfe0478091436f5"
+  },
+  "SineBetaMom/FiniteOPUCChartCut.lean": {
+    "executable_token_sha256": "408ac5c00a43fc8d167d5487b52aa147739e5cdc16ee50624c684bd90bb8caa2"
+  },
+  "SineBetaMom/FiniteOPUCDeterminant.lean": {
+    "executable_token_sha256": "81dc05092a61c6efb72ce94929e687e7648b5cdf34af1b148491357c497d8611"
+  },
+  "SineBetaMom/FiniteOPUCMoments.lean": {
+    "executable_token_sha256": "47dc77ec44bf9b176dab3e2d713721f560a2d5b894774cf0ad538b62d2df127b"
+  },
+  "SineBetaMom/FiniteOPUCOrthogonality.lean": {
+    "executable_token_sha256": "5e2b6acd0fbaec7288d8549758f684e3c23198f66dd08ee5b46d312c746b8793"
+  },
+  "SineBetaMom/FiniteOPUCRegularity.lean": {
+    "executable_token_sha256": "0aaf2d687ab22432b5581460e7aa8f1a4f4fedfda7458441e75d4e2248ee7349"
+  },
+  "SineBetaMom/FinitePermutation.lean": {
+    "executable_token_sha256": "b6ef6927c37ad599c0413a48f4b03ba851cea1a294141eb1b19a2284afe05df0"
+  },
+  "SineBetaMom/FiniteTargets.lean": {
+    "executable_token_sha256": "f65e86a844d85f163d883d52ac0ca7e27b5d4d7d92527e17c6ab161d05e16e47"
+  },
+  "SineBetaMom/GammaShiftAsymptotic.lean": {
+    "executable_token_sha256": "a47cb5579a4adf5467aa664fa2b723b8fbc4f275db2fce4d4007a0f0aeb68d40"
+  },
+  "SineBetaMom/GammaShiftMainTerm.lean": {
+    "executable_token_sha256": "9f93d474e0439357aa4ec93663c41c1278d60d17428c8dcb74d5dcadb32693de"
+  },
+  "SineBetaMom/HaarCircleMoment.lean": {
+    "executable_token_sha256": "6fa4b0dad607770acbe034378272ef1b0e8f86406b4582de3e8167d7d5f86bdc"
+  },
+  "SineBetaMom/HyperbolicBrownianMeasurable.lean": {
+    "executable_token_sha256": "7f75ac6cf09ec0443dcd3300eba40151beb98e47bd39ea936b39447877fe1b0c"
+  },
+  "SineBetaMom/HyperbolicBrownianPath.lean": {
+    "executable_token_sha256": "412e80a1d0c3b213537cdfb64bc4f5a840fb9becdbcddedf806ccbf3adc3fc90"
+  },
+  "SineBetaMom/HyperbolicBrownianSpectrum.lean": {
+    "executable_token_sha256": "3fd52eb0a2abeded5ead804d4a287ba5db21c71c7423b98fc275e57ffac9cecb"
+  },
+  "SineBetaMom/HyperbolicClockLaplace.lean": {
+    "executable_token_sha256": "f3c1bf5f42a11f77d0af5aceabf12f55a504916ba4c17f6f814db11b7f37f144"
+  },
+  "SineBetaMom/HyperbolicClockLaplaceBrownianGrid.lean": {
+    "executable_token_sha256": "b3c40bb8d2c1d9c51a10ffc4a571e7e69a3b6c991ef494a15a51cf5c1fd8f2fd"
+  },
+  "SineBetaMom/HyperbolicClockLaplaceGaussianStep.lean": {
+    "executable_token_sha256": "49c1cf3726db0e2cd3aa83fbab2e243add705769b2d1d64b563636e57a43f880"
+  },
+  "SineBetaMom/HyperbolicClockLaplaceKernel.lean": {
+    "executable_token_sha256": "26f09cbf4c030235ade99082b9a9db96571c90ebfb1a487a80fb220fec53e0e8"
+  },
+  "SineBetaMom/HyperbolicClockLaplaceLaw.lean": {
+    "executable_token_sha256": "ec466765919eaf39bfac0224a69f1e77144170a059357d690e4a26e5dc12b31c"
+  },
+  "SineBetaMom/HyperbolicClockLaplaceODE.lean": {
+    "executable_token_sha256": "34c04e39a8a3c63996b45f7dd9526b32c3035f4bdb9910f194416386e37d34f6"
+  },
+  "SineBetaMom/HyperbolicClockLaplaceTaylor.lean": {
+    "executable_token_sha256": "2aa3de28445981a37c040e6793e99ffac5a0824a3b2b67d7e9565fc24c6ea369"
+  },
+  "SineBetaMom/HyperbolicClockLaplaceTransform.lean": {
+    "executable_token_sha256": "b422e5cafc3af3d1cc3097b36f2de408745f91cb38b540b736f53b2d57a12bc8"
+  },
+  "SineBetaMom/HyperbolicClockLaplaceUniqueness.lean": {
+    "executable_token_sha256": "7ceddafa6186d6e4d996758e96f28395b92c260f63b14ae1a0bd423070981edc"
+  },
+  "SineBetaMom/HyperbolicClockLaplaceWalk.lean": {
+    "executable_token_sha256": "ed99cc059a4f0685f6c8f8de4b537900edd6cf06f0b2f51e2b3b327342814972"
+  },
+  "SineBetaMom/HyperbolicConditionedGenerator.lean": {
+    "executable_token_sha256": "18c8e649ef3e7b8adcaddd6f05ead6c87c88b29086430642d2fd002326b61d6d"
+  },
+  "SineBetaMom/HyperbolicConditionedGeneratorDoob.lean": {
+    "executable_token_sha256": "78069d8efe6eb486115f585d3e313b9ef22922a21530421b45622a3bc0fed028"
+  },
+  "SineBetaMom/HyperbolicConditionedGeneratorRotation.lean": {
+    "executable_token_sha256": "c4599c5ae39f485d56206898344860b352d0e34a776733fa88b0ed0cd784da89"
+  },
+  "SineBetaMom/HyperbolicEndpointDoobLaw.lean": {
+    "executable_token_sha256": "347594e1af6da4e15fb3a03d2eb6111c9a48d16634b01926bab2cfd5f9bf3095"
+  },
+  "SineBetaMom/HyperbolicEndpointDoobLawConsistency.lean": {
+    "executable_token_sha256": "3a003c9304dbcebc74a7d4526a764dd208d7c121ec51d6100ccbf4eea624d830"
+  },
+  "SineBetaMom/HyperbolicEndpointDoobLawDensity.lean": {
+    "executable_token_sha256": "12ce1a68fc6784ccff444c059259ee42fca24ec5976cacdb6047c4332f93b68b"
+  },
+  "SineBetaMom/HyperbolicEndpointDoobLawJoint.lean": {
+    "executable_token_sha256": "f206e09c263624bbb024fd035a2fe6dd7c6d37ae097ed47f0f2104113727d8a0"
+  },
+  "SineBetaMom/HyperbolicEndpointDoobLawNormalization.lean": {
+    "executable_token_sha256": "fd95b8524897938a477bc2711031c74a7f5d27980dd15788473a125f4922c5c3"
+  },
+  "SineBetaMom/HyperbolicEndpointLikelihoodBrownian.lean": {
+    "executable_token_sha256": "b506e97469bfcd630611fb96a852bfef309effc07fb107ecc95f868b146edc87"
+  },
+  "SineBetaMom/HyperbolicEndpointLikelihoodMeshError.lean": {
+    "executable_token_sha256": "8b5cca122c403ceda44b2bdfad21806e7e6e425d564268e96f31abe2e5d6747b"
+  },
+  "SineBetaMom/HyperbolicEndpointLikelihoodRemainder.lean": {
+    "executable_token_sha256": "2942adc2d730db1a56fc2ff0a0d99521fa591bbd3608385ca78e3e11dd1aada1"
+  },
+  "SineBetaMom/HyperbolicEndpointLikelihoodStep.lean": {
+    "executable_token_sha256": "60b24c854ef3aed0e7907d96f2ff5e916cae0ba9d425fa9aa04ea03cd4eee51b"
+  },
+  "SineBetaMom/HyperbolicEndpointLikelihoodUniform.lean": {
+    "executable_token_sha256": "285236bfdad654172afd33968644057028d604e0ac79106b3bde4e0dddee3809"
+  },
+  "SineBetaMom/HyperbolicEndpointLogWeight.lean": {
+    "executable_token_sha256": "b412683c339baf133ddebf3bb56b08cee6e7a0c9836e30b2b4516078f9ef5e63"
+  },
+  "SineBetaMom/HyperbolicEndpointLogWeightCompensator.lean": {
+    "executable_token_sha256": "a873c5f60f90f63e2a3f180520125684714d3091f1eb7b02b14d20360c019449"
+  },
+  "SineBetaMom/HyperbolicEndpointLogWeightGlobal.lean": {
+    "executable_token_sha256": "226e31cb0273a755e75a11dd3a6411d2fd02e39c15c75e5af447a5cb200752ab"
+  },
+  "SineBetaMom/HyperbolicEndpointLogWeightLogHeight.lean": {
+    "executable_token_sha256": "6ddd96b1c4839f2cc9631e985c39e9c3e784329e8c7e0042c1946830721f0f07"
+  },
+  "SineBetaMom/HyperbolicEndpointLogWeightStep.lean": {
+    "executable_token_sha256": "e8df0f55930de4af1cac1fe477ea424882dd5a1f6a67cc8d379d2fe5c0b9c85a"
+  },
+  "SineBetaMom/HyperbolicEndpointLogWeightTaylor.lean": {
+    "executable_token_sha256": "7f3b275432264d20046818a8d832612005e9f33efb11c978024ecebdff051178"
+  },
+  "SineBetaMom/HyperbolicEndpointPearson.lean": {
+    "executable_token_sha256": "e213f70c6e781a332ba470d955dd3bc7a6b53b92d3ebc7a5f2e4ee4a09cc1b12"
+  },
+  "SineBetaMom/HyperbolicEndpointPearsonAffine.lean": {
+    "executable_token_sha256": "e743c1062e3057e0de6feca372b905940288201743fbc89a248401c3c0dd03a2"
+  },
+  "SineBetaMom/HyperbolicEndpointPearsonDensity.lean": {
+    "executable_token_sha256": "36046b3e4cadc97df894e87ed32fd5711eeb94de2afd304fe23153f5ae9bc63a"
+  },
+  "SineBetaMom/HyperbolicEndpointPearsonMixture.lean": {
+    "executable_token_sha256": "43832195d0756d0b6f8a37b3d903cfe48ddadc04b214b70aed06b53435fa2797"
+  },
+  "SineBetaMom/HyperbolicEndpointRestart.lean": {
+    "executable_token_sha256": "bfdc2eed2668a88b2e48a0175ce7dd6222848449885dbeff54d478524dce3884"
+  },
+  "SineBetaMom/HyperbolicEndpointRestartAffine.lean": {
+    "executable_token_sha256": "2881fdd323f8e5316341229cb65a094bc9c9d25036e1402d5773167e4c30aeb2"
+  },
+  "SineBetaMom/HyperbolicEndpointRestartBrownian.lean": {
+    "executable_token_sha256": "12e87df8933aa751ace20e8ac1468722dac1b58fb95435e0935e078df9ffae02"
+  },
+  "SineBetaMom/HyperbolicEndpointRestartClock.lean": {
+    "executable_token_sha256": "936d6c8f48310d52596d446a074420c3b313bc7bed7f80b699e16418d4159a09"
+  },
+  "SineBetaMom/HyperbolicEndpointRestartHistory.lean": {
+    "executable_token_sha256": "3ef51f979905f0313abeb235ed0144df4d4fbff8e547f362289563ad7d658690"
+  },
+  "SineBetaMom/HyperbolicEndpointRestartObservation.lean": {
+    "executable_token_sha256": "958fdedd6ddb19c6fd876148dcc6188266fb67e9c6c793a972ffcab751aab639"
+  },
+  "SineBetaMom/HyperbolicEndpointSourceAdapted.lean": {
+    "executable_token_sha256": "e67650f3389f7bb35c430de462d28d12c3fbacf8fc1345955b7e1b1d001b07b4"
+  },
+  "SineBetaMom/HyperbolicEndpointSourceConditional.lean": {
+    "executable_token_sha256": "7512edf69ec2dc16db16d79dcb30cf46782a728056530c81b49fc2d4a625bb90"
+  },
+  "SineBetaMom/HyperbolicEndpointSourceConvergence.lean": {
+    "executable_token_sha256": "7b57e0cb8e4651e4e5960adc877e11273d2e839abebfcb6aca78d8fd072ad2c5"
+  },
+  "SineBetaMom/HyperbolicEndpointSourceDoob.lean": {
+    "executable_token_sha256": "70a9050f744ed7b0541f4fb93d9f1e4f5e9764463bfb2fb6cec9511cf739b806"
+  },
+  "SineBetaMom/HyperbolicEndpointSourceDriver.lean": {
+    "executable_token_sha256": "e520b89b2ede8559553d637646cb5abfcde3dff8c4679f52a534c4ded823a293"
+  },
+  "SineBetaMom/HyperbolicEndpointSourceEndpoint.lean": {
+    "executable_token_sha256": "6beb589ba4ef7ae6fd2950be0d65cc9f42f77b4a5ce3b7287c1f843e0c0e2fa0"
+  },
+  "SineBetaMom/HyperbolicEndpointSourceFiniteGeometry.lean": {
+    "executable_token_sha256": "1e04a02af73107d22e02502b024efabdab2633b2f2013a18348978cbac50c66c"
+  },
+  "SineBetaMom/HyperbolicEndpointSourceFullLaw.lean": {
+    "executable_token_sha256": "a1815a3fe93988e01ae6fd88709a951e1b90e8243fde487e839213f09675a220"
+  },
+  "SineBetaMom/HyperbolicEndpointSourceGeometry.lean": {
+    "executable_token_sha256": "aca52548155e4fb958886cb71755570ef659d53d534830ddb6072759736def49"
+  },
+  "SineBetaMom/HyperbolicEndpointSourceHorizontal.lean": {
+    "executable_token_sha256": "f08c1ed7a07966f639ee89811211eb6108707b5f331f2e282085dec0877c60b0"
+  },
+  "SineBetaMom/HyperbolicEndpointSourceKernelMap.lean": {
+    "executable_token_sha256": "85678b6627e4991b806f37048418a6651f51b17a5f3185c4352a7fb2a780d65a"
+  },
+  "SineBetaMom/HyperbolicEndpointSourceRawGeometry.lean": {
+    "executable_token_sha256": "eb1135e84366865bff5ba35592ed65ca1e00801828ca587ccf654bb52de0179d"
+  },
+  "SineBetaMom/HyperbolicEndpointSourceReflection.lean": {
+    "executable_token_sha256": "3944f612a1f68331c3f2de3495f2dc14495cbdac6d8245cc6398de9016d67f7c"
+  },
+  "SineBetaMom/HyperbolicEndpointSourceRotationTransport.lean": {
+    "executable_token_sha256": "22ff42922c2c54818e20273d73e2d8d14041bfd759f080fc3a0e3e13179cd3c1"
+  },
+  "SineBetaMom/HyperbolicLimitClock.lean": {
+    "executable_token_sha256": "4a43b459c0710994fac9ed54d0af4ff7e21d4f0520c514b1bf0022780d0c997a"
+  },
+  "SineBetaMom/HyperbolicLimitPath.lean": {
+    "executable_token_sha256": "ecad8c039a7f5e18e6f989a83dedb9094c9e857711ad3c0cc916eff959d798bf"
+  },
+  "SineBetaMom/HyperbolicReflectedRotationCoarse.lean": {
+    "executable_token_sha256": "f463fb1b9a6b808122d43eaf6d95005189bc2b347b8bae036ab451b2a9e530c1"
+  },
+  "SineBetaMom/HyperbolicReflectedRotationDriverLaw.lean": {
+    "executable_token_sha256": "ee6aab82aaba8c599ebefd7e9238b3e809d0b291b563b4fe96e316915f687cc5"
+  },
+  "SineBetaMom/HyperbolicReflectedRotationHorizontalDriver.lean": {
+    "executable_token_sha256": "cd894112642e5406a71f1b2e9937f1b8c3dba2826b3e64e5f2cbb98b251803ca"
+  },
+  "SineBetaMom/HyperbolicReflectedRotationHorizontalIntegral.lean": {
+    "executable_token_sha256": "55861371b918c089bdd1d9e7f74476a0374e0914fbe4dc7f70132d929cede6f0"
+  },
+  "SineBetaMom/HyperbolicReflectedRotationHorizontalMesh.lean": {
+    "executable_token_sha256": "1f593aea62e0469d90b8b971fa905452a7e428bdd734a307e3723169f54ae6b2"
+  },
+  "SineBetaMom/HyperbolicReflectedRotationHorizontalStep.lean": {
+    "executable_token_sha256": "5633033e7d7a563837e4aa3245bd3eb08bbb2e5fe15ad03d43d2ab31148adbc8"
+  },
+  "SineBetaMom/HyperbolicReflectedRotationLeftSum.lean": {
+    "executable_token_sha256": "b12b23956192000b08a2676eac0223cef49022c35d3bc16df699a614e19bf7d7"
+  },
+  "SineBetaMom/HyperbolicReflectedRotationPrimitive.lean": {
+    "executable_token_sha256": "318d1ccb2a95409964b34e13ca011dc9f16c00d2ed9b1aab6840f1e30f30cd21"
+  },
+  "SineBetaMom/HyperbolicReflectedRotationStep.lean": {
+    "executable_token_sha256": "e7e212b25c8348fa3ac25ac4d4598ea1f4c1d63ec07faedcf13c46b80fb77d5d"
+  },
+  "SineBetaMom/HyperbolicReflectedRotationTaylor.lean": {
+    "executable_token_sha256": "4e044e0e765bb7d3df2d3e4da969fbfe75eb205978677fda51b26c430ecce4a9"
+  },
+  "SineBetaMom/HyperbolicReflectedRotationWeighted.lean": {
+    "executable_token_sha256": "7dc615227debc2ed987a2b838fba7a3f5d38ef251c56108b6e2eee387bcc5343"
+  },
+  "SineBetaMom/HyperbolicReflectedUpwardAssembly.lean": {
+    "executable_token_sha256": "39aa032baebdd32928b49307ff04296a86c7b3593b1dae31dff8cc94e6f63d10"
+  },
+  "SineBetaMom/HyperbolicReflectedUpwardAssemblyCount.lean": {
+    "executable_token_sha256": "b793621a6702ba1682ac3050363a2e210278845487596ba46a7dc56042cec2a8"
+  },
+  "SineBetaMom/HyperbolicReflectedUpwardAssemblyFull.lean": {
+    "executable_token_sha256": "b4d737f27fc56ecc8742e2e90ce7f70730d459f597429b376ccb58583ca9bba5"
+  },
+  "SineBetaMom/HyperbolicReflectedVertical.lean": {
+    "executable_token_sha256": "fb5bc902753503e30c30d0058b87ff38bc6098c55edd1505e21c7d0a1c902b1c"
+  },
+  "SineBetaMom/HyperbolicReflectedVerticalBase.lean": {
+    "executable_token_sha256": "989097e5d8449428a4ec0d47461ed39b61382b1eb9ed2475ee6317177d5e5d83"
+  },
+  "SineBetaMom/HyperbolicReflectedVerticalPrefix.lean": {
+    "executable_token_sha256": "f2188fd80b75f77dd5f6ca64ae90a76c6bf7d66294b42997daae34acc85cb197"
+  },
+  "SineBetaMom/HyperbolicUpwardFiniteLaw.lean": {
+    "executable_token_sha256": "83dda1560586357109754d89a6c90963c680d9a5b2878c20614dac80a151eebd"
+  },
+  "SineBetaMom/HyperbolicUpwardFiniteLawRealTime.lean": {
+    "executable_token_sha256": "fc2d8fba468d342bbee1846406e9499420ae98feb50194973fbab0e7ba4be8f2"
+  },
+  "SineBetaMom/HyperbolicUpwardFiniteLawStopped.lean": {
+    "executable_token_sha256": "0fe9b3fd4124fc91a5580a41ce80f91a356097ec933e2116a82d63f7ddfd2faa"
+  },
+  "SineBetaMom/HyperbolicWeightedStep.lean": {
+    "executable_token_sha256": "aa112fdc9f843621d9a31c12fc71903c761fad1686848c20f4e647bb89d5f643"
+  },
+  "SineBetaMom/HyperbolicWeightedStepDriver.lean": {
+    "executable_token_sha256": "0c6a9a5f8fb4149dbad4adbb16a0c222cc7a2b96742aeb7beac190c4708b991a"
+  },
+  "SineBetaMom/HyperbolicWeightedStepExistence.lean": {
+    "executable_token_sha256": "4c9ac9ec700c2526795719a85cf1a5616c8eb1966ab6bd96affed75fff8e9659"
+  },
+  "SineBetaMom/HyperbolicWeightedStepFinite.lean": {
+    "executable_token_sha256": "a63c8443290250f5de29bf02cc7548f4eefcad7cd548e52ca2232245f47059c7"
+  },
+  "SineBetaMom/HyperbolicWeightedStepLimits.lean": {
+    "executable_token_sha256": "e3b6b56d831b0f88ecf7de31b47f2631b8b41959cba0e9af561eb179fdacef64"
+  },
+  "SineBetaMom/HyperbolicWeightedStepLocalization.lean": {
+    "executable_token_sha256": "dbf866fdcd1bab65ffc54643edd8f897a268fcd61faf0efe230e7a7860a92277"
+  },
+  "SineBetaMom/HyperbolicWeightedStepMesh.lean": {
+    "executable_token_sha256": "9dc9bdb18b9e218d13fcf67cf6185431aae83b1045003f7da7655f98192e29ee"
+  },
+  "SineBetaMom/HyperbolicWeightedStepRight.lean": {
+    "executable_token_sha256": "e2a549b1f26fa35bee9d42bccff4bcc31abc1a0d3dca1447755412f31276fcd4"
+  },
+  "SineBetaMom/HyperbolicWeightedStepRightReversal.lean": {
+    "executable_token_sha256": "7e0d36a5b9b93ee77784f1884e061163f76abe0d39e0460fc10c165b84274345"
+  },
+  "SineBetaMom/HyperbolicWeightedStepTaylor.lean": {
+    "executable_token_sha256": "b98e8eadceda46d3984085b03f0ffcfdc09add4054b04fb091c56e900fe73bc9"
+  },
+  "SineBetaMom/HyperbolicWeightedStepTaylorBrownian.lean": {
+    "executable_token_sha256": "51e0d3493d4ba3a2a2368956264793a48277b223c29825653c7c10c51d7a6d5f"
+  },
+  "SineBetaMom/HyperbolicWeightedStepTaylorComponents.lean": {
+    "executable_token_sha256": "d1a7b43282b2e07fe8d3afc3086c1a55987d7defa9c7dc7a070cbaca4201621e"
+  },
+  "SineBetaMom/HyperbolicWeightedStepTaylorEnvelope.lean": {
+    "executable_token_sha256": "8a4f55fef42bd9129f914ae3f7265087b0c298ac43c1c2290e3baaa373b8f877"
+  },
+  "SineBetaMom/IndexedSpectrumCounts.lean": {
+    "executable_token_sha256": "284d9bfb3d77c57f77499fed5a231885a31239f315801c4ec358d234c7b2b54a"
+  },
+  "SineBetaMom/IntensityConvention.lean": {
+    "executable_token_sha256": "ebba6a48bca000d95022f2a183fdcdf4d38077a659661eecdcc5526267a4477e"
+  },
+  "SineBetaMom/JacobiGreenBrownianReference.lean": {
+    "executable_token_sha256": "5980226d25c1b3c49bdc0cf3d4035ab6e858a2ca782b5e933867b268a25275de"
+  },
+  "SineBetaMom/JacobiGreenReference.lean": {
+    "executable_token_sha256": "748a6bd05ac8442db768e38f4598123e8d66c8dcc28e7e7d003758d64dd13416"
+  },
+  "SineBetaMom/JacobiGreenReferenceAE.lean": {
+    "executable_token_sha256": "69456304a4fc9004e3c4b1434d82b09cc2d038a381827ab9354cf2513e359f5e"
+  },
+  "SineBetaMom/JacobiGreenReferenceRawArray.lean": {
+    "executable_token_sha256": "9b6c37ed174cc232b832ea59e40991c951da7c3698f66c7446afc193dbc0127f"
+  },
+  "SineBetaMom/JacobiGreenReferenceSpectrum.lean": {
+    "executable_token_sha256": "4de6182c49f5690be340343f0063d8c8266e532e78730603f0b721a90556eb68"
+  },
+  "SineBetaMom/JacobiIntervalCountCoupling.lean": {
+    "executable_token_sha256": "70559c5f73d9d00396d52abc411f97cc95743eb2546db86feab3622517095c09"
+  },
+  "SineBetaMom/JacobiIntervalCountLaw.lean": {
+    "executable_token_sha256": "6106055a07bb38717997ad0ad1ea92c905ea4c41e450c76278338f63bff16522"
+  },
+  "SineBetaMom/JacobiOperatorTransport.lean": {
+    "executable_token_sha256": "229a866a099541a594c7ae89274c6df2b5d2f3bed93ed5a6c6d91a3967c5f045"
+  },
+  "SineBetaMom/KNChart.lean": {
+    "executable_token_sha256": "9593b428827d92bf8a3fddef2eb6e85268e7af42582e0101d4c82a0af27e5a18"
+  },
+  "SineBetaMom/KNChartDensity.lean": {
+    "executable_token_sha256": "b586b153223871e237d766e00d442be18df5425637c32f904c3d273f9de0f22f"
+  },
+  "SineBetaMom/KNChartVolume.lean": {
+    "executable_token_sha256": "77ff31814bd32cbc7996e1107719b9a8ed5ef1e9d1e8ce167b529703cf43065b"
+  },
+  "SineBetaMom/KNJacobianMatrix.lean": {
+    "executable_token_sha256": "eb36e0bbfb769b770bd426a48816c5c323e10b8011c8264ffb29e5fe27a0904d"
+  },
+  "SineBetaMom/KillipNenciuFiniteLaw.lean": {
+    "executable_token_sha256": "1a50664a2008a78cf2049a199393f8de10556e322b8ac5a4aa40df27d117a5cf"
+  },
+  "SineBetaMom/KillipNenciuJacobian.lean": {
+    "executable_token_sha256": "71386e2abcbf034e67e83feee82fe9769d9ef02ae9bf4b812d02a42c97e341d1"
+  },
+  "SineBetaMom/KillipNenciuTransport.lean": {
+    "executable_token_sha256": "cc1cfe529a94938116941592b82ed9d9b3ff26297ccebe347f7fee10f600adbb"
+  },
+  "SineBetaMom/L2IntegralKernel.lean": {
+    "executable_token_sha256": "4000ecf0e719703c28ace3d18740d56cb6fad11e6ee846b53d57d8a507a4139a"
+  },
+  "SineBetaMom/L2IntegralKernelCompact.lean": {
+    "executable_token_sha256": "81e60baa975f57e99db79861f06d7646d4f2bbff11951860fba52dca2c916efb"
+  },
+  "SineBetaMom/L2IntegralKernelHilbertSchmidt.lean": {
+    "executable_token_sha256": "8442dce78c782e435008b2d9f8fc4f99f38805327aca1ee5a6bb253ea6436280"
+  },
+  "SineBetaMom/LiValkoPhaseChecked.lean": {
+    "executable_token_sha256": "f8a99a9397f73d41798b2a321edd8cbd5aeb509f05a41efe969bf2c64d72f49d"
+  },
+  "SineBetaMom/LiValkoPhaseReduction.lean": {
+    "executable_token_sha256": "530bd0bd5a822e2aefe766f409ca4c3f258276115d28c7bc38a8d8cc2d27b51e"
+  },
+  "SineBetaMom/MainResults.lean": {
+    "executable_token_sha256": "e0e977dabb2ce0771e256b13f437a75b38014719c2c9e8f447b4093194b25fac"
+  },
+  "SineBetaMom/ModifiedVerblunsky.lean": {
+    "executable_token_sha256": "2e86a73674df3ad353aea6a457acd29604c52964758ccd6de6468885e8b4ad52"
+  },
+  "SineBetaMom/ModifiedVerblunskyLaw.lean": {
+    "executable_token_sha256": "1202ecee58c74b63e3184916d4e1461fcb3cea156268f867d6144c6ab49d6813"
+  },
+  "SineBetaMom/ModifiedVerblunskyTilt.lean": {
+    "executable_token_sha256": "9d71c976bfba310ba46559d996065602b7d4f96c2a1a6694b32f435b2c3cebcd"
+  },
+  "SineBetaMom/MomentIdentity.lean": {
+    "executable_token_sha256": "e01f242409c952cc0217e8021a81f40f7efa646a9e1db43665df706620a3a4a9"
+  },
+  "SineBetaMom/MonicMoments.lean": {
+    "executable_token_sha256": "6a09d5558cf0b23989649860b5e7ea7c43d88a516d0ce62d932ad585c87cc0a5"
+  },
+  "SineBetaMom/MorrisFromSzego.lean": {
+    "executable_token_sha256": "ad25a117b836a0865dba4080e79a3d8b6ee731d87a07f02f34d0c3dec8252c8d"
+  },
+  "SineBetaMom/MultipointEndgame.lean": {
+    "executable_token_sha256": "2b21fda9e3a2fa6ed9cf43f36ce84cd826ecbeec80a2b133afde031c0293535b"
+  },
+  "SineBetaMom/MultipointTilt.lean": {
+    "executable_token_sha256": "ea3b93b01af1eaf214e18a0e5ce90e670228b37e51ddc70db2f13b28c4d83a06"
+  },
+  "SineBetaMom/OnePointAsymptotic.lean": {
+    "executable_token_sha256": "24bf4c38655a93fcdbd2deee01317bf6c4475c9846ddb3ba5446a8ec40df760c"
+  },
+  "SineBetaMom/OnePointBounds.lean": {
+    "executable_token_sha256": "bfb0d342beeb859848a1fa7d3a2c1a4e0d4b70ce53aa1ed70aa6a20ded9e5f63"
+  },
+  "SineBetaMom/PhaseEntranceDissipation.lean": {
+    "executable_token_sha256": "c6a5ee9dcc3f1667840d56152a026f16cfef87ca3473262d86230a67e6744d3b"
+  },
+  "SineBetaMom/PhaseEntranceFiniteBound.lean": {
+    "executable_token_sha256": "56ba880022175cebbea49982a68218e9dfcb93483b93c532f72feee9a9ea6bc8"
+  },
+  "SineBetaMom/PhaseEntranceFiniteBoundGrid.lean": {
+    "executable_token_sha256": "13347c716fe4da698b74aed86c850abb11d5fe6ec82244be5212183b6517feff"
+  },
+  "SineBetaMom/PhaseEntranceGrid.lean": {
+    "executable_token_sha256": "f2698f4566c6e66a5ba242c7526334000035950765c35c6779d43de6063ec638"
+  },
+  "SineBetaMom/PhaseEntranceIncrements.lean": {
+    "executable_token_sha256": "91ddaf8934c2294869dbd8d1243c6af8f864d83e53d4e7be4e6efc90da24bd0e"
+  },
+  "SineBetaMom/PhaseEntranceMonotone.lean": {
+    "executable_token_sha256": "6c0df2f2e3decfefcca422de997616b6aee5b6a73e75ba5199c16a62a7bbf564"
+  },
+  "SineBetaMom/PhaseEntranceMonotoneCompact.lean": {
+    "executable_token_sha256": "a1c6bc57075d373c415ec7a08bee38f18fa8d847ccd0fe76240b6bbbc2bee8ae"
+  },
+  "SineBetaMom/PhaseEntranceMonotoneLimit.lean": {
+    "executable_token_sha256": "2542de6c9c71875c1e6a4cd95051e35cc8d1649419391786b439a5adc3aaabd3"
+  },
+  "SineBetaMom/PhaseEntranceMonotoneSolution.lean": {
+    "executable_token_sha256": "40600459ff16732ae31048002a710ff1927a3314a3830b77ab79ed1b41626ae1"
+  },
+  "SineBetaMom/PhaseEntranceMonotoneStability.lean": {
+    "executable_token_sha256": "4d874f867a1c64df2353efddba2814a673c43a5669c9710e1fb8248560403d30"
+  },
+  "SineBetaMom/PhaseEntranceMonotoneStabilityGrid.lean": {
+    "executable_token_sha256": "1e9a6064624ba606bfc43a654fc898f5722416b536bad13e59f959c7ee6299c1"
+  },
+  "SineBetaMom/PhaseEntranceMonotoneUniform.lean": {
+    "executable_token_sha256": "91a43467ce1a4c606c404fa3fa84c3a05a2de93271916873d4564a901cad465f"
+  },
+  "SineBetaMom/PhaseEntranceOrder.lean": {
+    "executable_token_sha256": "2ee55724bda829422402b7aa59bcd87c31442e0d6a2fbe6a2f9bddc9216de9e0"
+  },
+  "SineBetaMom/PhaseEntranceSpectralOrder.lean": {
+    "executable_token_sha256": "3009d2a315e93497155759ee8adcbb5f6655e45d4fc5319d8f9447db5bdbb1d4"
+  },
+  "SineBetaMom/PhaseEntranceStopped.lean": {
+    "executable_token_sha256": "1863bfc15a69c1708cb3751998a110fb47eb14abddd854cd5e06bb8c19c9f037"
+  },
+  "SineBetaMom/PhaseEntranceSymmetry.lean": {
+    "executable_token_sha256": "720201f977b44130e40b071828b2a062dce66f528cae103b69a96407bdadb1af"
+  },
+  "SineBetaMom/PhaseEntranceTerminal.lean": {
+    "executable_token_sha256": "232cddfbb43062fc406e5d406e48387ef623dae5a5a93ccf1433c5ce24a1b572"
+  },
+  "SineBetaMom/PhaseEntranceUniqueness.lean": {
+    "executable_token_sha256": "cd87ae57efaee7bedf1693d91fc1110e06ceff254042198ebab11ef25b1e9979"
+  },
+  "SineBetaMom/PhaseEuler.lean": {
+    "executable_token_sha256": "43a52e11df2d1de6992ce1d4734c9f098f1613e4c48bd2793251fa3cb1e62036"
+  },
+  "SineBetaMom/PhaseEulerCells.lean": {
+    "executable_token_sha256": "8c314569fc1d085cdaa5f3c8863fd7046366e78b70ab8ea128087e8c02d424d4"
+  },
+  "SineBetaMom/PhaseEulerCoefficientContinuity.lean": {
+    "executable_token_sha256": "3b5e08071c9c156d4274318ccaa13190c52d4fba375565281f730da5ebedd89a"
+  },
+  "SineBetaMom/PhaseEulerCommonCells.lean": {
+    "executable_token_sha256": "1f96e7bbbbe85216408b31c8076b8531b286f704f49c338f4499021ba4b65454"
+  },
+  "SineBetaMom/PhaseEulerConvergence.lean": {
+    "executable_token_sha256": "e501358f6b8bd4e0ac60b26b3966c8d6d48a1ec5bee51f86ddb45fd5c7dbd1f5"
+  },
+  "SineBetaMom/PhaseEulerDifference.lean": {
+    "executable_token_sha256": "5dd0de22af78c651f95e9689169266d2ad427f697e6fa2e07ba50de4dd26ca0a"
+  },
+  "SineBetaMom/PhaseEulerEquation.lean": {
+    "executable_token_sha256": "f7adbd130635be3cdeb80e7ab8e312397fab6346339d316717d7cd0477f70ead"
+  },
+  "SineBetaMom/PhaseEulerLocalEquation.lean": {
+    "executable_token_sha256": "1321621211e654ce8138d22aacc5d66a02b2d97171466927d805d129b0889c25"
+  },
+  "SineBetaMom/PhaseEulerMaximal.lean": {
+    "executable_token_sha256": "1929ca80ee2c29e6e2b722c7a66fbedc5b14cada3048a6046c6fa79f2ae591ec"
+  },
+  "SineBetaMom/PhaseEulerOrder.lean": {
+    "executable_token_sha256": "bfa76304499258a26913826ada1689729a346700267732215a217364fe351aa5"
+  },
+  "SineBetaMom/PhaseEulerOrderLocalSolution.lean": {
+    "executable_token_sha256": "cf4b95d23338f963cfc9d2354df41519e78b624ce5f1859de77c18607be309a0"
+  },
+  "SineBetaMom/PhaseEulerOrderUniqueness.lean": {
+    "executable_token_sha256": "ec7a7c371c834df3e68b98b7d3846465a74b13d58c70c0e4975b7d6df3810163"
+  },
+  "SineBetaMom/PhaseEulerPathConvergence.lean": {
+    "executable_token_sha256": "dd60f77270ac9b7c438612a666e88e43deb8ff7fb769c39cc98deb0d48d274ba"
+  },
+  "SineBetaMom/PhaseEulerRefinement.lean": {
+    "executable_token_sha256": "24f080bb346f15e732b44045f59f27a92e15b92eeaf8be5df7e76780861294d2"
+  },
+  "SineBetaMom/PhaseEulerRiemann.lean": {
+    "executable_token_sha256": "0d2020f57412d17180b9494411f756def2a0ff9a90d97f8359425dd22d3c236f"
+  },
+  "SineBetaMom/PhaseEulerUniform.lean": {
+    "executable_token_sha256": "9a19d4557ac9a2f1c7ead98d3e8423f6fbcf69157d30ab94f6a457d2893a3db3"
+  },
+  "SineBetaMom/PhaseFactorialKernel.lean": {
+    "executable_token_sha256": "4f628eed301c3354162322935d94f4ef43ebf62dc27b2ed8371f7413271a34fa"
+  },
+  "SineBetaMom/PhaseFiniteUniqueness.lean": {
+    "executable_token_sha256": "f6831467f035bf1e8104b3eb1609955bf683ab400cd58fd697e6489bd2d16445"
+  },
+  "SineBetaMom/PhaseFiniteUniquenessEstimates.lean": {
+    "executable_token_sha256": "3035c05d828f4cee6e9884fc394ab38291fa1ba5bcfcb7d6c9426af4d8e52d9d"
+  },
+  "SineBetaMom/PhaseFutureIndependence.lean": {
+    "executable_token_sha256": "deb8b252a91088032bc5523d84854ca384bd79f154ae489f30ec09c98d82e792"
+  },
+  "SineBetaMom/PhaseIntervalAngleCount.lean": {
+    "executable_token_sha256": "c1a286037271ed88b0a4a28438d6ea6ff519da6d77b7bf36053ecef32aa24f69"
+  },
+  "SineBetaMom/PhaseNoiseIsometry.lean": {
+    "executable_token_sha256": "b6736c3e7868591ffae8889e7d442463a29d4856cc75d284471bac402d6de578"
+  },
+  "SineBetaMom/PhaseNoiseMoments.lean": {
+    "executable_token_sha256": "2ed86eca1ed819c68d83a87f630a42114f842fa7eaf8364339f0128561925abc"
+  },
+  "SineBetaMom/PhaseNormalization.lean": {
+    "executable_token_sha256": "b7c8c2965d91ef521f1886e3e40aae8ccd841c804bf1bcb6dfd300865b71c56f"
+  },
+  "SineBetaMom/PhasePastBrownianProduct.lean": {
+    "executable_token_sha256": "deb8f15c28ce6c1beb0b736ad890f351cf81551de16d1c71e5f02b55d904e4a9"
+  },
+  "SineBetaMom/PhasePastBrownianReference.lean": {
+    "executable_token_sha256": "7b9161732754d956699aea72184fca855b86faea62b11f33834b8dd9f26104d3"
+  },
+  "SineBetaMom/PhasePastExtension.lean": {
+    "executable_token_sha256": "6ce87d28cb939d38b79ed56636364cdb85238c7a2f5b455e58c2ba67d94ca414"
+  },
+  "SineBetaMom/PhasePathObservation.lean": {
+    "executable_token_sha256": "d55032edd7bdd701c29a451825b529932ac63b44ba3b087d53e4b80615a65f60"
+  },
+  "SineBetaMom/PhasePathObservationCoupling.lean": {
+    "executable_token_sha256": "44bc24423b3711e753855514898e905ff7a2fbfc605e0c5866ca64e203f93240"
+  },
+  "SineBetaMom/PhasePathObservationPast.lean": {
+    "executable_token_sha256": "3289779fda7ac70eb0b430dd9b5f60cfb1e4d1c83146a79d0907991cc0152b97"
+  },
+  "SineBetaMom/PhasePathObservationTransport.lean": {
+    "executable_token_sha256": "911b04470da9fccaa34a3fcd5865705f042ce709f36ec4b1e927a14a1accef75"
+  },
+  "SineBetaMom/PhasePathObservationUniqueness.lean": {
+    "executable_token_sha256": "40abfb018eb06895755abd1224052b2bde7c9975162b50fafcc3b11a593dd6fb"
+  },
+  "SineBetaMom/PhasePullback.lean": {
+    "executable_token_sha256": "ac9b0ad27497703282453833ab94785eed7a196d088c845a3e16b8a3392ea1d4"
+  },
+  "SineBetaMom/PhaseReferenceVersion.lean": {
+    "executable_token_sha256": "1e2cc77e65ca9d0771e0f89b35c1c11f507106081765112fdce198b138a8c7ba"
+  },
+  "SineBetaMom/PhaseSpectralLaw.lean": {
+    "executable_token_sha256": "66d08a4b1ee87a23fbeab2a91be866875fc5759c2353bab72d0021aafbb518a9"
+  },
+  "SineBetaMom/PhaseSpectralRegularization.lean": {
+    "executable_token_sha256": "433296e4d8180fc95b4462de561b905a8c3d5555004ea04473c97fc1e0c79c79"
+  },
+  "SineBetaMom/PhaseTimeTranslationDriver.lean": {
+    "executable_token_sha256": "0943290f1789590e1cdaf5535f7a490f61f2b81c400d434c00e12c95e1343fa7"
+  },
+  "SineBetaMom/PhaseTimeTranslationEquation.lean": {
+    "executable_token_sha256": "66b51111841c566a16f75a962022c79443b30155ca2bb18d6f7740ee190a083f"
+  },
+  "SineBetaMom/PhaseTimeTranslationLaw.lean": {
+    "executable_token_sha256": "eddc207d7a0ec4eec72138f0f87a5c94cabb13b037b39e1b5a3ca65947bf2455"
+  },
+  "SineBetaMom/ProbabilityRecoupling.lean": {
+    "executable_token_sha256": "3d52f8f8f6c65cafabc00490ea812584ca7f28b0bfc9b1e732c67581a2ba0b2c"
+  },
+  "SineBetaMom/ProbabilityRecouplingBasis.lean": {
+    "executable_token_sha256": "603ef7651e4c87324a14ce37dc1d07797f93381072ab8d65e4f92fda5961f648"
+  },
+  "SineBetaMom/ProbabilityRecouplingCells.lean": {
+    "executable_token_sha256": "eacf0430ea6a55889e62dc2dd38303288d397007857dd74e40e1060d610114a5"
+  },
+  "SineBetaMom/ProbabilityRecouplingUniform.lean": {
+    "executable_token_sha256": "3d46a9aec5851e1e27fbeb198ea5c6bc17f5f618c9ae4606de8cdab203a4ac67"
+  },
+  "SineBetaMom/Processes.lean": {
+    "executable_token_sha256": "7eea06e13b22c75e1f03b0ee488e5a6d416669ce819578b931c35f216340af34"
+  },
+  "SineBetaMom/PrueferChernoff.lean": {
+    "executable_token_sha256": "296724143b0adc10dc10b0d2535517f210a07f3ab8104561c9b8d4d43830dab7"
+  },
+  "SineBetaMom/PrueferFluctuation.lean": {
+    "executable_token_sha256": "e7cac9364c7af92f84f49cd6234f20ac5965390c3d1e6ff9ceeb9b6ed9f8cce1"
+  },
+  "SineBetaMom/RadialIntegrability.lean": {
+    "executable_token_sha256": "ae843b29fc5c64a98dafe935b1680c549234e9e9f09d247b88323f521fee7d6c"
+  },
+  "SineBetaMom/RealGammaBinet.lean": {
+    "executable_token_sha256": "428154b3a430de6892224677c87e34d9e87dc88f66707a25e67410318a927f82"
+  },
+  "SineBetaMom/RealGammaRatio.lean": {
+    "executable_token_sha256": "0634ea71a6d04c91c51e12c1055385ac922b68081c8a678277aa76ea1be0eb62"
+  },
+  "SineBetaMom/RealMomentLimit.lean": {
+    "executable_token_sha256": "502d429339c5edf04eb2db03af99c2f8a8923af4fb95b8e8f574acf6b1a4bae4"
+  },
+  "SineBetaMom/ReciprocalIntervalCount.lean": {
+    "executable_token_sha256": "1d5b8222181c4b5670c603ff2ddd375adb00c304f93a0ab8fffbe93214c121a2"
+  },
+  "SineBetaMom/ReciprocalReferenceMainResults.lean": {
+    "executable_token_sha256": "c599266ba0c6ddd6115523277870fc77a596736d71671a60b98c3af35eb2377a"
+  },
+  "SineBetaMom/ReciprocalWindow.lean": {
+    "executable_token_sha256": "71dd924d306b91748a6abe0008c1fcf37ea7e5a05d3a789b331a0375c031bc05"
+  },
+  "SineBetaMom/ReciprocalWindowFactorial.lean": {
+    "executable_token_sha256": "be7939a80a96b87175e62dcfc4ff2979a511b48dc3bcba58c688bf4fd65357d2"
+  },
+  "SineBetaMom/ReciprocalWindowMatching.lean": {
+    "executable_token_sha256": "2a437823b58719a7f67ad17b12428d1dfb0c0f47003dafa8a3de0d4913c739fb"
+  },
+  "SineBetaMom/ReferenceAngleChart.lean": {
+    "executable_token_sha256": "9fa3855ce9861720145ed6b85e5a53b651163c4849148b0e31c065e8d78c3f78"
+  },
+  "SineBetaMom/ReferenceMainResults.lean": {
+    "executable_token_sha256": "dc79f5b51f0df3a2111d34356aac9f7e090055f6b930abc24eca1f8f0c6f06d3"
+  },
+  "SineBetaMom/ReversedCanonicalAffine.lean": {
+    "executable_token_sha256": "7296ae819f5a1db87eb946abc0256642cac0feef7499da7b4578d39007dc4831"
+  },
+  "SineBetaMom/ReversedCanonicalCoefficient.lean": {
+    "executable_token_sha256": "68f506b3deec004093c070e9e2cb38d0ecb8bb19f828d19aa46aac38f5b4b98f"
+  },
+  "SineBetaMom/ReversedCanonicalCountReference.lean": {
+    "executable_token_sha256": "f41aa1b850633b666821db78c6dc5e36f4c283f40f9b637e91196bd2bef449a8"
+  },
+  "SineBetaMom/ReversedCanonicalCountReferenceGeometry.lean": {
+    "executable_token_sha256": "579ee8532f56f8cbae2908bf0408552fce7fb6d4016fa080fd5058a87a75abb9"
+  },
+  "SineBetaMom/ReversedCanonicalCountReferencePhase.lean": {
+    "executable_token_sha256": "dd2147f65cda4573a80c340502737a81379bbbbf97cd157cdf0586dc32a6acce"
+  },
+  "SineBetaMom/ReversedCanonicalCountReferenceSource.lean": {
+    "executable_token_sha256": "8eaf6d30b4d6f622b55c5ccbeced386f39cd15079b504338ae8736c1767252b2"
+  },
+  "SineBetaMom/ReversedCanonicalCountReferenceSpectrum.lean": {
+    "executable_token_sha256": "9be4c17426040769e74ec56f7d01475cbb8dd72ef170d40735b54eac93def353"
+  },
+  "SineBetaMom/ReversedCanonicalEntrance.lean": {
+    "executable_token_sha256": "9568a928111c98d81feb4a9392ce8827274aace931c991930dfdcebbfa269756"
+  },
+  "SineBetaMom/ReversedCanonicalFixedPoint.lean": {
+    "executable_token_sha256": "ce596c1ce7fe7716cda85d760457d7c03989ac70913302097a06ee8669e09c7f"
+  },
+  "SineBetaMom/ReversedCanonicalFrameL2.lean": {
+    "executable_token_sha256": "675c0ee9ae3623477a23d4403d5ad748314cf6fb2a2a56a8ca20a84e6ae0e9d6"
+  },
+  "SineBetaMom/ReversedCanonicalGlobal.lean": {
+    "executable_token_sha256": "357ecb008f1f8ede32ac6c70ac7cf64f61b5c686bae577494f9c892704676351"
+  },
+  "SineBetaMom/ReversedCanonicalGrowth.lean": {
+    "executable_token_sha256": "c44acc35d5c05c119f90ae2d1a125ba70d4d66c38bfe56be2bd53a277cc701f0"
+  },
+  "SineBetaMom/ReversedCanonicalLogFrameData.lean": {
+    "executable_token_sha256": "42e2f9e9fae5f866f81081c3b35dbb918d9e702eb179c824e01e86c9394e8614"
+  },
+  "SineBetaMom/ReversedCanonicalLogFrameDataAdapted.lean": {
+    "executable_token_sha256": "f52d3cd534b058a6adbc596b0b13acecd32c3ae96b9b5ad60e8c67913e13e780"
+  },
+  "SineBetaMom/ReversedCanonicalLogFrameDataCore.lean": {
+    "executable_token_sha256": "4d7e0cc651a79b395877ae4cbdb7f3f062e63bdce9024da67131f0f8df49f283"
+  },
+  "SineBetaMom/ReversedCanonicalLogFrameDataMesh.lean": {
+    "executable_token_sha256": "2f88fb026074f4ec682095beb5e76a4a98a9135b1d483d6c2c7bea2efdff2b0d"
+  },
+  "SineBetaMom/ReversedCanonicalLogFrameDataResidual.lean": {
+    "executable_token_sha256": "7a45f5ae44baeb01a4d001c97614829ca935c2c5901cdcd33712dc6daf5e0d1f"
+  },
+  "SineBetaMom/ReversedCanonicalLogFrameDataSource.lean": {
+    "executable_token_sha256": "928b89cebd11ca89c12ff1097b2193852f0149f027c7d7b1d9054a16b646cb11"
+  },
+  "SineBetaMom/ReversedCanonicalMeasurability.lean": {
+    "executable_token_sha256": "79622b79a30d099ec7fa69d8b1b2dff3b2527561809cd03cac7f232c431f011e"
+  },
+  "SineBetaMom/ReversedCanonicalMeasurabilityAE.lean": {
+    "executable_token_sha256": "d274e0fdbb1ce09c8790fe1eba505629a7452849ba027b575da68014798732e3"
+  },
+  "SineBetaMom/ReversedCanonicalMeasurabilityLimit.lean": {
+    "executable_token_sha256": "0e8336877a2d996396d3049d532de76219b058f2ac2e4be38ab3470746b4bc0c"
+  },
+  "SineBetaMom/ReversedCanonicalMeasurabilityPhase.lean": {
+    "executable_token_sha256": "ac25cdc2b9f5baafaf0849d95c426f9060a5dfc7e91eec34581f395526eba1bc"
+  },
+  "SineBetaMom/ReversedCanonicalMeasurabilityPhaseUnique.lean": {
+    "executable_token_sha256": "d6687893c016fef35815316f6f228d16cbab4e2b07d9e2b2b1a5fc392587b98d"
+  },
+  "SineBetaMom/ReversedCanonicalMeasurabilitySolution.lean": {
+    "executable_token_sha256": "0f8ca59ace3e4b2107cb8da8800cf562a5078595b5b81e9ce5d42e4be0c5f873"
+  },
+  "SineBetaMom/ReversedCanonicalMeasurabilitySpectral.lean": {
+    "executable_token_sha256": "af8d0a177cccb7cd3cfc89a8e8cb9a9a3f0a7f1c6129e982750cdb3abac7c88a"
+  },
+  "SineBetaMom/ReversedCanonicalNonvanishing.lean": {
+    "executable_token_sha256": "fbef15330e50040af4d39b0b5b080bf8f3cb622e83733e9aa72a98131ae30493"
+  },
+  "SineBetaMom/ReversedCanonicalObservedMeasurable.lean": {
+    "executable_token_sha256": "ecc540e52ea95aa1858579684e9c73586c68f1c73d827911addbc52bd111c80f"
+  },
+  "SineBetaMom/ReversedCanonicalObservedPrefix.lean": {
+    "executable_token_sha256": "a4bf26a64d15442b74c1c3d67f93d618e4bc285bef8a8d728d5921da4debc443"
+  },
+  "SineBetaMom/ReversedCanonicalPhase.lean": {
+    "executable_token_sha256": "27468a44d3450c50f73315aa638e774dd25df588ceb1bfe32ee5444e37208237"
+  },
+  "SineBetaMom/ReversedCanonicalPrimitive.lean": {
+    "executable_token_sha256": "59aa687fcbd10410932208e5645f88279a6be32b061c38858790226c90a547fe"
+  },
+  "SineBetaMom/ReversedCanonicalRawPast.lean": {
+    "executable_token_sha256": "243a78432fb0451160264ab48f10c1af90e644d1956116d494fd7b6020ba2421"
+  },
+  "SineBetaMom/ReversedCanonicalRawPastAdapted.lean": {
+    "executable_token_sha256": "86fdf223862f3a1c8fe778b311563e8069ff56fe76aa3d11bf752b639deb7c5e"
+  },
+  "SineBetaMom/ReversedCanonicalRawPastClock.lean": {
+    "executable_token_sha256": "5e6ceca84f87b95850ba4ac514075f12be614dd8795147de5ae6b836247c03a0"
+  },
+  "SineBetaMom/ReversedCanonicalRawPastEquation.lean": {
+    "executable_token_sha256": "76d39ab3d7ef750bdb221240c6d6591ddee849a97aedf759d944af9d6173cfaf"
+  },
+  "SineBetaMom/ReversedCanonicalRawPastFamily.lean": {
+    "executable_token_sha256": "239b89a595e996980b24ea9ea6ceb77022753a04ebb1d9185b111cd9c05f3f98"
+  },
+  "SineBetaMom/ReversedCanonicalRawPastGeometry.lean": {
+    "executable_token_sha256": "071b2e9a220f670ab6738f6febff8271083e410086db0479d8e861dea1302c44"
+  },
+  "SineBetaMom/ReversedCanonicalRawPastPrefix.lean": {
+    "executable_token_sha256": "6e59d291bb26b22fd1d8fab9df7f5aa3ced3625a9299315472aaa697f995bcdc"
+  },
+  "SineBetaMom/ReversedCanonicalRawPastSignedSwap.lean": {
+    "executable_token_sha256": "5f6ccc108d51d94f8a8eee3e5ebbfc87378ddd7bc0a3132fd6681ffdb2a552cf"
+  },
+  "SineBetaMom/ReversedCanonicalRawPastSpectrum.lean": {
+    "executable_token_sha256": "37c630b2d55785885c2c651ac8a26de2c8adff3f1f51fbe9c402a358a06b8f2e"
+  },
+  "SineBetaMom/ReversedCanonicalRestriction.lean": {
+    "executable_token_sha256": "2541d5455cd8f8ff044828ae18c9a462988d195fb97660d29a98027edb51fe50"
+  },
+  "SineBetaMom/ReversedCanonicalSolution.lean": {
+    "executable_token_sha256": "5f7ace41567f85a9c74b21872845cac9e854079173bfef12dbf1cd20592cd587"
+  },
+  "SineBetaMom/ReversedCanonicalSpectrum.lean": {
+    "executable_token_sha256": "88d496f79ce28594c69aa26fb740eba51f0e177462b8e6ea9a88d8f8bde65e37"
+  },
+  "SineBetaMom/ReversedCanonicalStochasticAngle.lean": {
+    "executable_token_sha256": "451417f63e3c1a0fd794adfe9e0b8c0e8f07cbe207d1afcea77c94b614eee2b1"
+  },
+  "SineBetaMom/ReversedCanonicalStochasticCompact.lean": {
+    "executable_token_sha256": "4656e8c6c94445b456f780937bde4d699dec1921245f20547fb589d1cc6c945a"
+  },
+  "SineBetaMom/ReversedCanonicalStochasticConvergence.lean": {
+    "executable_token_sha256": "eecb75361bd5eb01c261706ecc857866b10e5f648288312ded8d26ac18feef08"
+  },
+  "SineBetaMom/ReversedCanonicalStochasticDrift.lean": {
+    "executable_token_sha256": "ab741605bdb293a9cab8544d2692b64956c428895e6d2a855793e5b656eeaf1c"
+  },
+  "SineBetaMom/ReversedCanonicalStochasticEquation.lean": {
+    "executable_token_sha256": "a6a0e7c7fc85b8feb470308119c1d89282ddb7a6eaad565d9e5f7a6ed7a91741"
+  },
+  "SineBetaMom/ReversedCanonicalStochasticExponential.lean": {
+    "executable_token_sha256": "bfd2de981e8a05fee659905ff03506fba241ae5a6fec646d70bc48cf042e872f"
+  },
+  "SineBetaMom/ReversedCanonicalStochasticFiniteVariation.lean": {
+    "executable_token_sha256": "669b63238e13cfec8ce9423d6faceac931eb2905d773690cbe672f865368cad0"
+  },
+  "SineBetaMom/ReversedCanonicalStochasticFrameMesh.lean": {
+    "executable_token_sha256": "62ba573fc39562a55e23e8afb79115c9a39b3be5fa154a5b0bfcbc9bfd4a2b16"
+  },
+  "SineBetaMom/ReversedCanonicalStochasticHeight.lean": {
+    "executable_token_sha256": "44178ee2f78086e1463c8e9bba2beb8ecf56d38854303ab787573e32f102638c"
+  },
+  "SineBetaMom/ReversedCanonicalStochasticHessian.lean": {
+    "executable_token_sha256": "3ee10f963534c4bc0966e2ad87982d46b6a059416004e96543f5473d955814d4"
+  },
+  "SineBetaMom/ReversedCanonicalStochasticIncrement.lean": {
+    "executable_token_sha256": "d952272f9f862f07f1dd8f7fbc1ee00600190c5481bd1e6f53bddc7d538d2d79"
+  },
+  "SineBetaMom/ReversedCanonicalStochasticLinearization.lean": {
+    "executable_token_sha256": "c601e450daac67bf1ad09bebd7a309af391894123e8f4ae7d0c0139e7681b80f"
+  },
+  "SineBetaMom/ReversedCanonicalStochasticMesh.lean": {
+    "executable_token_sha256": "23989f5841ffbe5de7c5641c403e4098f797e4871b7f1cf8911eb8841880ce59"
+  },
+  "SineBetaMom/ReversedCanonicalStochasticMeshDefinitions.lean": {
+    "executable_token_sha256": "c2b5b034ea9ce5926bbc3bad04a643f1fa748d97f3dbfda6f7d884b6196f541f"
+  },
+  "SineBetaMom/ReversedCanonicalStochasticMoments.lean": {
+    "executable_token_sha256": "a2278ad9658fa9d440a0ee3b52fe0263a604a67fbc5005989f87449f9f288a75"
+  },
+  "SineBetaMom/ReversedCanonicalStochasticQuadratic.lean": {
+    "executable_token_sha256": "775d3e5f42f5372e925884dd0903b25b7cc4c0eb021ac05461a128b104932aea"
+  },
+  "SineBetaMom/ReversedCanonicalStochasticResidual.lean": {
+    "executable_token_sha256": "80412eae1a045550cf117eb5e1dab88f3ce15f78ed4530b2b4b9262235dfe9ba"
+  },
+  "SineBetaMom/ReversedCanonicalStochasticResidualAlgebra.lean": {
+    "executable_token_sha256": "47945ec52ff079e6528904be234565ca2c36fab650207ba660b7ec5a20df9321"
+  },
+  "SineBetaMom/ReversedCanonicalStochasticResidualMesh.lean": {
+    "executable_token_sha256": "ae8a44a29eac1df584a9a047421d284c7497522c3c8a819d340a33e2346a84f7"
+  },
+  "SineBetaMom/ReversedCanonicalStochasticRiemann.lean": {
+    "executable_token_sha256": "a202ee1ba77d022736d20028aedd14e0203f51277f280a9a5f573bd969bad005"
+  },
+  "SineBetaMom/ReversedCanonicalStochasticScalarMesh.lean": {
+    "executable_token_sha256": "affde0cb26cc003dc4ba3acf39e45351dd002fdad52d44d9ac8b8033eb8c1c4c"
+  },
+  "SineBetaMom/ReversedCanonicalStochasticTaylor.lean": {
+    "executable_token_sha256": "1e2f66842bfccbeb40baa2ef6b56a36cbcd23b63d0fdd78a92142dbe4c1716fa"
+  },
+  "SineBetaMom/ReversedCanonicalStochasticTaylorMesh.lean": {
+    "executable_token_sha256": "b9be2884586b8cdb0b10b87d7bb18760c10dac2af8da1b01e0ea5127a6d6c585"
+  },
+  "SineBetaMom/ReversedCanonicalVolterra.lean": {
+    "executable_token_sha256": "7668a904c0eb3b44078e097a16e841e888afa8d8e7fcccdf00e3871b4604681c"
+  },
+  "SineBetaMom/ReversedCanonicalVolterraPowers.lean": {
+    "executable_token_sha256": "530e614c4465e6ff1c713d06c3faecba72542833ed99228b122dda173ace8287"
+  },
+  "SineBetaMom/ReversedHyperbolicGrowth.lean": {
+    "executable_token_sha256": "6f93fdc0f479371e8d04ec1693ff81068f75789aa09d50945c3b43260c6da755"
+  },
+  "SineBetaMom/ReversedHyperbolicGrowthBrownian.lean": {
+    "executable_token_sha256": "0652dac2428ef1f0c1722de65673d2797ac81f28f1b01b1de698d3dc22a90def"
+  },
+  "SineBetaMom/ReversedHyperbolicGrowthHorizontal.lean": {
+    "executable_token_sha256": "78b92ef2a4d8dcd041061082271a77e97d0359cbf3579c6b46747eda79d63019"
+  },
+  "SineBetaMom/ReversedHyperbolicGrowthTransport.lean": {
+    "executable_token_sha256": "2730125f5a64eac21271b36996620bcb146542808d9b321dc8ba1ca2dd4216d6"
+  },
+  "SineBetaMom/ReversedHyperbolicPastBoundary.lean": {
+    "executable_token_sha256": "09c4aacba02c8f8124ac4617451166382a2f0d92fec3823a7069da3ce9ab73bc"
+  },
+  "SineBetaMom/ReversedHyperbolicPastClockEndpoint.lean": {
+    "executable_token_sha256": "6f15bacc287020ffe305771e7ff9705478766757a07b1c6407f16155474a191e"
+  },
+  "SineBetaMom/ReversedHyperbolicPastMesh.lean": {
+    "executable_token_sha256": "ab263887d6fa63e14a1d80f3dce71ad8843076b688e0aef1c88418dc3d739f00"
+  },
+  "SineBetaMom/ReversedHyperbolicPastPath.lean": {
+    "executable_token_sha256": "d87c52ec61bd030a4e823fdf1ea032238759f5d06ce2e3fd02561f9304664d81"
+  },
+  "SineBetaMom/ReversedHyperbolicPastSimultaneous.lean": {
+    "executable_token_sha256": "dd5c33e2224f5ed2d89325d7db633848502b6739980f9a8f0a097251ea7925b5"
+  },
+  "SineBetaMom/SecularCartwright.lean": {
+    "executable_token_sha256": "b4578273fe9193155ae8bf77a721ddad4bea8a7e0feb24ca83aeb2ec42af4a3b"
+  },
+  "SineBetaMom/SecularCouplingAssembly.lean": {
+    "executable_token_sha256": "c1f41a6fcd040e6d667599abbafa5c276f194ddf9c926b80c703a2cc82192050"
+  },
+  "SineBetaMom/SecularDiskMean.lean": {
+    "executable_token_sha256": "cd777e476d8e0e74643ca818435c883408e3f6d23e7bd3ca3fe48e56e7aded4c"
+  },
+  "SineBetaMom/SecularGenusOne.lean": {
+    "executable_token_sha256": "e97abff037ee5385da96ba6fff6330973f53aafcae95eac0137a45ccfade4e16"
+  },
+  "SineBetaMom/SecularProductStability.lean": {
+    "executable_token_sha256": "bdba3fe883d1e6cf36ccb20f2786ff36c82d468a01fdf706378533313b616add"
+  },
+  "SineBetaMom/SecularProductStabilityBounds.lean": {
+    "executable_token_sha256": "026dc2372afec51195c9ca9aa77c8bb0821d8a52113d7456126a36e85fc146b1"
+  },
+  "SineBetaMom/SecularProducts.lean": {
+    "executable_token_sha256": "1fdc01cda73a2d9ed011c373c962ef7e5f946dec2ac706dda2b1b87815823c12"
+  },
+  "SineBetaMom/SecularVersion.lean": {
+    "executable_token_sha256": "4b52d951068a9d8fe681c842184998105caf52ff5f4d9f863b30156253a5479d"
+  },
+  "SineBetaMom/SecularZeroCount.lean": {
+    "executable_token_sha256": "84dbc9977dbdf8108c58360cf931e8f0bed61c745965da53a58918cde42516a5"
+  },
+  "SineBetaMom/SineIndexedSpectrum.lean": {
+    "executable_token_sha256": "ccad1a1a613ce4955dc599071f4773ea631cb9699fefd1e1adb0db657a58aa1b"
+  },
+  "SineBetaMom/SineLocalLimitBridge.lean": {
+    "executable_token_sha256": "99788740148f1c794b78961adfca9dee624f4e4a30ae947cb59213c203e0bd96"
+  },
+  "SineBetaMom/SineOperatorTransport.lean": {
+    "executable_token_sha256": "dd19c152eeefa2349b4deaaba3ce2de2dc5d94a2fc969ed94d41e14c3dbaed48"
+  },
+  "SineBetaMom/SinePhaseTransport.lean": {
+    "executable_token_sha256": "9ffa9aa2fc8f481b5b2d7a432b25aa7471a9c11bcce7e26bc3bbb2748843f6bf"
+  },
+  "SineBetaMom/SineReciprocalReference.lean": {
+    "executable_token_sha256": "acd535a6d5655f8c2a3798af33a385de67614f63668e29ae476e36cd96e258d6"
+  },
+  "SineBetaMom/SineReciprocalReferenceBrownian.lean": {
+    "executable_token_sha256": "7a84bf96ee324a302614f4eac01788305e48ebd4ba504825e1169eced4ddf35d"
+  },
+  "SineBetaMom/SineReciprocalReferenceDirac.lean": {
+    "executable_token_sha256": "76b96b770ec4756a1b99e100e92e595887797b94f61b735ba161611016a81765"
+  },
+  "SineBetaMom/SineReciprocalReferenceFinite.lean": {
+    "executable_token_sha256": "285eb0a8ec65be028cfe93a9fc4e858cbcfd67cfa8fa5634741cbcf63f144b93"
+  },
+  "SineBetaMom/SpatialLimit.lean": {
+    "executable_token_sha256": "1376c7ce3cd22e44bbeeeeaa35a832bf1ecc47ee373c3dd5b31fd1d32d58dede"
+  },
+  "SineBetaMom/SpecialYAnalytic.lean": {
+    "executable_token_sha256": "7b251417dce3045df344e4cd267924a52c83eeb305372efa5dd6f557a8a20c1b"
+  },
+  "SineBetaMom/SpectralLaurentJacobian.lean": {
+    "executable_token_sha256": "aa02443c5181cd7af39cb466c4e9dc9cf4f9b8cec71f15b28807c665b0c4a517"
+  },
+  "SineBetaMom/SpectralMeasureDeterminant.lean": {
+    "executable_token_sha256": "8672043896b33edfa7d2c76e2dbab0d551e3cae7a439461e1a980afdc4e5f47e"
+  },
+  "SineBetaMom/SpectralMomentDerivative.lean": {
+    "executable_token_sha256": "a20303e27dd43069b45962d698ca3f0ae5a4f29dbd15d99f21810ebbfb5d21fc"
+  },
+  "SineBetaMom/SpectralWeightGammaDensity.lean": {
+    "executable_token_sha256": "f36cd7dbb9bb1ed6ecac2d629b695f34fe1669c00f51ff6285f016d5942329ee"
+  },
+  "SineBetaMom/SpectralWeightGammaEvaluation.lean": {
+    "executable_token_sha256": "f8dbcdc8a0785d83725c3247306c9310709925059a34f77505bc335a572467b3"
+  },
+  "SineBetaMom/SpectralWeightGammaLaw.lean": {
+    "executable_token_sha256": "9187c60fc011e40bfa9ddfb8711337451a4e1f234c3fde6f940ec39f3794ed06"
+  },
+  "SineBetaMom/SpectralWeightGammaNormalize.lean": {
+    "executable_token_sha256": "3376802eac721a248bac3c5fb5783225e783c2c57d4d602ec877a8f58b45e14c"
+  },
+  "SineBetaMom/SpectralWeightGammaNormalizeChart.lean": {
+    "executable_token_sha256": "7872b80cffecb6bdc7226aa99e4edc54de7734c11bffde7a3bf6152381bc3338"
+  },
+  "SineBetaMom/SpectralWeightGammaNormalizeDensity.lean": {
+    "executable_token_sha256": "ca67bcf5a4c2b6686d8c097d11f7fec4c227bf8e780e03a827c83cd7b3fbf079"
+  },
+  "SineBetaMom/SpectralWeightGammaNormalizeOPUC.lean": {
+    "executable_token_sha256": "cf255f4a4a3535ace7fb38d3fb1af6ac6377a3f871ba2d9ffcb329481bce4716"
+  },
+  "SineBetaMom/SpectralWeightGammaOrdered.lean": {
+    "executable_token_sha256": "3d0aa1578a25e7114d8c1518fdd1ab47cb478e4e8cfd66239db862d0f59bcacd"
+  },
+  "SineBetaMom/SpectralWeightLaw.lean": {
+    "executable_token_sha256": "34efa0dcc43467fa7ac4d2f2150eae177f2012cf1bd4e19d741ae05b9d48b915"
+  },
+  "SineBetaMom/SpectralWeightTilt.lean": {
+    "executable_token_sha256": "06ddaa1d67747034bd1cecb7ebad1872abe8601c268867315f891b90e115ab9d"
+  },
+  "SineBetaMom/Statements.lean": {
+    "executable_token_sha256": "5dd0cbcb7254608b050e804a954d5b091e72e10f2814ec8ffe6e9508b3e7f4da"
+  },
+  "SineBetaMom/SupercriticalDCT.lean": {
+    "executable_token_sha256": "971cf7a75b76d4e30a88b78f3dabe2e13e9753a757c5a4242715df90a841d06c"
+  },
+  "SineBetaMom/Szego.lean": {
+    "executable_token_sha256": "2061845a7d1bd77898c1beeb237a4d53afd0987d1ca1bc7375a68587e8d3c729"
+  },
+  "SineBetaMom/SzegoBlock.lean": {
+    "executable_token_sha256": "3faad2adce4efac0548bd6fcca16fd2e9fca578dcd8b3c1b50921fa1602045a6"
+  },
+  "SineBetaMom/SzegoBlockGeometry.lean": {
+    "executable_token_sha256": "4c00d82b8b9e3921b6fe945283569e3ce314e55813cb571fedbcf93932d44b6b"
+  },
+  "SineBetaMom/SzegoBlockTail.lean": {
+    "executable_token_sha256": "28e047b35aa5ace1d2537b59a3f6f389228e6cdca9bc8fb46fcd3166325eef8c"
+  },
+  "SineBetaMom/SzegoDyadicBlock.lean": {
+    "executable_token_sha256": "8877992f44fdcde4bdb52918b4d93526c7a9ce5ccc9ae31a27c48ea6aa35afaf"
+  },
+  "SineBetaMom/SzegoFiltration.lean": {
+    "executable_token_sha256": "cd786afb908f7e3bdda7797b38fe18b30c2fef280365684b080dfd10e31585c4"
+  },
+  "SineBetaMom/SzegoGrowth.lean": {
+    "executable_token_sha256": "ed7b698913de4a5f39ae849f262491de6f02ca24132c67742b02a9008ee87c35"
+  },
+  "SineBetaMom/SzegoOneStep.lean": {
+    "executable_token_sha256": "e59c3fa82252c831300173a926088a1c1d1c443aaa1df083ae47bfa20c650376"
+  },
+  "SineBetaMom/SzegoSeed.lean": {
+    "executable_token_sha256": "7dff459980cc9ef62fcd1807327ae706d4e0c8c876f7a46cf6ffc1087ad323a5"
+  },
+  "SineBetaMom/SzegoStepGrowth.lean": {
+    "executable_token_sha256": "4f078a1baf75f6edf2c0d9269a0c3f530d83f05eed72f0bae2ed53beaf130282"
+  },
+  "SineBetaMom/SzegoTransfer.lean": {
+    "executable_token_sha256": "cce3f7cee79713e4cabeab1599cd62b1bab5aa8cb8a73c44dee658f97b44b8a4"
+  },
+  "SineBetaMom/TerminalPhaseCounts.lean": {
+    "executable_token_sha256": "0889420e60066dc86172e641a54d0aa9812eb7150df5b4c5fe6e936fe222a807"
+  },
+  "SineBetaMom/Verblunsky.lean": {
+    "executable_token_sha256": "494d5683385aca084e08bd55fd586df7aa4a09d17b02a3ff2496b3a54b3e1c5d"
+  },
+  "SineBetaMom/VerblunskyDiskLaw.lean": {
+    "executable_token_sha256": "2c12e03b318064aa95725fc7ea2ee5d600f9ed6981d46972eb74d4065ff7b218"
+  },
+  "SineBetaMom/VerblunskyMixedExact.lean": {
+    "executable_token_sha256": "e42ec9383775eb8018a88d53be3c3e063dfac364d9ee4292ae7b40439f8a526a"
+  },
+  "SineBetaMom/VerblunskyMoments.lean": {
+    "executable_token_sha256": "970a1a66b9412756ded93cc8fa5400d862ec1150c0168d1b11b8d229470dd34c"
+  },
+  "SineBetaMom/VerblunskyPolarMoment.lean": {
+    "executable_token_sha256": "def074cce5030004fa071c33f0f9df1f6f1379b90b178c2549d66a6bb62b3169"
+  },
+  "SineBetaMom/VerblunskyReversal.lean": {
+    "executable_token_sha256": "1cbad0c1f4160c1f2727641f2d588e925dc62a5d02bc1c5264bcd0f8b69f1805"
+  },
+  "SineBetaMom/VerblunskyTransform.lean": {
+    "executable_token_sha256": "e142e53357b3c349038b0cce65b658a3808c4af2eef907d10f3848e4d6a695eb"
+  },
+  "SineBetaMom/ZetaObservation.lean": {
+    "executable_token_sha256": "6e0970d31e1bada474d3ca557e7e2ad18783556f48e072e8bbd00e3d79f9682b"
+  },
+  "SineBetaMom/ZetaPositivity.lean": {
+    "executable_token_sha256": "f522ddfe1032fe12d9da65802d5e3ca0c72c818b047eed11b1eafaf38c51f978"
+  },
+  "SineBetaMom.lean": {
+    "executable_token_sha256": "547b6600e344f78b327dc540036b35cd98b22984f31098085e89c59cb5817955"
+  },
+  "comparators/Challenge.lean": {
+    "executable_token_sha256": "99d97d69ea1ff7214e97124c9fa9d15fb4a11f49dac80438a2a6271ce726c35a"
+  },
+  "comparators/ComparatorDefinitions.lean": {
+    "executable_token_sha256": "c3b665bac5ea2f1ab790c2c6e567fe3f5c8fc0f31f23103aadb5edc22dfe2a92"
+  },
+  "comparators/Solution.lean": {
+    "executable_token_sha256": "e4bea736764bfaebe3d6dc66a96e79a8fc46c5a6790de366e26e301a5d533fe5"
+  },
+  "vendor/cbetae-moments/CBetaE/AbsoluteVandermonde.lean": {
+    "executable_token_sha256": "50c456dfe2ea050c8d450fc225490c6cf8e3531680b65413feadb4498652adcb"
+  },
+  "vendor/cbetae-moments/CBetaE/AffineCompression.lean": {
+    "executable_token_sha256": "234efe0074ee14b72fee4d44add71b04852784cbb9ddc314c8d3eb8a746cb235"
+  },
+  "vendor/cbetae-moments/CBetaE/AffineCompressionBalls.lean": {
+    "executable_token_sha256": "bfeabc4b111731604a60726a6d11d6542dbb08be1a11c7e751fd2683abf020b7"
+  },
+  "vendor/cbetae-moments/CBetaE/AffinePowerCompression.lean": {
+    "executable_token_sha256": "f3e2efa79eecf0b0ea1eb63a5a9b437a455e2ae8f98e92239a4246d18f802855"
+  },
+  "vendor/cbetae-moments/CBetaE/AffinePowerLocalIntegral.lean": {
+    "executable_token_sha256": "807d376fd77deacadfcf8fa79d7b6948afe1381fa564d53d3f0e54f8899fc0d4"
+  },
+  "vendor/cbetae-moments/CBetaE/AlternatingEulerGradient.lean": {
+    "executable_token_sha256": "11139e2c748b161eb8bb0eaab4642092a354123c5f4e57be950351339d6d6e10"
+  },
+  "vendor/cbetae-moments/CBetaE/AlternatingSecondCoefficient.lean": {
+    "executable_token_sha256": "98a035b8580c6ed67d7eabed905544573daa32d171afe27e56837f2672bdbb80"
+  },
+  "vendor/cbetae-moments/CBetaE/AngularProjection.lean": {
+    "executable_token_sha256": "2b32f12d1a8819435e710595f292ba85207308680116fa3b1652ae2c931edd73"
+  },
+  "vendor/cbetae-moments/CBetaE/ArrayCoordinateSplit.lean": {
+    "executable_token_sha256": "40255a5be8780576a4baaaf2442f8ad23c5b5dce8e72113df55ade0c0e64784b"
+  },
+  "vendor/cbetae-moments/CBetaE/ArrayDensityDisintegration.lean": {
+    "executable_token_sha256": "08c40ffcfe4847460a4401b3dba51b6e0f654bd33263b142f3a0a8412293e5fc"
+  },
+  "vendor/cbetae-moments/CBetaE/ArrayParameterComparison.lean": {
+    "executable_token_sha256": "bc8efe37e04f319dbaa72b4f7e29f18c96ec0311c3cf6266c0d5fca634b61047"
+  },
+  "vendor/cbetae-moments/CBetaE/BalancedCornerBounds.lean": {
+    "executable_token_sha256": "86ab41b79dcb7d4de7f538d59074ef82851691eac2cca4b1b22f60a1d41bb947"
+  },
+  "vendor/cbetae-moments/CBetaE/BalancedCornerCoordinates.lean": {
+    "executable_token_sha256": "47c57bf795aba911ec38bd9580bfc2866922d93b8911740b67880e69234febef"
+  },
+  "vendor/cbetae-moments/CBetaE/BalancedSelberg.lean": {
+    "executable_token_sha256": "9c45af615e16cce11a77f988f46c32507b357c1bf08a599842ffcf088ec6dbbd"
+  },
+  "vendor/cbetae-moments/CBetaE/BalancedSliceGeometry.lean": {
+    "executable_token_sha256": "a78940af05bc2c557f247fe8a9b6a960d6a5da4be078169af6d011d864709643"
+  },
+  "vendor/cbetae-moments/CBetaE/BalancedSliceIntegrability.lean": {
+    "executable_token_sha256": "aa99cd26123664856d2f97560a62e146cc41d687005ebda3ddf1b666e00a28fe"
+  },
+  "vendor/cbetae-moments/CBetaE/BalancedSliceWeight.lean": {
+    "executable_token_sha256": "ac3640c95dbca653fc0ce4bdaba165c5e797f8fb58e05a1be01d1808f78b6654"
+  },
+  "vendor/cbetae-moments/CBetaE/BetaKernelIntegral.lean": {
+    "executable_token_sha256": "d4b084c08fecdd3fa6c9c5b109936fc9846c5aeda7760f2adc5176d11212cb22"
+  },
+  "vendor/cbetae-moments/CBetaE/BetaPowerMoments.lean": {
+    "executable_token_sha256": "f35ba6990048d9f5b97a0df0a040b36ac8ea1602d7cc946fb24d3f8d0c171997"
+  },
+  "vendor/cbetae-moments/CBetaE/BetaTwoLimit.lean": {
+    "executable_token_sha256": "3d413a2980c8d41551b67959167d923a3d0bfebcd587f44cf3f78e9b41cd1aee"
+  },
+  "vendor/cbetae-moments/CBetaE/Bijection.lean": {
+    "executable_token_sha256": "c6991bcebba814dd91e8074ef5e86b4c2ec31725013d7a134a72214b488a5a42"
+  },
+  "vendor/cbetae-moments/CBetaE/BlockFaceCoordinates.lean": {
+    "executable_token_sha256": "57f155b960c318738078cd047bda6218f19f13cd0e3e2a43673e155ed76cd5d3"
+  },
+  "vendor/cbetae-moments/CBetaE/BlockFaceDimension.lean": {
+    "executable_token_sha256": "3794127ebfab138d4218a5c066c81b36fc8d0deb134002f7f8b8a8ec390ebc5b"
+  },
+  "vendor/cbetae-moments/CBetaE/BlockFaceProjection.lean": {
+    "executable_token_sha256": "84725b0213f4706950b48a8f6ab5c5f4acfcf1ab0e96f1cdfc5a58c31760cbf8"
+  },
+  "vendor/cbetae-moments/CBetaE/BoundaryBallContainment.lean": {
+    "executable_token_sha256": "68831f4dfdeda3dd20bc3baa97161f8b5753fdbbc0e03b03d7fc442dd925ac01"
+  },
+  "vendor/cbetae-moments/CBetaE/BoundaryCoefficientMass.lean": {
+    "executable_token_sha256": "41c1551a0f104c13340eb56350fbcf1deb7d959b4e872a9af5afbd25eab221e3"
+  },
+  "vendor/cbetae-moments/CBetaE/BoundaryLayers.lean": {
+    "executable_token_sha256": "0f86dff92efd8c8178528e045dd0b0d951be87800de2f6c22c95d359c229de90"
+  },
+  "vendor/cbetae-moments/CBetaE/BoundedJackSignatures.lean": {
+    "executable_token_sha256": "fbe4e0b25326809537cc5ce8000392a67343a04b7748c0c83d20ce73dab8f4bf"
+  },
+  "vendor/cbetae-moments/CBetaE/BoundedMomentUniqueness.lean": {
+    "executable_token_sha256": "f8e222c489926a44ee2683c27028a188b8b495524b0084795905e2edb09436c8"
+  },
+  "vendor/cbetae-moments/CBetaE/BranchingAffineBase.lean": {
+    "executable_token_sha256": "2f56d8d286dc4a94c031ad30f6f50f87bea50abe3975421d1ab7ae22e8db28ed"
+  },
+  "vendor/cbetae-moments/CBetaE/BranchingBaseBounds.lean": {
+    "executable_token_sha256": "a7d45fabe3606786ed2bbf3c72e3daa23e859d440b0094684f77df8ae9c0bf9b"
+  },
+  "vendor/cbetae-moments/CBetaE/BranchingContinuousIdentity.lean": {
+    "executable_token_sha256": "294e234595bd36f3fb43d1025f2d71785c2a51c1d1843c8bae91baac4d743286"
+  },
+  "vendor/cbetae-moments/CBetaE/BranchingDensityBound.lean": {
+    "executable_token_sha256": "ff33ad0ce43e30d58e4a094977af100cbb8f423f3eeac4d6b0397c31736a31c6"
+  },
+  "vendor/cbetae-moments/CBetaE/BranchingDensityLimit.lean": {
+    "executable_token_sha256": "74a8da149a8933857338eb8a2df7372eec0c2f1e98abd6d7f348d087d2f1cfb8"
+  },
+  "vendor/cbetae-moments/CBetaE/BranchingEndpointBound.lean": {
+    "executable_token_sha256": "cebd87dba085917156ed45e61ca69bb6dc380eb058d910a789e2543386e45bff"
+  },
+  "vendor/cbetae-moments/CBetaE/BranchingEndpointLower.lean": {
+    "executable_token_sha256": "ec10cbb0f6474d86f662e6ec922c81e39fc3313f92ee9c593a67983e145e84cd"
+  },
+  "vendor/cbetae-moments/CBetaE/BranchingFactorLimits.lean": {
+    "executable_token_sha256": "45f45b5d1452ee45940b97351d781989b815f07a163dea924a4f02bdc50c786d"
+  },
+  "vendor/cbetae-moments/CBetaE/BranchingGamma.lean": {
+    "executable_token_sha256": "4b8cd3e210a70db7326fce56d7c014133896187d34b0d7e9873d8cf14ff892c2"
+  },
+  "vendor/cbetae-moments/CBetaE/BranchingParameterComparison.lean": {
+    "executable_token_sha256": "505aa081ec48b6a071b2b981b4111faa771f8a60a16172e66ca2345da8ac25ee"
+  },
+  "vendor/cbetae-moments/CBetaE/BranchingPowerBounds.lean": {
+    "executable_token_sha256": "8fd195c3db98542453a10625c29ee962ffcbf27fdf3b7ce39793faad06eb00c1"
+  },
+  "vendor/cbetae-moments/CBetaE/BranchingProductBounds.lean": {
+    "executable_token_sha256": "79bae24728f4c7a8171deb6d1a672d9a4900429b2228ca5e9925fd95ef26d40d"
+  },
+  "vendor/cbetae-moments/CBetaE/BranchingProductLimits.lean": {
+    "executable_token_sha256": "319af620a74e24385d7abf25dfaad325256efaa96a688d80f7f5d4704b638536"
+  },
+  "vendor/cbetae-moments/CBetaE/BranchingWeights.lean": {
+    "executable_token_sha256": "91a68761920d039f77d63e4a05f5c67243c92eeaf77cb56569f3d7afb37be08b"
+  },
+  "vendor/cbetae-moments/CBetaE/CharacteristicPolynomialPhases.lean": {
+    "executable_token_sha256": "49231781e9a08de7eb74c58709f4cc02cd3c885a5a64c1d2d2c9e92eb5cbe3bd"
+  },
+  "vendor/cbetae-moments/CBetaE/CircleChordGeometry.lean": {
+    "executable_token_sha256": "75cef351382334618ad5fc5807c9c014152c04397a7e55eaa5d765c74938c2ec"
+  },
+  "vendor/cbetae-moments/CBetaE/CircleChordIntegrability.lean": {
+    "executable_token_sha256": "cc5b7e3abbf86dc383bbe8f4f0f503fa40f35fcce84b65c482453de20a9d9609"
+  },
+  "vendor/cbetae-moments/CBetaE/CircleChordIntegrationByParts.lean": {
+    "executable_token_sha256": "96ae0a33f1c649f12a905ae374a31ac073c67fe1b03df7e6e8f1bcf64b6f806d"
+  },
+  "vendor/cbetae-moments/CBetaE/CircleChordLogDerivative.lean": {
+    "executable_token_sha256": "1de533c7cb1d5d5355c429657b744f6a2cc4e19f985dc9604cd8a2d86ea8e584"
+  },
+  "vendor/cbetae-moments/CBetaE/CircleChordProductBounds.lean": {
+    "executable_token_sha256": "1adbdabf80843fea33467bae230d851bcf4238ae5598a6a7e69100b6d6a4f2a4"
+  },
+  "vendor/cbetae-moments/CBetaE/CircleChordProducts.lean": {
+    "executable_token_sha256": "2523dc8946a55c5d03df6a1c665a6f449e57954aba0644b0f6f37e363b6f358e"
+  },
+  "vendor/cbetae-moments/CBetaE/CircleChordTorusDerivatives.lean": {
+    "executable_token_sha256": "8a76f815ad7dd53b3f7ca29c2d8a3ade13a62869649642e15dd94d119e419e49"
+  },
+  "vendor/cbetae-moments/CBetaE/CircleChordTranslations.lean": {
+    "executable_token_sha256": "894b03b6c83b99730abff1af61de64afccb4c0f226d2f67fd4c5bc21073d0bef"
+  },
+  "vendor/cbetae-moments/CBetaE/CircleChordWeights.lean": {
+    "executable_token_sha256": "0d77e4f71eb4fdd2920da523dba3753983b57af92f4acde50cc4bb85debd971e"
+  },
+  "vendor/cbetae-moments/CBetaE/CircularCauchyAverage.lean": {
+    "executable_token_sha256": "fb152d117f1530e449666e94c293f9bda40f7d6f3355f6a79f4406a9c8c9f378"
+  },
+  "vendor/cbetae-moments/CBetaE/CircularDensityGradient.lean": {
+    "executable_token_sha256": "ef612fcef93da0d0abb060420399cab1cea3c4f0b5c1fa7649a84a236dd2f9a4"
+  },
+  "vendor/cbetae-moments/CBetaE/CircularDensityIntegrationByParts.lean": {
+    "executable_token_sha256": "48a47a56586475f35a807992870eb4fc78c30af185e66a6e4082dd12f5ee5f18"
+  },
+  "vendor/cbetae-moments/CBetaE/CircularDensityLogGradient.lean": {
+    "executable_token_sha256": "9b77f13673ecd5eb92ff2ec6e239d060a5ce6256bf44740436abf4510eba242d"
+  },
+  "vendor/cbetae-moments/CBetaE/CircularDensitySlices.lean": {
+    "executable_token_sha256": "cd1203256d704c16e01f3e19872a71521404dfb5adac84b5b1f45a20c262ccc7"
+  },
+  "vendor/cbetae-moments/CBetaE/CircularDensityVandermonde.lean": {
+    "executable_token_sha256": "e0eeb45a0a3b9ef29b71c5820684aba506691e1a0f98e749d8143ad370c25052"
+  },
+  "vendor/cbetae-moments/CBetaE/CircularEnsemble.lean": {
+    "executable_token_sha256": "a55dbe09402755d77b0248d36c2ff39c8e7596a787a71e49904e1f70de8ab075"
+  },
+  "vendor/cbetae-moments/CBetaE/CircularGradientOperator.lean": {
+    "executable_token_sha256": "eae3e9f9f915ad5b1f28ae1f6bbb27934ce24abecafbca879740f8af6ff80570"
+  },
+  "vendor/cbetae-moments/CBetaE/CircularJackDivisibility.lean": {
+    "executable_token_sha256": "3cf37a5fc02ee59d1c0ed16f6fba9b06a2affeb02f59db156709eaf0b1862d0e"
+  },
+  "vendor/cbetae-moments/CBetaE/CircularJackOperator.lean": {
+    "executable_token_sha256": "5a8a9b04cddf136202d1e02941c5a9987a55d4677fe4b6fcb72f745043ff9425"
+  },
+  "vendor/cbetae-moments/CBetaE/CircularJackPairAction.lean": {
+    "executable_token_sha256": "eaa9853a8337c9a2419cb53c8afa0726df42b372e0250296fb323d55d6c64e65"
+  },
+  "vendor/cbetae-moments/CBetaE/CircularJackProjection.lean": {
+    "executable_token_sha256": "8976eec14f63cbf54db2094a96310f00b51b57039ef2d4132d9bd4fd4608b7fb"
+  },
+  "vendor/cbetae-moments/CBetaE/CircularJackRotation.lean": {
+    "executable_token_sha256": "890d1e59f7358ab1b172d30dde3b29d4d0c2c29d630acc1a39ee59343b59caa4"
+  },
+  "vendor/cbetae-moments/CBetaE/CircularLoopIdentity.lean": {
+    "executable_token_sha256": "40bbd96d615855d9d21d088935c9e2fdf7e0884346ea8e12c5fe5b7872c54e79"
+  },
+  "vendor/cbetae-moments/CBetaE/CircularPairSums.lean": {
+    "executable_token_sha256": "9ff4ea1b3ad631ab82443cacc3fdf0b01461dbd34e7ac503ed9ff36c338fe2c7"
+  },
+  "vendor/cbetae-moments/CBetaE/CircularPolynomialDerivatives.lean": {
+    "executable_token_sha256": "46fadb8661a5aa60412c2a3e007ae923774ffcd48f59002711a8de9e095b54de"
+  },
+  "vendor/cbetae-moments/CBetaE/CircularPolynomialPairing.lean": {
+    "executable_token_sha256": "227a916f0bd95720b84790414660cc940c03deb243c0d2c7e18b590a63b1e6ab"
+  },
+  "vendor/cbetae-moments/CBetaE/CircularPolynomialTestFunctions.lean": {
+    "executable_token_sha256": "8fa4b23f649c9d715707047cde5a51905e4f3ca1f6e42962088fa6b0b1e0dd7c"
+  },
+  "vendor/cbetae-moments/CBetaE/CircularSourceSpectralExpression.lean": {
+    "executable_token_sha256": "a8cd470f30500e107e91662def39502c75d1db56a0294ff96ce38301ba4cef00"
+  },
+  "vendor/cbetae-moments/CBetaE/CircularSpectralArithmetic.lean": {
+    "executable_token_sha256": "ea4b71bcc8a8de4bce7411c21668270d55221156bb879e401448e5c8a2056f19"
+  },
+  "vendor/cbetae-moments/CBetaE/CircularVandermondeGradient.lean": {
+    "executable_token_sha256": "d53b61f371833d22944f833b34042fa7844004a0fbaea82b433d5969e027faca"
+  },
+  "vendor/cbetae-moments/CBetaE/CoefficientComparison.lean": {
+    "executable_token_sha256": "91136577961571efaa38f8c2ba54188ca6f1a3a332185a816c40df6b6968531d"
+  },
+  "vendor/cbetae-moments/CBetaE/CoefficientMeasure.lean": {
+    "executable_token_sha256": "5b3017b17e7ecf06edee87fc2dd6c7373cd2e7bd0f81e6d246a1d94eee1cf018"
+  },
+  "vendor/cbetae-moments/CBetaE/CoefficientPositivity.lean": {
+    "executable_token_sha256": "aa91726a09b26cc7f26a080d6c10e4859ab09bced7158d56f4ffcbab1b45097b"
+  },
+  "vendor/cbetae-moments/CBetaE/CofinalBranchingLimits.lean": {
+    "executable_token_sha256": "d375562cb2b8053e15044599650ddd0ea97e451ce59e1658e41945efa753900e"
+  },
+  "vendor/cbetae-moments/CBetaE/CofinalDensityLimits.lean": {
+    "executable_token_sha256": "d90e271e35cd130aa9ac05cf589273a7fd8aecc2d4612c3777272972f55e972e"
+  },
+  "vendor/cbetae-moments/CBetaE/CofinalGammaRatios.lean": {
+    "executable_token_sha256": "3c7d130d0c8345a2767e64da9174f3a37f72a54312e5aa08b8c525f760955226"
+  },
+  "vendor/cbetae-moments/CBetaE/CofinalPatternCoordinates.lean": {
+    "executable_token_sha256": "7ee28acf7a85568efb76e0251cfd2cb1e3b039a74c4ffdce3433b647adb957c3"
+  },
+  "vendor/cbetae-moments/CBetaE/CofinalPatternWeight.lean": {
+    "executable_token_sha256": "aef0c61e0a36da52e3d445d5fce660be4b1c0bdbfe4dddeb22a665218ca43265"
+  },
+  "vendor/cbetae-moments/CBetaE/CompactSamplingUniformity.lean": {
+    "executable_token_sha256": "aec38cfd7672e01a6b98e1bfcbdf2e54061f2e3b545bdeb7c1fda58ac789abb6"
+  },
+  "vendor/cbetae-moments/CBetaE/CompressedGridBalls.lean": {
+    "executable_token_sha256": "b405ac387b819f6fe31e40e2b9ac433542749e44ba6e0632f0c4aea178759c1a"
+  },
+  "vendor/cbetae-moments/CBetaE/CompressedSamplingIntegral.lean": {
+    "executable_token_sha256": "e472416c410ee916980a421ad1f0f56496c6b3bbf0d5a8157f1647cc66a1eab1"
+  },
+  "vendor/cbetae-moments/CBetaE/ConjugatePieriBranching.lean": {
+    "executable_token_sha256": "db663d8ff34bd9016c9c7711eec3cf8174204d021317fefb8d121f101241e586"
+  },
+  "vendor/cbetae-moments/CBetaE/ConjugateStripBlocks.lean": {
+    "executable_token_sha256": "6736a96bf34a8df91f048ff8f59890678942843e1989fd66cea8129d8e86490e"
+  },
+  "vendor/cbetae-moments/CBetaE/ConjugateStripGeometry.lean": {
+    "executable_token_sha256": "7266a28e46d2da7ba1b2f355292d53559512c36d8255d99c2c5adf724d85f4aa"
+  },
+  "vendor/cbetae-moments/CBetaE/ConjugateStripPaths.lean": {
+    "executable_token_sha256": "c07c4028eb98675eb0d9f02aa4c3cf5c498cf1ecaed7a1b8396cea4a6b5ac88e"
+  },
+  "vendor/cbetae-moments/CBetaE/ContinuousBoundary.lean": {
+    "executable_token_sha256": "de2cd3a1b0ebb02458c2d8270902dae9c2f806cd6a81dc5e936ed158fa96a8d7"
+  },
+  "vendor/cbetae-moments/CBetaE/ContinuousCoefficient.lean": {
+    "executable_token_sha256": "2de92c16769c9f8571f3cc7396b7874300a0da4a40a09fc07c3e171b451a2abe"
+  },
+  "vendor/cbetae-moments/CBetaE/ContinuousCoordinates.lean": {
+    "executable_token_sha256": "44b46448032b05504eb654e9bf874228cde173ae66f725c624bf8624368e2c55"
+  },
+  "vendor/cbetae-moments/CBetaE/ContinuousDensityIdentity.lean": {
+    "executable_token_sha256": "eda43ed7227d2fa248e4df6c1171fddacc2b5dfb3bcbedb3634c6518c56fac74"
+  },
+  "vendor/cbetae-moments/CBetaE/ContinuousDimension.lean": {
+    "executable_token_sha256": "95d3d128f7c87ae15bf57f7dc536c6b28eb3c5f78728ac29886a16b755368bf1"
+  },
+  "vendor/cbetae-moments/CBetaE/ContinuousInterior.lean": {
+    "executable_token_sha256": "1026b484e4cf4745b3904ed2677a33950f59fbdb787ae8f1958ddd0789ecde60"
+  },
+  "vendor/cbetae-moments/CBetaE/ContinuousPatterns.lean": {
+    "executable_token_sha256": "dca6a50005012d93a71be3a6906227ad5c1668e1903b0d860c33fa0ae0e1efd1"
+  },
+  "vendor/cbetae-moments/CBetaE/ContinuousRowSums.lean": {
+    "executable_token_sha256": "8e800069bf3a2ca3d45795a82caa525dc296d4916662d60879ba37120a27541a"
+  },
+  "vendor/cbetae-moments/CBetaE/ContinuousSourceDomain.lean": {
+    "executable_token_sha256": "b0c1ca28b105e4100c75c0ea26da1a52f2030fb56a8c0522932ab1a52d9c6912"
+  },
+  "vendor/cbetae-moments/CBetaE/CornerRowGeometry.lean": {
+    "executable_token_sha256": "0b50fc1b6b130b1ebd478904c12920b55c481eae066fce8f2c0b1d1bbc545819"
+  },
+  "vendor/cbetae-moments/CBetaE/CutoffWeightLimit.lean": {
+    "executable_token_sha256": "3789b9e30c2d7772f592eea4ca38e4aabd30d11971e286b1e1c2862d3a752d7e"
+  },
+  "vendor/cbetae-moments/CBetaE/DensityBoundaryConvention.lean": {
+    "executable_token_sha256": "6eb84a6d0b59e7d6bda7975dcc19c89019c8ebe1de9e4ac718b3b2041db3c0d5"
+  },
+  "vendor/cbetae-moments/CBetaE/DensityContinuity.lean": {
+    "executable_token_sha256": "51a226e3da6c4975bed2fce47e75541e02dfcb94f1b0e3c2fc6cc506125159fb"
+  },
+  "vendor/cbetae-moments/CBetaE/DifferentialSekiguchiEigenfunction.lean": {
+    "executable_token_sha256": "2e4c9f462026432d6e09879013911b97ce8c9e9898335cc1dd9922e256a8be82"
+  },
+  "vendor/cbetae-moments/CBetaE/DifferentialSekiguchiOperator.lean": {
+    "executable_token_sha256": "3e647a9eab294b8e8ff89f423c795af81cc107c9f84888dd8f6dd0c266a75021"
+  },
+  "vendor/cbetae-moments/CBetaE/DifferentialSpectralCoefficients.lean": {
+    "executable_token_sha256": "f93e0448b6d6148312c6d3740b2e4f67ef44c4ef8dd0e63d9be2c458fac902de"
+  },
+  "vendor/cbetae-moments/CBetaE/DirichletIntegral.lean": {
+    "executable_token_sha256": "c784ac219fad2abb545c5f9f334d0023b8eff822692baf5b9a8e8efee1fa212a"
+  },
+  "vendor/cbetae-moments/CBetaE/DirichletSimplex.lean": {
+    "executable_token_sha256": "bd92d2c51779034d77848cfb2f28003d4f06c65c48924d2ae53df2ed0ab70cf1"
+  },
+  "vendor/cbetae-moments/CBetaE/DixonAndersonIntegral.lean": {
+    "executable_token_sha256": "586a481c4054f9c58248c380b24eb84ee7470eba392506646107db41bebd3044"
+  },
+  "vendor/cbetae-moments/CBetaE/DixonEndpointProducts.lean": {
+    "executable_token_sha256": "6d4dfd9c5c653a685b7630ff49ce3c35f9e61602a5fdd1e86e629df8d06330bd"
+  },
+  "vendor/cbetae-moments/CBetaE/DysonBetaMoments.lean": {
+    "executable_token_sha256": "0c4017543c5b128332f07db2c4f57d6e4ac4d1c2ce451374f28cadd41585c21e"
+  },
+  "vendor/cbetae-moments/CBetaE/DysonBetaProduct.lean": {
+    "executable_token_sha256": "99e6f87fb75fb266a0bba3642d5226279efbb6ab410b1ea7383c3b10cda194cd"
+  },
+  "vendor/cbetae-moments/CBetaE/DysonFactorialRecursion.lean": {
+    "executable_token_sha256": "a20a1e9262ba27f06603bbab8327174ca85ab6ba5a23be58ab506f0631cc516d"
+  },
+  "vendor/cbetae-moments/CBetaE/DysonFourierBoundary.lean": {
+    "executable_token_sha256": "372fca23dd5b75d8978b26bd57ec80a1fc2c9926b479c0fd2dca999d1dc55b5e"
+  },
+  "vendor/cbetae-moments/CBetaE/DysonGoodKernel.lean": {
+    "executable_token_sha256": "2be0a8743cfae579ffca3b97a3a937d09918de1ddfe8b04d9331f399890b9747"
+  },
+  "vendor/cbetae-moments/CBetaE/DysonGoodRecursion.lean": {
+    "executable_token_sha256": "326de108f483a7b68caacbda94bfe37fbcaf719e09447800486f45a9e96545e3"
+  },
+  "vendor/cbetae-moments/CBetaE/DysonIntegerConstantTerm.lean": {
+    "executable_token_sha256": "791daca8e79a1151b41ec22e3e1d5c58cb4512d047cb189c413defab0a88007d"
+  },
+  "vendor/cbetae-moments/CBetaE/DysonIntegerMoments.lean": {
+    "executable_token_sha256": "0202fae76ebb3c8ff3607beb183ced503b052c0236394d7b1404b8c895321100"
+  },
+  "vendor/cbetae-moments/CBetaE/DysonNormalization.lean": {
+    "executable_token_sha256": "cdd7f62f74357a6987de3c446eae3b4e0c1b9517f4859ee5adeae9855351db2b"
+  },
+  "vendor/cbetae-moments/CBetaE/DysonRealIntegral.lean": {
+    "executable_token_sha256": "c6ca4dba8b40d9a5ed57c0a947e3612aee59f8a7ac645fd5b8457dd9e12a4acc"
+  },
+  "vendor/cbetae-moments/CBetaE/EdgeAtomProducts.lean": {
+    "executable_token_sha256": "24b99e0ddf04f460c2ceb09e00d4b9fc36c5857a3e7e275332f5e190628ea30f"
+  },
+  "vendor/cbetae-moments/CBetaE/EdgeGapAtoms.lean": {
+    "executable_token_sha256": "6c9d956585f1dadb5b4fe5cdf518e14f63381e88a86d8339f845342f9b52b294"
+  },
+  "vendor/cbetae-moments/CBetaE/ElementaryLastOne.lean": {
+    "executable_token_sha256": "aaf380b4c1717c26e8e2cc7d40f74716a24368f4bc5408d3617081c9303c8e6f"
+  },
+  "vendor/cbetae-moments/CBetaE/EndpointBranchingDensity.lean": {
+    "executable_token_sha256": "4dc624d6c0826c8bf2190c6ef4984475fc28e99722e5e787ef0431599e506afe"
+  },
+  "vendor/cbetae-moments/CBetaE/EndpointClusterComparison.lean": {
+    "executable_token_sha256": "1c8207b3b6e5e687c5f2d9d5fa0ef898f804d0a3511bb91783f07950d3f8ea83"
+  },
+  "vendor/cbetae-moments/CBetaE/EndpointProductIntegral.lean": {
+    "executable_token_sha256": "b393524bc9602e4da26ef0662c826231bb15aa526c57546149a7c06802534a5d"
+  },
+  "vendor/cbetae-moments/CBetaE/EulerPairSums.lean": {
+    "executable_token_sha256": "f62362a2a76632fc42648b9115206fa6ffe8603bee09d432d236608c4bd7e440"
+  },
+  "vendor/cbetae-moments/CBetaE/FiniteCoordinateTonelli.lean": {
+    "executable_token_sha256": "a0879707d473c06993f59773ec8ad10b1e53f1622da52659cf74192f2c542890"
+  },
+  "vendor/cbetae-moments/CBetaE/FiniteDifferencePrincipalSymbol.lean": {
+    "executable_token_sha256": "8a7f27f10fac764d0009f90546004e66cbd2c313bd35cc203b16a49246603b64"
+  },
+  "vendor/cbetae-moments/CBetaE/FiniteDualCauchy.lean": {
+    "executable_token_sha256": "16eb066751188fb5cede83eb3e1987e972072209b31f38ca019f10b975d817dc"
+  },
+  "vendor/cbetae-moments/CBetaE/FiniteExceptionalIntegration.lean": {
+    "executable_token_sha256": "c7aa0a0be66d531b0c2b301e927bee4b1e99028c4834175d0afd891c30768dd6"
+  },
+  "vendor/cbetae-moments/CBetaE/FinitePatterns.lean": {
+    "executable_token_sha256": "23a35e7b237f10ef6e86967b011119920839a5134b9f18741b12b06a172ba736"
+  },
+  "vendor/cbetae-moments/CBetaE/FiniteSubsetTwoSums.lean": {
+    "executable_token_sha256": "92914c896aae041604bcbc57873df9c7ec00d85465ad2a684ba498567c3b2038"
+  },
+  "vendor/cbetae-moments/CBetaE/FixedTopBranching.lean": {
+    "executable_token_sha256": "12cc829c71e7469e47ab7ed3265a3eb52b9a5e908e37102525be0dd057456298"
+  },
+  "vendor/cbetae-moments/CBetaE/FormalDifferentialSeedFactorization.lean": {
+    "executable_token_sha256": "d54669ef1cdc99c029e3c1db16a5694bb0aec2dbda098a4defcc66c0020d8474"
+  },
+  "vendor/cbetae-moments/CBetaE/Frozen/Admissible.lean": {
+    "executable_token_sha256": "20fd124032f75a60a91c307234125116840267a7a20ae1a961ec36a1d46b614e"
+  },
+  "vendor/cbetae-moments/CBetaE/Frozen/ContinuousArrayDensity.lean": {
+    "executable_token_sha256": "460a47121c72b466477d19ec7517b0de5e5e0191e4fef4bdc7d786ae84e87624"
+  },
+  "vendor/cbetae-moments/CBetaE/Frozen/ContinuousBranchingDensity.lean": {
+    "executable_token_sha256": "2104ba2c390e60cba1c4feedc64de05932475077cca3e23ddd30605450e5cf05"
+  },
+  "vendor/cbetae-moments/CBetaE/Frozen/LeadingCoefficient.lean": {
+    "executable_token_sha256": "d1f3b7e484d7814d8d4b4069e82882156ddd79f1806aa2e3e37ee9b32eaccc3f"
+  },
+  "vendor/cbetae-moments/CBetaE/Frozen/MomentPatternEquiv.lean": {
+    "executable_token_sha256": "64c977fe518f8984559d09985f6cff5714e5f28c46f3c06ba12c78afdf9018f6"
+  },
+  "vendor/cbetae-moments/CBetaE/Frozen/MomentWeightIdentity.lean": {
+    "executable_token_sha256": "f204f7c7625986fc33a8f891ff762baac46c2723937ce31b4cce6aef7cfbe5f7"
+  },
+  "vendor/cbetae-moments/CBetaE/GammaArithmeticProducts.lean": {
+    "executable_token_sha256": "60d350db23a78613c5c9a7495820a06439d0a7f20501b10724f261bff5f2039b"
+  },
+  "vendor/cbetae-moments/CBetaE/GammaMultiplicationRatio.lean": {
+    "executable_token_sha256": "3f6806aff258f8959dde54bea102080f1e92245377b373223699eed2e23dee0d"
+  },
+  "vendor/cbetae-moments/CBetaE/GammaProductMonotonicity.lean": {
+    "executable_token_sha256": "cabe07abc2355ae79e0f5a1a658d443ab240411960215129898d2419b115eebb"
+  },
+  "vendor/cbetae-moments/CBetaE/GammaRatios.lean": {
+    "executable_token_sha256": "732b59632f471c1a7419b38c790a88c2f1bfe9ead4a1fdd5dc8dd6dd9f8849f9"
+  },
+  "vendor/cbetae-moments/CBetaE/GeneralBetaPatternLimit.lean": {
+    "executable_token_sha256": "81c3271b27ae4e9cf19a0eedc7542ef1f6d2b079b731ba0a8d0acd2b8dcca90f"
+  },
+  "vendor/cbetae-moments/CBetaE/GeneratingPieri.lean": {
+    "executable_token_sha256": "f8b59218dd9178dbdc87401e4c2a609d2b49746978e62bd9634b4200d3614f71"
+  },
+  "vendor/cbetae-moments/CBetaE/GridBoundaryMass.lean": {
+    "executable_token_sha256": "af9b8d6a4cc14def35f8c8ce47c191c0eb4b205e102aeaf3a0b2f1ad7fea3eaf"
+  },
+  "vendor/cbetae-moments/CBetaE/GridBoundaryTightness.lean": {
+    "executable_token_sha256": "c08430213fc7ce745f2dc6f9fd0019822c42dc816ee20b4c293b87ed07d7ceb5"
+  },
+  "vendor/cbetae-moments/CBetaE/GridRiemann.lean": {
+    "executable_token_sha256": "223e92ef871ae4d0764273ee820c95ede5ec1ce6c36eafe80a80047ced7f9fbc"
+  },
+  "vendor/cbetae-moments/CBetaE/GridToPattern.lean": {
+    "executable_token_sha256": "439765de2a5038ddcc1cc36205117fee27fedf04eee970cfc3d88179c90ef710"
+  },
+  "vendor/cbetae-moments/CBetaE/HomogeneousLastOne.lean": {
+    "executable_token_sha256": "967327dbcb54a0a14a40bfdb6d1bc556c14766a6a08924698baf4126f766e919"
+  },
+  "vendor/cbetae-moments/CBetaE/InteriorCutoff.lean": {
+    "executable_token_sha256": "ecc08eda3311418a33476ce12dfc36b553735aa66a9eba4bdb0bf70bf2b5b9af"
+  },
+  "vendor/cbetae-moments/CBetaE/InterlacingDenominatorSigns.lean": {
+    "executable_token_sha256": "67b3939b3b9b57b86918b663f5fa6398fbd2102a421c21f9b7d5edae0c126b56"
+  },
+  "vendor/cbetae-moments/CBetaE/InterlacingResidueInjectivity.lean": {
+    "executable_token_sha256": "d2e34067947ade83c30c6843968b4397044bd1888e343359a18fc90bed7b1ec9"
+  },
+  "vendor/cbetae-moments/CBetaE/InterlacingResidueSurjectivity.lean": {
+    "executable_token_sha256": "0b33440a2a3be57bb1884dc4335dd12770e8f1917a78b63cf44f3664c2d5666a"
+  },
+  "vendor/cbetae-moments/CBetaE/InterlacingResidues.lean": {
+    "executable_token_sha256": "c9527c8d24cd8cf3286f5f08b03d8529d0d0b3ef42118822d243301d8d5ae6f0"
+  },
+  "vendor/cbetae-moments/CBetaE/JackAngles.lean": {
+    "executable_token_sha256": "60aef892ca6fdc196e3dedc2dc66d3fc32c55a25601c63302314ca3f20cc3fd7"
+  },
+  "vendor/cbetae-moments/CBetaE/JackBranchingRecursion.lean": {
+    "executable_token_sha256": "9c3ee1cacb0e416768cbacdcec2fb138ec748d7f861b49339f5b4106c59ab499"
+  },
+  "vendor/cbetae-moments/CBetaE/JackCircularEigenfunction.lean": {
+    "executable_token_sha256": "8b76b9acfbdb6052cc86f4a274e4020c9d3d44f29b7041a025fcbd1f7d9c804f"
+  },
+  "vendor/cbetae-moments/CBetaE/JackCircularSpectrum.lean": {
+    "executable_token_sha256": "872c596d3f28f3814ca5bb7caaa558f43b14990811f7394b8f1fda4bc642b504"
+  },
+  "vendor/cbetae-moments/CBetaE/JackDeterminantShift.lean": {
+    "executable_token_sha256": "bcc3e50fac5c98a4f32a9348e92874281a8702a1acc3458aa3b7c453c5c791c6"
+  },
+  "vendor/cbetae-moments/CBetaE/JackElementaryPieri.lean": {
+    "executable_token_sha256": "77d880adc5b483be2082dfeec77313595fb9a71cd77ebfaeaf8861b00dccbce9"
+  },
+  "vendor/cbetae-moments/CBetaE/JackEvaluation.lean": {
+    "executable_token_sha256": "be8fff385f8fe51b0446ad1d814bf2a8d045152310a51216ff5956fde386b757"
+  },
+  "vendor/cbetae-moments/CBetaE/JackFirstSwap.lean": {
+    "executable_token_sha256": "031f5eee244a9dca1a2a8a3fd2bef7cabe9b4b16128da37b7d43f8cb2557872c"
+  },
+  "vendor/cbetae-moments/CBetaE/JackOneBoxPieri.lean": {
+    "executable_token_sha256": "5a740b1967079570325fd81f329890e187ce00239bc76c6b6e302c28c5993549"
+  },
+  "vendor/cbetae-moments/CBetaE/JackPieriEndpoints.lean": {
+    "executable_token_sha256": "7726bf773f9eb13fef4fa4adddd4559d1aa4430764aa403fa8692c216438d80f"
+  },
+  "vendor/cbetae-moments/CBetaE/JackPolynomial.lean": {
+    "executable_token_sha256": "051a52fc3fac3e8b5e5283c420882771db516e5d8263fac404bf243334be7ce2"
+  },
+  "vendor/cbetae-moments/CBetaE/JackPolynomialLeadingTerm.lean": {
+    "executable_token_sha256": "b7674f75be402216e5888c6b9138197dbd3f47cd7d490d84665add5624bb0096"
+  },
+  "vendor/cbetae-moments/CBetaE/JackPolynomialProperties.lean": {
+    "executable_token_sha256": "238439604b50b367ae77781215a41b216a1d3c755d8272e28ae0652d5188e323"
+  },
+  "vendor/cbetae-moments/CBetaE/JackReflectionObstruction.lean": {
+    "executable_token_sha256": "ec01f2ae9d209d7ce77ed5e603b66a8001438aa4455a038be852fa782f3f6406"
+  },
+  "vendor/cbetae-moments/CBetaE/JackSymmetry.lean": {
+    "executable_token_sha256": "3d1bbbf532a92f3853946f991fb6274410f1f1e80e406567d2cecc818bc83cf8"
+  },
+  "vendor/cbetae-moments/CBetaE/JackZeroStability.lean": {
+    "executable_token_sha256": "71d403b1484aa65ec25d3860e586418de25b0ccdbdd16b252e7820d8b001a4bd"
+  },
+  "vendor/cbetae-moments/CBetaE/JoinedArrayIntegral.lean": {
+    "executable_token_sha256": "9a307158b40667fbf256e201924fa329e6b1ad9528bbee2bffac8e389109fe7f"
+  },
+  "vendor/cbetae-moments/CBetaE/JoinedArrayTonelli.lean": {
+    "executable_token_sha256": "36708f300bee44e0d170efda8aa7e608d0b9675c0121d7a52277d4ca5410a4a8"
+  },
+  "vendor/cbetae-moments/CBetaE/LatticeEquivalence.lean": {
+    "executable_token_sha256": "b855ec8b867ec81d8df32689b7104aeeb1fe6599aabf396089a8d616431fdb83"
+  },
+  "vendor/cbetae-moments/CBetaE/LatticeRestoration.lean": {
+    "executable_token_sha256": "fbe9242d8f89a578dc1ca46e84d57c9e998714709d2e27d82cb01fcf15a2c55c"
+  },
+  "vendor/cbetae-moments/CBetaE/Lemma35.lean": {
+    "executable_token_sha256": "658ca7f323979e1cd053e7b5eed09689cd6b61a41a9f4b88ba3b4838348efa45"
+  },
+  "vendor/cbetae-moments/CBetaE/Lemma36.lean": {
+    "executable_token_sha256": "2d25fae672f2813c6a0568b3ee05672d3c37cfe0535a2b29919fcccd5e097ee2"
+  },
+  "vendor/cbetae-moments/CBetaE/Lemma37.lean": {
+    "executable_token_sha256": "e8b9c63c9daad1714569d4cf64ed8118976c7357d7d060d35520b9cc14f115fe"
+  },
+  "vendor/cbetae-moments/CBetaE/MatchedConeCoordinates.lean": {
+    "executable_token_sha256": "0e4e56dff971cdd4b8ae5d8d37b4c58253c0e2d3ea269934cb5fc984cebdcb58"
+  },
+  "vendor/cbetae-moments/CBetaE/MatchedEndpointCone.lean": {
+    "executable_token_sha256": "cd1392eabf4abe27d924df49df89e508406a52a76e3700963c365192bfd52e81"
+  },
+  "vendor/cbetae-moments/CBetaE/MatsumotoIdentity.lean": {
+    "executable_token_sha256": "42a159e6331f3c8a43038d6f55190f0efc04d8a4972e3d1b244334179728c82e"
+  },
+  "vendor/cbetae-moments/CBetaE/MiddleChamberBoundary.lean": {
+    "executable_token_sha256": "443b2a3fc4c38932c90e63ea378bc2e898b11ff9bccb58e4f1d0e5ab68446647"
+  },
+  "vendor/cbetae-moments/CBetaE/MixedPartialPrincipalSymbol.lean": {
+    "executable_token_sha256": "4e964577ea8906ef92acdb764f6a7912bfef5fa5ec1846b3474e45c931462853"
+  },
+  "vendor/cbetae-moments/CBetaE/MomentAssembly.lean": {
+    "executable_token_sha256": "239ed3186ab1e3d0ffed2d023495808d5ae56abd3d74af0bddce89d32573d51d"
+  },
+  "vendor/cbetae-moments/CBetaE/MomentConstraints.lean": {
+    "executable_token_sha256": "9f6f85c8cdaf257e6f853d6d8c31fb844795420dbbc115370797d04709f935f5"
+  },
+  "vendor/cbetae-moments/CBetaE/MomentFubini.lean": {
+    "executable_token_sha256": "d8fb6df6d99fd4dfb48f8c496d56da20864317b5b711fa51ef677e65cd3e1162"
+  },
+  "vendor/cbetae-moments/CBetaE/NonpositiveAffinePowers.lean": {
+    "executable_token_sha256": "bc61f3fce9d61c2d63826a096d5b14adb7de5cce65c5e7e36c6bdf30c8e24626"
+  },
+  "vendor/cbetae-moments/CBetaE/NormalEndpointPowers.lean": {
+    "executable_token_sha256": "0f58e60b078c8f317146fb1ded7c948de7cd0dae5066159d8fe93e0b85556781"
+  },
+  "vendor/cbetae-moments/CBetaE/OffEndpointDivergence.lean": {
+    "executable_token_sha256": "487dd159dbaa1f0476ebf227094606979f4971cdb3c2ac825ba034c43af18f77"
+  },
+  "vendor/cbetae-moments/CBetaE/OneBoxBranchingLinear.lean": {
+    "executable_token_sha256": "73a15c4f011e8b84e2a008a33ff161568f6a741d952630f780c3ad0e9972c154"
+  },
+  "vendor/cbetae-moments/CBetaE/OneBoxPieriIndices.lean": {
+    "executable_token_sha256": "21d82545de30c3e36d26780e52bde9a1f8e31156e00c41fa5fa25934fbf8154a"
+  },
+  "vendor/cbetae-moments/CBetaE/OneCoefficientConsequences.lean": {
+    "executable_token_sha256": "d47c7b1e3b80612a6e41aa6aa68b34c2226a1979fb5fa2d79246f6e28fe58e7f"
+  },
+  "vendor/cbetae-moments/CBetaE/OrbitalArrayIntegral.lean": {
+    "executable_token_sha256": "7c7aaac3b63324ed5e8d89f327aa0aed5b9bf296500286386dcaa5bba1b997c6"
+  },
+  "vendor/cbetae-moments/CBetaE/OrbitalBetaBase.lean": {
+    "executable_token_sha256": "b1745f873c508ead521e84d2cc776c48d285039d3632e6c07c33fb8c4d1459f7"
+  },
+  "vendor/cbetae-moments/CBetaE/OrbitalBranchingIntegral.lean": {
+    "executable_token_sha256": "6392ed554dfc979c33523260a547d163b09bb0aa3068d75628f002a04fd4abb4"
+  },
+  "vendor/cbetae-moments/CBetaE/OrderedChamberBoundary.lean": {
+    "executable_token_sha256": "2dc06890bfc80fe3297478360a6b787d5761c34d877634d7154bb8169f524713"
+  },
+  "vendor/cbetae-moments/CBetaE/OrderedConeIntegral.lean": {
+    "executable_token_sha256": "92482517eecd22fb3874f48a989b06ac8dedcbafec43408151bf387d6af1f32e"
+  },
+  "vendor/cbetae-moments/CBetaE/PairedRowProducts.lean": {
+    "executable_token_sha256": "ad8aa210bcb599bdd1beabe28be79959660c031d6ee6b43c31ea26738f49d248"
+  },
+  "vendor/cbetae-moments/CBetaE/PairedSquare.lean": {
+    "executable_token_sha256": "2a1d8c50c6e57a58fa761b7c976d2717eff4aa2a15ab71b76e10645a95136ce6"
+  },
+  "vendor/cbetae-moments/CBetaE/ParameterPolynomialAlternation.lean": {
+    "executable_token_sha256": "5fa9a6d45afad899a9838c898f65f9b34663897660d8b42323970973a3c289ec"
+  },
+  "vendor/cbetae-moments/CBetaE/PatternBoundaryTightness.lean": {
+    "executable_token_sha256": "c2bf67ec9653f31f7576db2cf5206617b308b70b840a780227d05cf8275634b9"
+  },
+  "vendor/cbetae-moments/CBetaE/PatternCoordinateLimits.lean": {
+    "executable_token_sha256": "f2538c07085f4e35ea8c96598d0b3262d367c557c1a29cbb597fc77893abd721"
+  },
+  "vendor/cbetae-moments/CBetaE/PatternCorrespondence.lean": {
+    "executable_token_sha256": "125e834f4db50e3da1664e4a09d067e0b41b0cb81aabee45ddfb0328ff10a4a7"
+  },
+  "vendor/cbetae-moments/CBetaE/PatternCutoffError.lean": {
+    "executable_token_sha256": "a1431a81b94858a2ce795bd9bd3798e06ec48743122110d6196c8199e16c6147"
+  },
+  "vendor/cbetae-moments/CBetaE/PatternFrequencies.lean": {
+    "executable_token_sha256": "aaaac691427006851b406da701963712c331cb5ebb27fd8e6297710491638f6d"
+  },
+  "vendor/cbetae-moments/CBetaE/PatternPowerBounds.lean": {
+    "executable_token_sha256": "7fa8847b47d5608dd3f50bb7908d8d568f2656241648dd8b6d720ae6e61fa865"
+  },
+  "vendor/cbetae-moments/CBetaE/PatternToGrid.lean": {
+    "executable_token_sha256": "d2e99797dde1ab425b9b6db42a71e3e12e9ba6e8d04016131cf0ee3afee6a326"
+  },
+  "vendor/cbetae-moments/CBetaE/PatternWeightLimit.lean": {
+    "executable_token_sha256": "0a7d70291b89e0f0a88b1ae1f4d1a22bd8d65ef977e2db23abd9558ed4bbec2a"
+  },
+  "vendor/cbetae-moments/CBetaE/PatternWeightPositivity.lean": {
+    "executable_token_sha256": "bffc849f79ef2163980293c1747d547d51a176f2bab303ab3dde467750e917f6"
+  },
+  "vendor/cbetae-moments/CBetaE/PatternWeights.lean": {
+    "executable_token_sha256": "1e02d2d3a00290f024b856f27c78e20676d31f9a09e52b04b12f4934314c41e6"
+  },
+  "vendor/cbetae-moments/CBetaE/PiDilationIntegral.lean": {
+    "executable_token_sha256": "81d568b7d5c148ee865d8c6788c4fa4e81df37c6089c62365a278a5d9a501d72"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriAddableCorners.lean": {
+    "executable_token_sha256": "e2a766a665e3b716222344906b94d9cb0907c9441b628ed38ef019923454610b"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriBranchFactorRatios.lean": {
+    "executable_token_sha256": "45dbacadab33df176c7558daa8facc777c41d04e5371d13778cd1b4d94f81d8c"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriBranchingCompatibility.lean": {
+    "executable_token_sha256": "24a6900a19283a1b09b3e5f4e2303f0421dc59a8500828184ef0018721fd3f03"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriCardinalDeterminant.lean": {
+    "executable_token_sha256": "215b9a0f097ab66d0b710f2685e6303a72587f57981b71d2477203b1b51f6ad3"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriCauchyRatios.lean": {
+    "executable_token_sha256": "e610389579c657f79758d4e7e03e8f28f4c2feddc38ff346120ec745b791aa07"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriCauchyVandermonde.lean": {
+    "executable_token_sha256": "c1900de47f668375a4509191592d2aa4f40eecc589b9f865dc14a1f5984f5d38"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriCoherence.lean": {
+    "executable_token_sha256": "81766ab1c7e8c8b4dc79e0c3bad13036f3ea95fd7da9d718e831308c4b85ad8e"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriForcedCoefficientExtension.lean": {
+    "executable_token_sha256": "d1aff97710465b60d4a89637676b8465fe9a9bf00814c5c2958d7efbd573815d"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriForcedKernelReduction.lean": {
+    "executable_token_sha256": "9c4ec02f43b6455658cab784bd2f7f49d44e4181a3fcba9a5567020c8593ded9"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriForcedResidualSupport.lean": {
+    "executable_token_sha256": "742ac1b3bab7adf0ae81046cc75925bae210ffb339ba0ae0610ea8ae5ea34189"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriForcedSourceGenerating.lean": {
+    "executable_token_sha256": "9e4d1b083e725888c71065168da3f63986d19f76f85177ddbf57f81b98c10ce4"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriForcedSourceKernels.lean": {
+    "executable_token_sha256": "4ac7ed07ed8283d81a558e54fa9822815d10b51a995fd43768852ffe83c86671"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriForcedSourceNormalization.lean": {
+    "executable_token_sha256": "6d30e09873380147d1172e5085b691ab076e7f50f1617c638e1eaca5dbf02480"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriForcedStrips.lean": {
+    "executable_token_sha256": "67be530c751d5e532738adfbeac17202781d80e5be30f94e63407587d6371503"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriForcedSubsetSum.lean": {
+    "executable_token_sha256": "89d749b57bbb6b0cdedd0f41917fbfabc40a7afce026703bd41f0393b8a9cc11"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriFullIndices.lean": {
+    "executable_token_sha256": "a95a62b9f2ed1a851a74388eb9cef90dbe74f2da21afe4d28936e26be18e8b42"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriGenericKernel.lean": {
+    "executable_token_sha256": "3c6314d22b3e25aa322ce8eb2ad36966cbbfbc90efe17eded5fb153a96a9303e"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriInterlacingNodeBounds.lean": {
+    "executable_token_sha256": "4ff3d8d3d0eeb021906af463c9c8ba46cb12f9ff16b44c5a374383d5d8574cac"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriInterpolationIdentity.lean": {
+    "executable_token_sha256": "938bed367f3511720cf18521f22e3acb220cafa79d921fbaad169123d368f83a"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriLowerBoundary.lean": {
+    "executable_token_sha256": "9f5d78ea2ef20cd43ccb1ea54e9534a950d6b5355080e70e8080c3fb99951764"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriLowerCoefficientBridge.lean": {
+    "executable_token_sha256": "f6c122f9dc4df6794b47d48ff088ffe036f1e3d9ef4bfc6183723554355eb693"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriLowerDoubleShift.lean": {
+    "executable_token_sha256": "5f208e2345877902268b725801d7ab247432134dc25f45355bb49359afe6c534"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriLowerRaiseFactors.lean": {
+    "executable_token_sha256": "afdca563ac260c17cbad93a6d223573352ef30c3fca293d9c808f24635762f38"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriLowerRaiseIdentity.lean": {
+    "executable_token_sha256": "1ea790cd8124bda4875eadff2e345727c1cb6d7f25ce5c71178b7c6710a0fec8"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriLowerRaiseProducts.lean": {
+    "executable_token_sha256": "8e3bda3e7a34e21be841bc968cf5765e242615b4cec14b995e08b4e48663aba9"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriLowerStripBoundary.lean": {
+    "executable_token_sha256": "76b8143ac1e537600f4fac6a1fa19a889547053cad6942b4a3f84c857cd9ffce"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriLowerStripBridge.lean": {
+    "executable_token_sha256": "ed135ae0cfd6467ae66b0a6133c30bb9c0cb14a71a88c6946ad107bf2b14f988"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriLowerStripFactors.lean": {
+    "executable_token_sha256": "b93dc14c8a798a450b29f627304a8d178637e57ff6a2ff3fee1c030aaa413405"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriLowerStripIndices.lean": {
+    "executable_token_sha256": "ee629c933f54f0d2d11606dc37a372614a4b28cd489b6934daf681b8afe5e904"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriLowerStripProducts.lean": {
+    "executable_token_sha256": "4d1047b53084b786443ebb33c78aca1dfc816d198640fcf0274e3696b5c8c6e5"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriMixedCardinal.lean": {
+    "executable_token_sha256": "6b30c662570849d6c993e7f512361da61257f437502d1d77881dd74e98bdb24f"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriMixedCauchy.lean": {
+    "executable_token_sha256": "31193e5b47dad0d6e5b6685c595a12fa3c5aa28491b33b8437e9a37302e81a92"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriOffSupportIndices.lean": {
+    "executable_token_sha256": "5f9e630a7007948c01850fcce815cb2c82741aeee5319042bdf472ec904f4384"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriParameterContinuity.lean": {
+    "executable_token_sha256": "73989df484366eaa2023ac521d7ea2d95bff0a575103674533de26a5b0ea3171"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriRationalKernel.lean": {
+    "executable_token_sha256": "d1f57ba8007bdcb8f973d45b705a3dc771329cba44b884742716e5ed243e7d66"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriRestrictedKernel.lean": {
+    "executable_token_sha256": "93e94e008205fe1847de8901de9d4e5e1ab9377c95ce639cf03149c2d9fbaef2"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriSpectralDifferences.lean": {
+    "executable_token_sha256": "8e98d225e544654dc525719b4ac96747c826873f6c7be4057cf1c2ed623d04b1"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriSpectralNodes.lean": {
+    "executable_token_sha256": "32c8f0d1600ac5996053e03189d360cc4bac6c4f01586b79cd0999d505a0a157"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriStripBoundaryGeometry.lean": {
+    "executable_token_sha256": "44a05d3e5266efedfb12cf93d05aa0bf654569503d800ea3f29391077d42b6f7"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriStripBranchingCompatibility.lean": {
+    "executable_token_sha256": "5374869ca1703262a643a3cda2670307e7c9bbf928a64908c7d6a047048d7feb"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriStripCoherence.lean": {
+    "executable_token_sha256": "39e41e8b2505eb77a24b61a04e7c02d892e995fb8cde8b225bfe5457a0b095d2"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriStripDisjointMoves.lean": {
+    "executable_token_sha256": "d94cfba52c840cb9da28e93816152ef1164036d92061ee493304bed71138a4fb"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriStripGenericCoherence.lean": {
+    "executable_token_sha256": "167e2f53bc8d9acd85cf75a0d9d1b3bce2e61b8832caec0c6a0a6c860d8d77cc"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriStripHookUnion.lean": {
+    "executable_token_sha256": "64b52cdc8064395e9a52e07f02da01af88f41b13bda616e07cfa2c520e169f86"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriStripHooks.lean": {
+    "executable_token_sha256": "fa5742c99a2898bc53d35bf9323ad9cf0ea661c9eb34650593aebb2b77d93b3b"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriStripInsertion.lean": {
+    "executable_token_sha256": "8c4780f989b418f41d3ed31bdcd7e6dcca88472f2e4a52c0cef7caf75e3bc320"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriStripPredecessors.lean": {
+    "executable_token_sha256": "2d659ecb70ebe7859dfcab8e1d1bdf0f658ca32013fcbf74989371cc6e2696fb"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriStripProductIndices.lean": {
+    "executable_token_sha256": "c6c243c57bece1149803b0d2bd9a4349f02de32dcc0192eb424cab0d76b9fa24"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriStripSourceCoefficients.lean": {
+    "executable_token_sha256": "23b4247719765acdae9319eb27934d70513e4aa8a3f16c93f427748d72d7c5f9"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriStripWallCoefficient.lean": {
+    "executable_token_sha256": "444615cbd7a1464fefd6fb431151fb446287b9175e0767d50e7d0b5e8eba9a67"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriStripWallKernel.lean": {
+    "executable_token_sha256": "e9c1c3411eb37aeacd9b7058feacfab3deecbb6bbd8b34a1969c1a68dde003b0"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriSubsetKernel.lean": {
+    "executable_token_sha256": "09194838134cfde01eec5d02b193027d38022431d6e7fd92c3c7b248afb4a9f5"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriSubsetKernelCoefficients.lean": {
+    "executable_token_sha256": "4c5bee06daf7c3780f8bd130dabf102c7b2f4684a705fdbceac78e909ab58bfc"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriSubsetKernelContinuity.lean": {
+    "executable_token_sha256": "af267650b10362db2b0bcbcb9a9cbcdfbfdc5eaaa9ab28407d5ba2582e90665a"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriSubsetWeights.lean": {
+    "executable_token_sha256": "4ba7f1f64b85b42952ce02eeb21cd455e4814292f6a75ca06ca14ac7cd1befe2"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriTopBoundary.lean": {
+    "executable_token_sha256": "9fb294d3b13fedae55e8388673b1c5a7ba477ae4bf198b48ddb224f96ae2621a"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriTopCoefficientBridge.lean": {
+    "executable_token_sha256": "0f3ec91a2ceea34ca026d88035c868cec8d962cd63bda17e9256890f7afe840e"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriTopDoubleShift.lean": {
+    "executable_token_sha256": "988f5eab361ceb4619242b31d21c2d276d648fd2b8fe4aff830184b50ae38b59"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriTopRaiseFactors.lean": {
+    "executable_token_sha256": "4638bd4834cbb71b5c23aa2f4b8d586138fa2212cf37cc022d55905f4bf5049d"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriTopRaiseIdentity.lean": {
+    "executable_token_sha256": "9f5368c3833d3aad8f59c4f3260fed54f6ce9c9eb388865f44100d4b9473b289"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriTopRaiseProducts.lean": {
+    "executable_token_sha256": "0585877fa8d3564a22ae4fcf9d0c2a217e0b8d8dc120948f67c46bec381e83b2"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriTopStripBoundary.lean": {
+    "executable_token_sha256": "12cb015a86cc1ec47af3d451f45db14dc8b8e8ca4276ef5d087359708a1da67a"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriTopStripBridge.lean": {
+    "executable_token_sha256": "e7e479a5ea0396048d59b0ae89ce6957121529e82acdd9503ec931873f88a40a"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriTopStripFactors.lean": {
+    "executable_token_sha256": "bc59dab3b7b23bf27308b342b9acccca7c1ee576cac5ac27522d760505161b39"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriVandermonde.lean": {
+    "executable_token_sha256": "efa10c4e3d9c0bcb0ecd123954b02380bdbbb8e141041dd14c4f001c190e4606"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriVerticalStrips.lean": {
+    "executable_token_sha256": "4e1e465abc83fd8cd2cb5cb5f0ef5abe9f6d8f771ae0de2c5b10ec77e0277c2c"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriWallCoefficient.lean": {
+    "executable_token_sha256": "2a0d754ddeb185387dcf623af105bf430eade0cf8d4136a795cbf9acb4f97615"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriWallInterlacing.lean": {
+    "executable_token_sha256": "c6209dd5fd6b26bc273dd9ce970a35a9f6362dcd318d8f39f7a444ac0ee81f15"
+  },
+  "vendor/cbetae-moments/CBetaE/PieriWeightedDeterminant.lean": {
+    "executable_token_sha256": "5983d118739b38487e4e8bc090feadce23027bf07d8f6d9761b594074b5ae4ba"
+  },
+  "vendor/cbetae-moments/CBetaE/PolynomialAlternation.lean": {
+    "executable_token_sha256": "556cd7b733036ec84e4ddd9bed6a942397f410ce1d8d7d76cc8521cc4ffd67dd"
+  },
+  "vendor/cbetae-moments/CBetaE/PolynomialFiniteDifferences.lean": {
+    "executable_token_sha256": "5ed1df217e324a5b5be680b16c95d01f2f4df2741824a791858a33bf1b5e7064"
+  },
+  "vendor/cbetae-moments/CBetaE/PolynomialTopDegree.lean": {
+    "executable_token_sha256": "d958a2d33b75137f5596ce28c91099e7d073991b7856567709a082970a43e552"
+  },
+  "vendor/cbetae-moments/CBetaE/PolynomialTranslation.lean": {
+    "executable_token_sha256": "f1e651b8f30648c61f7082cfd690fb0a8b90aeb670e222e990150056dba88831"
+  },
+  "vendor/cbetae-moments/CBetaE/PolynomialZeroFaces.lean": {
+    "executable_token_sha256": "54781d3cf0aa6c6b7693932b65895b1fb537dc785f4eaa35cdd5e730876cd8bf"
+  },
+  "vendor/cbetae-moments/CBetaE/PrefixJackPatterns.lean": {
+    "executable_token_sha256": "3f14b5b6e26d4bf239d7760ae58f62147b9d94229383223e8cace04be1541287"
+  },
+  "vendor/cbetae-moments/CBetaE/Proposition12.lean": {
+    "executable_token_sha256": "1d3097a8fd4d855152cd65dcd06a1e7beba9cdff658c0a93e67597c5231ea89b"
+  },
+  "vendor/cbetae-moments/CBetaE/Proposition13.lean": {
+    "executable_token_sha256": "faf712598eaa8cf387b80f73acb94f7e986f35d0d07c86a9226f625c16f0fa5f"
+  },
+  "vendor/cbetae-moments/CBetaE/Proposition24.lean": {
+    "executable_token_sha256": "ba787f001703f6b8a48d7c39a830c42420da22b6f8818b2e090a0955cb72ce5d"
+  },
+  "vendor/cbetae-moments/CBetaE/Proposition28.lean": {
+    "executable_token_sha256": "569fd2ceb47ef14b3f7f32a1acd09bba8299ed78237a9f72f6176d5b55aba84e"
+  },
+  "vendor/cbetae-moments/CBetaE/RealCoefficientIntegral.lean": {
+    "executable_token_sha256": "485046c005c3b492474128043121a99d29f3bf3f1ccdfa2e8a501d7edc0d0557"
+  },
+  "vendor/cbetae-moments/CBetaE/ReciprocalHookRectangle.lean": {
+    "executable_token_sha256": "bb72b9b98816136c5977a9fe690a7428acb55dd6fc54d5e994f3dad8e80a6075"
+  },
+  "vendor/cbetae-moments/CBetaE/Rectangular.lean": {
+    "executable_token_sha256": "39fe149f42f06f16a545305614c26dc4f024f95dd80538d8020c46ed1e7744db"
+  },
+  "vendor/cbetae-moments/CBetaE/RegularisedEdgeAtoms.lean": {
+    "executable_token_sha256": "f38d512dbb72ac6d262c8844e76446c014e8f49e300f8800c4c126cd97be2a17"
+  },
+  "vendor/cbetae-moments/CBetaE/RegularisedScaling.lean": {
+    "executable_token_sha256": "5f4fba1cc72975173be1bab7b12cd481b9a5191b516e1489c417601531f4de91"
+  },
+  "vendor/cbetae-moments/CBetaE/ResidueChangeOfVariables.lean": {
+    "executable_token_sha256": "251dbd277654cbb856cae9edbdf2376b2d0b18adc3c3236a6e9c9b3e301fbda2"
+  },
+  "vendor/cbetae-moments/CBetaE/ResidueDerivative.lean": {
+    "executable_token_sha256": "b12c0818ae1b65ea19e4858e0f631fb18cbff12f4a2379be52eb6379b5cbdd80"
+  },
+  "vendor/cbetae-moments/CBetaE/ResidueJacobian.lean": {
+    "executable_token_sha256": "c7105c374985ca9c1bd5ba7283b58bf8206d2d6bb336621143688e6894fc7d3c"
+  },
+  "vendor/cbetae-moments/CBetaE/ResiduePowerIdentity.lean": {
+    "executable_token_sha256": "c8af7f64ccced05e0ea658cb484da9da4660a90869f555b514f471417c94f211"
+  },
+  "vendor/cbetae-moments/CBetaE/ResidueReconstruction.lean": {
+    "executable_token_sha256": "4e5d9e690f45878953e5fc62715947be49bc30fb95db34cc3437dabac9993939"
+  },
+  "vendor/cbetae-moments/CBetaE/RightOrbitalArrayIntegral.lean": {
+    "executable_token_sha256": "4dfba882fde6ede773189ab9808e9bbd5987e16250ef05be9acd9a0c8c9d2da0"
+  },
+  "vendor/cbetae-moments/CBetaE/RootDeletionMatrix.lean": {
+    "executable_token_sha256": "ee3e1f4cec3e07a81432204fe29100b5f9770546f7d63153235de73532696dfe"
+  },
+  "vendor/cbetae-moments/CBetaE/RowSums.lean": {
+    "executable_token_sha256": "484d5c6eba3ef05041d98798c1fea497f8f3c604a0813f5b79e1b621210826b5"
+  },
+  "vendor/cbetae-moments/CBetaE/ScaledGammaRatios.lean": {
+    "executable_token_sha256": "542ec78e12f4ca2ab86f1b2e37809337ef5174a35bc2077968e415ac71a26a0a"
+  },
+  "vendor/cbetae-moments/CBetaE/SecondDifferentialSpectralCoefficient.lean": {
+    "executable_token_sha256": "1ef4c283fcbb846599a54c9f2bae17accd09bcb57fd843b08c341fa32f797837"
+  },
+  "vendor/cbetae-moments/CBetaE/SekiguchiRowPrincipalSymbol.lean": {
+    "executable_token_sha256": "786a3c765c26c1f98cc5f97c7f93759f8d16771225d97879ce93b6df5fd745d1"
+  },
+  "vendor/cbetae-moments/CBetaE/SelbergConstant.lean": {
+    "executable_token_sha256": "ba22be6543a329c45878e09515ca5f84ab58c52501a37d9793055a69c6b52d94"
+  },
+  "vendor/cbetae-moments/CBetaE/SelbergDomain.lean": {
+    "executable_token_sha256": "c5504da39e83de34a8bec1e59c5c1fab9913e0eb3f8944533cb2012f3290472d"
+  },
+  "vendor/cbetae-moments/CBetaE/SelbergIntegral.lean": {
+    "executable_token_sha256": "d51badb234c655d5d96c178c4f6ac57314067fd0d85058a5a56839b37a007dd1"
+  },
+  "vendor/cbetae-moments/CBetaE/SelbergKernel.lean": {
+    "executable_token_sha256": "b82afe8575a6ff7517b4d839c12723488c9c8f2c935274702d929dee116e2885"
+  },
+  "vendor/cbetae-moments/CBetaE/SelbergRecursion.lean": {
+    "executable_token_sha256": "d3d15ea27729866e5887e5b83862d03abc2c3f48a2721b261364d16f0f5661d3"
+  },
+  "vendor/cbetae-moments/CBetaE/SelbergTonelli.lean": {
+    "executable_token_sha256": "fc534f2377956fee304a0a198d8da8a48356e19da1a70a12156acfff489b9236"
+  },
+  "vendor/cbetae-moments/CBetaE/SelbergUpperIntegral.lean": {
+    "executable_token_sha256": "95d4c9215ef81c8be51d237670b42e762c4f67c3778e6d9efb73b7759264aed1"
+  },
+  "vendor/cbetae-moments/CBetaE/ShiftedDegreeBounds.lean": {
+    "executable_token_sha256": "44fe7d9cda2f1f2da8da619576f164f31e74de1fc31e564565a859708d1082de"
+  },
+  "vendor/cbetae-moments/CBetaE/ShiftedElementaryDeterminant.lean": {
+    "executable_token_sha256": "cea21881a47dd707b2d3fec1ffdf88b0bef8af885a420a9c2552685e4355987f"
+  },
+  "vendor/cbetae-moments/CBetaE/ShiftedElementaryOperator.lean": {
+    "executable_token_sha256": "3ef0ea349b4f52619cbd640915ba4cbd44fbf04c3924a65fb9b0aba6e71c1e91"
+  },
+  "vendor/cbetae-moments/CBetaE/ShiftedGridAction.lean": {
+    "executable_token_sha256": "ae3c5c47abb42a34076c184b0784ce173b270baac51b90ac4e5bba5a6f772bbb"
+  },
+  "vendor/cbetae-moments/CBetaE/ShiftedGridPredecessors.lean": {
+    "executable_token_sha256": "b49789f6da0340ec09fbe6e52788e62ab2c217deb92e55fcfda5da5ea81d308a"
+  },
+  "vendor/cbetae-moments/CBetaE/ShiftedGridSupport.lean": {
+    "executable_token_sha256": "27eec99b7005f53f77253a4cdfba676a56f146c191854fb211328d26b4b2e7ab"
+  },
+  "vendor/cbetae-moments/CBetaE/ShiftedHighestComponent.lean": {
+    "executable_token_sha256": "3d7d6596fc9fbde3d95c7a930dcbdbd4787595bebe68ead97995e2598d4bd77d"
+  },
+  "vendor/cbetae-moments/CBetaE/ShiftedHookFactors.lean": {
+    "executable_token_sha256": "f41337f27cf752551e3918bf195ab93868cbb55dc88665c504751ee09f7c5ac7"
+  },
+  "vendor/cbetae-moments/CBetaE/ShiftedHookGauge.lean": {
+    "executable_token_sha256": "5a983876bb1d0ccef1daaa9076a14aefcd85aace5fc3d1cbc8362b38f626709d"
+  },
+  "vendor/cbetae-moments/CBetaE/ShiftedJackConstruction.lean": {
+    "executable_token_sha256": "e8488382e50332949f130ab61e04a2d5dd603673c8bbc294cae6b87b06506a7c"
+  },
+  "vendor/cbetae-moments/CBetaE/ShiftedJackHighestComponent.lean": {
+    "executable_token_sha256": "166e451e28e7d8d6ef510147b6c46ba74a0104b2cc05e1543fc1a61ce591abdb"
+  },
+  "vendor/cbetae-moments/CBetaE/ShiftedJackInterpolation.lean": {
+    "executable_token_sha256": "9dfafe8c096586946546c5680b45a28bae5e9106f19198389ae010ac69e6a103"
+  },
+  "vendor/cbetae-moments/CBetaE/ShiftedSekiguchiDeterminant.lean": {
+    "executable_token_sha256": "2fbfaf83d0a3ba56ef8f0dd866c4c72c24b5f9b879d7a5f974937f74a7f823ac"
+  },
+  "vendor/cbetae-moments/CBetaE/ShiftedSekiguchiEigenfunction.lean": {
+    "executable_token_sha256": "64ecfdde4f0937752e7bb327f13a3995ca4ced12c95a5c7c15c134101c53bb20"
+  },
+  "vendor/cbetae-moments/CBetaE/ShiftedSekiguchiOperator.lean": {
+    "executable_token_sha256": "d5b6b2a4a34d3b6b6a00ba4398cd8c2836243314924b05cef059aa7a2760f1c1"
+  },
+  "vendor/cbetae-moments/CBetaE/SignatureConjugation.lean": {
+    "executable_token_sha256": "0adfe3abc422c31565a12b0090f03b075adace011d5e9055794675b2e9c4d3f3"
+  },
+  "vendor/cbetae-moments/CBetaE/SignatureGridReduction.lean": {
+    "executable_token_sha256": "eddc834a8ad1570898f6e59944c0f7c28b9fe192b742f8c1de29b96da7cde4e4"
+  },
+  "vendor/cbetae-moments/CBetaE/SignatureGridUnisolvence.lean": {
+    "executable_token_sha256": "bb658e21c0bf67c5decd3945203cc13a026fbac1e7cec9f9ca0837953d1edf41"
+  },
+  "vendor/cbetae-moments/CBetaE/SignaturePadding.lean": {
+    "executable_token_sha256": "161f6d7dd2283c39f73c4b06eae9b31bdf66189ac27ba69bdc11c2c0c733783b"
+  },
+  "vendor/cbetae-moments/CBetaE/SignaturePartitions.lean": {
+    "executable_token_sha256": "cc73a8f83d26adf3423184667d94e4ed093c24c13169d92364e9f13c4ae201e6"
+  },
+  "vendor/cbetae-moments/CBetaE/SignaturePieriOrder.lean": {
+    "executable_token_sha256": "3dadf0c5289957d628e9d0c50b2bc81620ca001524fb941362d19bfd91678c5a"
+  },
+  "vendor/cbetae-moments/CBetaE/Signatures.lean": {
+    "executable_token_sha256": "1ac17408c21b327d24256c4dc1925844a8fb76e1b14d549a8926f647b96413dd"
+  },
+  "vendor/cbetae-moments/CBetaE/SimplexRadialIntegral.lean": {
+    "executable_token_sha256": "27a41a7ed7acffbc40437046fa5630c98596154dde6854ff3b70bcc8e075f3a6"
+  },
+  "vendor/cbetae-moments/CBetaE/SmallBetaLimit.lean": {
+    "executable_token_sha256": "ac7154e6ac97e148c675eb4af0bd7a8218d0c38b3127924f5d35ec526341d99e"
+  },
+  "vendor/cbetae-moments/CBetaE/SourceAtomProducts.lean": {
+    "executable_token_sha256": "a7d334e9c3062121f8f147109fa5320c54c084c64876f5f391517f884315b72e"
+  },
+  "vendor/cbetae-moments/CBetaE/SourceDensityMass.lean": {
+    "executable_token_sha256": "34d51b4fc6aa8d5665a0b66a976d59ed375da2be65d541b582094d33b484c711"
+  },
+  "vendor/cbetae-moments/CBetaE/SourceEndpointLower.lean": {
+    "executable_token_sha256": "ad3ee72a96e106edd24be9accee572d41607f00d7356f74754ad19e25f186f33"
+  },
+  "vendor/cbetae-moments/CBetaE/SourceGapFamily.lean": {
+    "executable_token_sha256": "630fa6e7035e565b68bba2203a0b21088aae1ba267b0329788b5b8711f6b2a47"
+  },
+  "vendor/cbetae-moments/CBetaE/SourceSamplingMass.lean": {
+    "executable_token_sha256": "b60d41cabc7ea7442cc41353fe5b82bed342c9168aa75f3cc4b87255ccb5ad2e"
+  },
+  "vendor/cbetae-moments/CBetaE/SpectralCoefficientWeights.lean": {
+    "executable_token_sha256": "0e84522156be349802cb130ea023c3a4656a030630401d888d76adcf40a292c3"
+  },
+  "vendor/cbetae-moments/CBetaE/StrictRows.lean": {
+    "executable_token_sha256": "16e16a90278d1fa1ebbc6b552c4e54d8061f25cdffedb83131dd0fbde5e9d36b"
+  },
+  "vendor/cbetae-moments/CBetaE/StripBranchingLinear.lean": {
+    "executable_token_sha256": "539b12e8aa9c185f184f36eb48362f2b090a2a7116da0b710ec34dbc7b43b65e"
+  },
+  "vendor/cbetae-moments/CBetaE/StripPieriIndices.lean": {
+    "executable_token_sha256": "a7836ad9ed124af45ef0152ea3649806d7e89e3b105156693353ff34f7a66111"
+  },
+  "vendor/cbetae-moments/CBetaE/SymmetricPairPowers.lean": {
+    "executable_token_sha256": "aa443282bc119848033600d55e1ccbcff2f482ee399bd78f41862815c530a4ce"
+  },
+  "vendor/cbetae-moments/CBetaE/Theorem11.lean": {
+    "executable_token_sha256": "b44b0bf7325220abe15c40d18b9a73f9003e96df52d347897a5d62777827965b"
+  },
+  "vendor/cbetae-moments/CBetaE/Torus.lean": {
+    "executable_token_sha256": "a4853379b35a7e43fc1a15f697a4e0a5a0ad6d4813056950d72df1fb960868bf"
+  },
+  "vendor/cbetae-moments/CBetaE/TorusCoordinateIntegration.lean": {
+    "executable_token_sha256": "6e63d82073eeee390781b503b14a90d3617b70e7f4422b7478b600dd037a391d"
+  },
+  "vendor/cbetae-moments/CBetaE/TraceCoordinates.lean": {
+    "executable_token_sha256": "d755cb81f5d50a0d120d9f9a34055d0a1be0635dbfde6d5c12cc4ae41a5588fa"
+  },
+  "vendor/cbetae-moments/CBetaE/TraceInteriorIntegral.lean": {
+    "executable_token_sha256": "7a137ed08b2657427e390c444492cc00afbea640443f8ae49fcf12e3f04cd7bc"
+  },
+  "vendor/cbetae-moments/CBetaE/TracePivotSwap.lean": {
+    "executable_token_sha256": "e1b79a788f2748a682663b408c2180fd47bcf1d40fb2ef5de0df1ccb1ea881b6"
+  },
+  "vendor/cbetae-moments/CBetaE/TraceSimplexHomogeneity.lean": {
+    "executable_token_sha256": "b92a264f3e2aaa13e1a3db9e43da2f975d79fbe73c76fe74fd5474e5fa4a6a76"
+  },
+  "vendor/cbetae-moments/CBetaE/TraceSimplexIntegral.lean": {
+    "executable_token_sha256": "f3a31321bc5fc991e6ddc8ba86e46c5f8e333b9fd765bf0f5ac33dc51343670f"
+  },
+  "vendor/cbetae-moments/CBetaE/TraceSimplexShape.lean": {
+    "executable_token_sha256": "b4bc6f2e2b15024603e2d837667e1cdf8bbdbed9737bde5832e89906bac3e36c"
+  },
+  "vendor/cbetae-moments/CBetaE/TriangularArrayCoordinates.lean": {
+    "executable_token_sha256": "ccbbd56ae947ede7af7a57256a705cb895582db2f53671b84e4e8a166c93bee9"
+  },
+  "vendor/cbetae-moments/CBetaE/TriangularArrayIntegral.lean": {
+    "executable_token_sha256": "ffc461797a45b9e22d644511a599e7b238c8e0a98e7f9e50755e22e6915cfd39"
+  },
+  "vendor/cbetae-moments/CBetaE/TriangularArrayRows.lean": {
+    "executable_token_sha256": "9bdb03d05c8048ec3044c7a91a76075488c7739d7a4a6a0e24bef06f962263e3"
+  },
+  "vendor/cbetae-moments/CBetaE/TriangularProducts.lean": {
+    "executable_token_sha256": "03d7e9dbe92f09b7f8372bbb4a9e8ae7f5e48406dfba5cc6b44c73021c5b1c29"
+  },
+  "vendor/cbetae-moments/CBetaE/TwoArrayCoordinates.lean": {
+    "executable_token_sha256": "efc53e597034c1f1c55d9780036547d3d7696a16409cc212cdfc89d83bd19e91"
+  },
+  "vendor/cbetae-moments/CBetaE/TwoCoefficientConsequences.lean": {
+    "executable_token_sha256": "455cd2c4bd2133dd828c1726969bad662c90639b694f81277701153cd84be7d1"
+  },
+  "vendor/cbetae-moments/CBetaE/TwoCoefficientReduction.lean": {
+    "executable_token_sha256": "75b8d056e1f71e444fc85a6ab7080a7f357254a543b158affe0cc95300b38313"
+  },
+  "vendor/cbetae-moments/CBetaE/TwoStepJackBranching.lean": {
+    "executable_token_sha256": "15ab4868b0237960702163dd9ed3a934186b8fd0a34a8442e493450c19c863d1"
+  },
+  "vendor/cbetae-moments/CBetaE/TwoVariableJackSymmetry.lean": {
+    "executable_token_sha256": "0b3320bf4df3be48b2abf8a20abc42a8f01cebe92ccd825c625d8f58347d81fa"
+  },
+  "vendor/cbetae-moments/CBetaE/TwoVariableJackWeights.lean": {
+    "executable_token_sha256": "41e57a4591d682bf783ddf01e893c7bde316b44d101a4d93b9b32d9c989c4cb3"
+  },
+  "vendor/cbetae-moments/CBetaE/UnconditionalPaperTheorems.lean": {
+    "executable_token_sha256": "23c7798cccc4e118bdbc0c8edeec55298f4893c9f63268fd85c0d2be1b4ae4cf"
+  },
+  "vendor/cbetae-moments/CBetaE/UnconstrainedCoefficient.lean": {
+    "executable_token_sha256": "30c4a7b86a8928a3f99917b5b2201485558dd5bc8edb25b7586c483cb38c1aeb"
+  },
+  "vendor/cbetae-moments/CBetaE/UniformPatternWeight.lean": {
+    "executable_token_sha256": "d09ed614e352b81db2989a05180a63137dbab1287ab55b0c447bf6339c4c024a"
+  },
+  "vendor/cbetae-moments/CBetaE/VandermondeBlocks.lean": {
+    "executable_token_sha256": "69f452de720e4cf7761b5b6ec36c527234d022ad6cfc302ba86a76657e4234a7"
+  },
+  "vendor/cbetae-moments/CBetaE/VandermondeBounds.lean": {
+    "executable_token_sha256": "fb01a9970e4281ada280e6b76968234a1696fa475a7cda2a980b2c9de3c143f5"
+  },
+  "vendor/cbetae-moments/CBetaE/VandermondeDivisibility.lean": {
+    "executable_token_sha256": "c910b148adb4017b3d2fbd6c71822d27bce63ee1469a6e7f0f5a5ba59dea74d5"
+  },
+  "vendor/cbetae-moments/CBetaE/VandermondeScaling.lean": {
+    "executable_token_sha256": "d481d92bdf0f841a736540f09893d312ba4b07b2085f3078e4093694cf47a952"
+  },
+  "vendor/cbetae-moments/CBetaE/VanishingBallMass.lean": {
+    "executable_token_sha256": "caa7cb256658121c4122159ce7411eedfa367e013dc829cc07ca94d9b8cf7953"
+  },
+  "vendor/cbetae-moments/CBetaE/WeightIdentity.lean": {
+    "executable_token_sha256": "3e42010e95d8db8b1bc6f8f1250d6e5ccb208fc6a5d8b3bfe11b79a90792b0b0"
+  },
+  "vendor/cbetae-moments/CBetaE/WeightPadding.lean": {
+    "executable_token_sha256": "ed19f437e9693f6b24d9b024671c01319da8c432e55ee4b46a4edf6119be040e"
+  },
+  "vendor/cbetae-moments/CBetaE/WeightedSubsetAlternation.lean": {
+    "executable_token_sha256": "3b789d5447e85cdeba0c24367669e50d6692a9c0bc3b1722dc4bddc883207b1e"
+  },
+  "vendor/cbetae-moments/CBetaE.lean": {
+    "executable_token_sha256": "826e814ec71139453c0c797331148b49b94d75be865a25b1744550e04f19d3db"
+  },
+  "verification/Check.lean": {
+    "executable_token_sha256": "45f8b31c747c116b8182414ac3ecf64b07e9952143f18dd34fafa2dd02a229f8"
+  }
+}
