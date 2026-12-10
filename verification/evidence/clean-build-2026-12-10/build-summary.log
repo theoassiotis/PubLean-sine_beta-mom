@@ -1,0 +1,13 @@
+$ taskset -c 0,1,2,3 lake build
+Fresh checkout, exact public source dependencies, no pre-existing oleans.
+Lean (version 4.36.0-rc1, x86_64-unknown-linux-gnu, commit c9afcddf514a6772bd4d649f7cfc04eff0b9f15e, Release)
+2026-12-10T12:41:04Z
+Build completed successfully (9002 jobs).
+BUILD_EXIT_STATUS=0
+2026-12-10T13:51:37Z
+Production proof-hole diagnostics: none.
+Supplementary production-module build
+2026-12-10T13:52:13Z
+Build completed successfully (8964 jobs).
+BUILD_EXIT_STATUS=0
+2026-12-10T13:52:37Z

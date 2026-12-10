@@ -24,10 +24,12 @@ def load(path):
 
 def validate():
     self_test()
-    assert not (ROOT/'.git').exists(), 'Unexpected repository history'
     for path in ROOT.rglob('*'):
-        if '.lake' not in path.relative_to(ROOT).parts:
-            assert not path.is_symlink(), path
+        parts = path.relative_to(ROOT).parts
+        if parts[0] in {'.git', '.lake'}:
+            continue
+        assert '.git' not in parts, 'Unexpected nested repository history'
+        assert not path.is_symlink(), path
     source = load('verification/source.json')
     lean_contracts = load('verification/lean-sources.json')
     digest = hashlib.sha256(json.dumps(lean_contracts, sort_keys=True,

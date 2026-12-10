@@ -1,0 +1,50 @@
+{
+  "system": "Linux",
+  "machine": "x86_64",
+  "os_release": {
+    "NAME": "Debian GNU/Linux",
+    "VERSION_ID": "13",
+    "VERSION": "13 (trixie)"
+  },
+  "build_cpu_affinity": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "toolchain": "leanprover/lean4:v4.36.0-rc1",
+  "compiler_commit": "c9afcddf514a6772bd4d649f7cfc04eff0b9f15e",
+  "tested_source_commit": "be121e8fe6c698ff529386ef7039052cd46b8b70",
+  "stack_limit_kib": 65536,
+  "default_owned_modules_compiled": 648,
+  "supplementary_production_modules": [
+    "SineBetaMom/BKTPhaseCountExport.lean",
+    "SineBetaMom/BKTTerminalAngleNormalization.lean",
+    "SineBetaMom/HyperbolicEndpointSourceRawGeometry.lean",
+    "SineBetaMom/HyperbolicWeightedStepLocalization.lean",
+    "SineBetaMom/JacobiIntervalCountCoupling.lean",
+    "SineBetaMom/JacobiIntervalCountLaw.lean",
+    "SineBetaMom/PhaseIntervalAngleCount.lean",
+    "SineBetaMom/PhasePathObservationCoupling.lean",
+    "SineBetaMom/ReciprocalIntervalCount.lean",
+    "SineBetaMom/ReversedCanonicalStochasticEquation.lean",
+    "SineBetaMom/SecularDiskMean.lean"
+  ],
+  "supplementary_exit_status": 0,
+  "supplementary_command": "taskset -c 0,1,2,3 lake build +SineBetaMom.BKTPhaseCountExport:irArts +SineBetaMom.BKTTerminalAngleNormalization:irArts +SineBetaMom.HyperbolicEndpointSourceRawGeometry:irArts +SineBetaMom.HyperbolicWeightedStepLocalization:irArts +SineBetaMom.JacobiIntervalCountCoupling:irArts +SineBetaMom.JacobiIntervalCountLaw:irArts +SineBetaMom.PhaseIntervalAngleCount:irArts +SineBetaMom.PhasePathObservationCoupling:irArts +SineBetaMom.ReciprocalIntervalCount:irArts +SineBetaMom.ReversedCanonicalStochasticEquation:irArts +SineBetaMom.SecularDiskMean:irArts",
+  "supplementary_log_sha256": "e13ed3329bc24cfe4a9e8ea1387421f0d3af07c33ecb9fe6bb5e9df868fdf25c",
+  "command": "taskset -c 0,1,2,3 lake build",
+  "exit_status": 0,
+  "lake_jobs": 9002,
+  "initial_compiled_artifacts": 0,
+  "public_git_dependencies_fetched_at_fixed_revisions": 9,
+  "bundled_companion_package": "vendor/cbetae-moments",
+  "owned_lean_modules_compiled": 659,
+  "owned_lean_files_with_oleans_missing": 0,
+  "unchanged_lean_inputs": 1042,
+  "all_mathematical_and_build_inputs_unchanged": true,
+  "build_input_files": 1048,
+  "build_input_digest_sha256": "f63cd9e8ca28876fd4c0f637aa71f2ef7b41137158d8a318b3c45de85a750cdc",
+  "raw_build_log_sha256": "be1833b7aed23abfc365ef86c35951eff2f3cb016d9ac2c8ad963dd001593461",
+  "new_comparator_or_kernel_replay": false
+}

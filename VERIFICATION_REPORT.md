@@ -45,8 +45,42 @@ packaged paths and executable token hashes. Historical source hash checks
 bind the main mathematical inputs; the companion source has been compared
 with its pinned input tree. These checks establish source preservation.
 
-This packaged snapshot has not undergone a fresh clean build, Comparator
-run or standalone proof-export replay. The relocated Lake arrangement,
-verification/Check.lean and shell entry points have not been compiled or
-executed as a full verification campaign. A subsequent clean build and
-Comparator run are needed to establish acceptance of this exact package.
+The optional Comparator run, standalone proof-export replay and
+`verification/Check.lean` consumer have not been rerun for this release.
+The clean default-library build below checks the packaged Lake arrangement
+and its required companion imports. The historical Comparator and kernel
+results retain the scope described above.
+
+## Clean source build, 10 December 2026
+
+The default `SineBetaMom` library build passed from a fresh checkout of release
+source commit `be121e8fe6c698ff529386ef7039052cd46b8b70`, with exit status 0.
+The checkout fetched the nine public Git dependencies at their exact lockfile
+revisions. It began with no pre-existing project or dependency `.olean` files.
+The companion source came exclusively from `vendor/cbetae-moments` in that
+release source. No private companion checkout or development artifact was used.
+
+The environment was Debian GNU/Linux 13, Linux x86_64, with Lean
+`v4.36.0-rc1`, compiler `c9afcddf514a6772bd4d649f7cfc04eff0b9f15e`.
+The command was `taskset -c 0,1,2,3 lake build`, with a 64 MiB stack limit.
+It completed 9002 Lake jobs and compiled 648 owned library modules.
+The remaining 11 production modules lie outside the default import closure.
+An explicit supplementary `lake build +Module:irArts` invocation compiled
+those modules in the same isolated checkout, also with exit status 0.
+All 659 owned library modules have compiled artifacts. Neither build emitted
+production proof-hole diagnostics. Existing linter warnings
+remain in the log. This build did not invoke the optional Comparator targets,
+independent kernel checkers or proof exports.
+
+The source checker initially rejected the root `.git` metadata of an ordinary
+checkout. Its check now accepts the checkout's root metadata and continues to
+reject nested repositories and symlinks. The corrected lightweight checker
+passed in the release checkout, and a negative nested-repository test passed.
+This repair changes no Lean source, toolchain, dependency, Lake setting or
+comparator configuration. All 1042 Lean inputs and all build inputs in the
+final reported tree match the tested source byte for byte.
+
+[Build summary](verification/evidence/clean-build-2026-12-10/build-summary.log) ·
+[Complete compressed build log](verification/evidence/clean-build-2026-12-10/build.log.gz) ·
+[Supplementary production-module build](verification/evidence/clean-build-2026-12-10/supplementary-build.log.gz) ·
+[Source and environment record](verification/evidence/clean-build-2026-12-10/result.json)
